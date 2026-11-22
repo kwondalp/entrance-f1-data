@@ -3,8 +3,8 @@
   "entity": "drivers",
   "statisticId": "fastest_laps_with_different_engines",
   "metricId": "approvedDriverFastestLapsFastestLapsWithDifferentEngines",
-  "loadedRowCount": 141,
-  "rowCount": 141,
+  "loadedRowCount": 142,
+  "rowCount": 142,
   "rows": [
     {
       "entityId": "driver:surtees:5519e1946624",
@@ -3729,7 +3729,8 @@
         "event:2026-6:0b0abef937ae",
         "event:2026-8:1863bba66a42",
         "event:2026-9:c346da3f4460",
-        "event:2026-13:24e3e42cf8a5"
+        "event:2026-13:24e3e42cf8a5",
+        "event:2026-20:83da7601870a"
       ],
       "rank": 53,
       "detail": {
@@ -3746,7 +3747,8 @@
           "event:2026-6:0b0abef937ae",
           "event:2026-8:1863bba66a42",
           "event:2026-9:c346da3f4460",
-          "event:2026-13:24e3e42cf8a5"
+          "event:2026-13:24e3e42cf8a5",
+          "event:2026-20:83da7601870a"
         ]
       }
     },
@@ -3765,6 +3767,24 @@
         "sourcePath": "details/drivers/4.json",
         "eventIds": [
           "event:1951-2:9f5b3cbfb678"
+        ]
+      }
+    },
+    {
+      "entityId": "driver:lawson:a9641b5ad41f",
+      "entityName": "Liam Lawson",
+      "value": 1,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2026-21:8661869f2ca8"
+      ],
+      "rank": 53,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:lawson:a9641b5ad41f",
+        "sourcePath": "details/drivers/6.json",
+        "eventIds": [
+          "event:2026-21:8661869f2ca8"
         ]
       }
     },
@@ -4641,26 +4661,12 @@
     "provisionalSeasonCount": 0,
     "historicalStandingsStatus": "provisional_identity_reconciliation_required",
     "asOfRaceDate": "2026-11-22",
-    "resultsArchiveManifestSha256": "fe23f3f6ff956d1dd6ec15b024acd935258e1ecb003988d223ad19717f31b1b1",
+    "resultsArchiveManifestSha256": "9c25ed2f5df0ff31a49a659edac224f47b585a5ee0a9c4fbde3703d18cb465ba",
     "evidenceAssessment": null,
     "note": "Completed Grand Prix classifications; canonical constructor identities remain distinct.",
-    "knownExclusions": [
-      "Unbound source rows excluded from distinct values.",
-      "Unbound source rows excluded from distinct values."
-    ],
-    "excludedEntityCount": 2,
+    "knownExclusions": [],
+    "excludedEntityCount": 0,
     "excludedEventCount": 0
   },
-  "exclusions": [
-    {
-      "entityId": "driver:lawson:a9641b5ad41f",
-      "field": "engine",
-      "reason": "Unbound source rows excluded from distinct values."
-    },
-    {
-      "entityId": "driver:antonelli:0ab4d82d3440",
-      "field": "engine",
-      "reason": "Unbound source rows excluded from distinct values."
-    }
-  ]
+  "exclusions": []
 }
