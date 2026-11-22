@@ -4,16 +4,16 @@
   "releaseChannel": "production",
   "season": 2026,
   "dataStatus": "verified",
-  "archiveAsOfDate": "2026-11-08",
+  "archiveAsOfDate": "2026-11-22",
   "sourceCoverage": {
     "checkpointType": "formula1_and_fia_final_classification",
-    "sourceChecksumSha256": "3d590dddb65496baa63ef0e3d485d17d7e4ee75d58a5e80a45a9b3cf9fc677e3",
-    "statusExplanation": "Rounds 1-19 retain prior verified evidence; Round 20 reconciles to Formula1.com official classification, grid, fastest lap and standings."
+    "sourceChecksumSha256": "2b3746243105e870125f45d8d05596961ed3248523368372bc75bd09991c4636",
+    "statusExplanation": "Rounds 1-20 retain prior verified evidence; Round 21 reconciles to Formula1.com official classification, grid, fastest lap and standings."
   },
   "coverage": {
-    "raceCount": 20,
-    "classificationRowCount": 440,
-    "verifiedRaceCount": 20,
+    "raceCount": 21,
+    "classificationRowCount": 462,
+    "verifiedRaceCount": 21,
     "provisionalRaceCount": 0
   },
   "unsupportedFields": [
@@ -44,7 +44,7 @@
             "kimi-antonelli"
           ]
         },
-        "points": 390,
+        "points": 402,
         "wins": 9,
         "dataStatus": "verified"
       },
@@ -57,25 +57,12 @@
             "max-verstappen"
           ]
         },
-        "points": 279,
-        "wins": 3,
+        "points": 304,
+        "wins": 4,
         "dataStatus": "verified"
       },
       {
         "position": 3,
-        "entity": {
-          "id": "driver:russell:0de59c03b0db",
-          "name": "George Russell",
-          "aliases": [
-            "george-russell"
-          ]
-        },
-        "points": 262,
-        "wins": 3,
-        "dataStatus": "verified"
-      },
-      {
-        "position": 4,
         "entity": {
           "id": "driver:hamilton:528ad2ac33fa",
           "name": "Lewis Hamilton",
@@ -83,25 +70,25 @@
             "lewis-hamilton"
           ]
         },
-        "points": 261,
+        "points": 267,
         "wins": 1,
+        "dataStatus": "verified"
+      },
+      {
+        "position": 4,
+        "entity": {
+          "id": "driver:russell:0de59c03b0db",
+          "name": "George Russell",
+          "aliases": [
+            "george-russell"
+          ]
+        },
+        "points": 264,
+        "wins": 3,
         "dataStatus": "verified"
       },
       {
         "position": 5,
-        "entity": {
-          "id": "driver:leclerc:80a0e9f8790b",
-          "name": "Charles Leclerc",
-          "aliases": [
-            "charles-leclerc"
-          ]
-        },
-        "points": 249,
-        "wins": 1,
-        "dataStatus": "verified"
-      },
-      {
-        "position": 6,
         "entity": {
           "id": "driver:norris:5581145e4767",
           "name": "Lando Norris",
@@ -109,8 +96,21 @@
             "lando-norris"
           ]
         },
-        "points": 246,
+        "points": 264,
         "wins": 3,
+        "dataStatus": "verified"
+      },
+      {
+        "position": 6,
+        "entity": {
+          "id": "driver:leclerc:80a0e9f8790b",
+          "name": "Charles Leclerc",
+          "aliases": [
+            "charles-leclerc"
+          ]
+        },
+        "points": 250,
+        "wins": 1,
         "dataStatus": "verified"
       },
       {
@@ -122,7 +122,7 @@
             "oscar-piastri"
           ]
         },
-        "points": 152,
+        "points": 167,
         "wins": 0,
         "dataStatus": "verified"
       },
@@ -161,7 +161,7 @@
             "pierre-gasly"
           ]
         },
-        "points": 42,
+        "points": 52,
         "wins": 0,
         "dataStatus": "verified"
       },
@@ -187,7 +187,7 @@
             "franco-colapinto"
           ]
         },
-        "points": 27,
+        "points": 35,
         "wins": 0,
         "dataStatus": "verified"
       },
@@ -233,6 +233,19 @@
       {
         "position": 16,
         "entity": {
+          "id": "driver:sainz:f4f0414a0a12",
+          "name": "Carlos Sainz",
+          "aliases": [
+            "carlos-sainz"
+          ]
+        },
+        "points": 11,
+        "wins": 0,
+        "dataStatus": "verified"
+      },
+      {
+        "position": 17,
+        "entity": {
           "id": "driver:ocon:27db7f9b9070",
           "name": "Esteban Ocon",
           "aliases": [
@@ -244,25 +257,12 @@
         "dataStatus": "verified"
       },
       {
-        "position": 17,
+        "position": 18,
         "entity": {
           "id": "driver:alonso:04d69c1d187a",
           "name": "Fernando Alonso",
           "aliases": [
             "fernando-alonso"
-          ]
-        },
-        "points": 7,
-        "wins": 0,
-        "dataStatus": "verified"
-      },
-      {
-        "position": 18,
-        "entity": {
-          "id": "driver:sainz:f4f0414a0a12",
-          "name": "Carlos Sainz",
-          "aliases": [
-            "carlos-sainz"
           ]
         },
         "points": 7,
@@ -371,7 +371,7 @@
             "mercedes"
           ]
         },
-        "points": 652,
+        "points": 666,
         "wins": 12,
         "dataStatus": "verified"
       },
@@ -384,7 +384,7 @@
             "ferrari"
           ]
         },
-        "points": 510,
+        "points": 517,
         "wins": 2,
         "dataStatus": "verified"
       },
@@ -397,8 +397,8 @@
             "red-bull"
           ]
         },
-        "points": 415,
-        "wins": 3,
+        "points": 440,
+        "wins": 4,
         "dataStatus": "verified"
       },
       {
@@ -410,7 +410,7 @@
             "mclaren"
           ]
         },
-        "points": 398,
+        "points": 431,
         "wins": 3,
         "dataStatus": "verified"
       },
@@ -436,7 +436,7 @@
             "alpine"
           ]
         },
-        "points": 69,
+        "points": 87,
         "wins": 0,
         "dataStatus": "verified"
       },
@@ -475,7 +475,7 @@
             "williams"
           ]
         },
-        "points": 12,
+        "points": 16,
         "wins": 0,
         "dataStatus": "verified"
       },
@@ -18275,7 +18275,7 @@
           "officialPole": false,
           "fastestLap": false,
           "entered": true,
-          "started": true,
+          "started": false,
           "finished": false,
           "classified": false,
           "laps": 0,
@@ -18298,6 +18298,915 @@
           "source:formula1-2026-20-starting-grid",
           "source:formula1-2026-20-fastest-laps"
         ],
+        "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
+      }
+    },
+    {
+      "id": "event:2026-21:8661869f2ca8",
+      "slug": "las-vegas",
+      "round": 21,
+      "grandPrixName": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "circuitId": "las-vegas",
+      "dataStatus": "verified",
+      "winner": {
+        "drivers": [
+          {
+            "id": "driver:max-verstappen:1f6847211200",
+            "name": "Max Verstappen",
+            "aliases": [
+              "max-verstappen"
+            ]
+          }
+        ],
+        "constructors": [
+          {
+            "id": "constructor:red-bull:8307f488a798",
+            "name": "Red Bull",
+            "aliases": [
+              "red-bull"
+            ]
+          }
+        ],
+        "laps": 50,
+        "time": "1:27:39.624",
+        "sharedDrive": false,
+        "deadHeat": false
+      },
+      "classification": [
+        {
+          "rowId": "result-v2:2026:21:1:driver:max-verstappen:1f6847211200",
+          "classificationOrder": 1,
+          "position": 1,
+          "driver": {
+            "id": "driver:max-verstappen:1f6847211200",
+            "name": "Max Verstappen",
+            "aliases": [
+              "max-verstappen"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:red-bull:8307f488a798",
+            "name": "Red Bull",
+            "aliases": [
+              "red-bull"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "3",
+          "gridPosition": 1,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "1:27:39.624",
+          "points": 25,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": true,
+          "creditedPodium": true,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:2:driver:norris:5581145e4767",
+          "classificationOrder": 2,
+          "position": 2,
+          "driver": {
+            "id": "driver:norris:5581145e4767",
+            "name": "Lando Norris",
+            "aliases": [
+              "lando-norris"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:mclaren:f3759103103f",
+            "name": "McLaren",
+            "aliases": [
+              "mclaren"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "1",
+          "gridPosition": 3,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+0.639s",
+          "points": 18,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": true,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:3:driver:piastri:45bbf3cf700f",
+          "classificationOrder": 3,
+          "position": 3,
+          "driver": {
+            "id": "driver:piastri:45bbf3cf700f",
+            "name": "Oscar Piastri",
+            "aliases": [
+              "oscar-piastri"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:mclaren:f3759103103f",
+            "name": "McLaren",
+            "aliases": [
+              "mclaren"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "81",
+          "gridPosition": 17,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+1.529s",
+          "points": 15,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": true,
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "oscar-piastri",
+            "qualifyingPosition": 7,
+            "gridPosition": 17,
+            "places": 10,
+            "reason": null
+          }
+        },
+        {
+          "rowId": "result-v2:2026:21:4:driver:antonelli:0ab4d82d3440",
+          "classificationOrder": 4,
+          "position": 4,
+          "driver": {
+            "id": "driver:antonelli:0ab4d82d3440",
+            "name": "Andrea Kimi Antonelli",
+            "aliases": [
+              "kimi-antonelli"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:mercedes:81ae28b14607",
+            "name": "Mercedes",
+            "aliases": [
+              "mercedes"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "12",
+          "gridPosition": 6,
+          "officialPole": true,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+2.574s",
+          "points": 12,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "kimi-antonelli",
+            "qualifyingPosition": 1,
+            "gridPosition": 6,
+            "places": 5,
+            "reason": null
+          }
+        },
+        {
+          "rowId": "result-v2:2026:21:5:driver:gasly:0fca70394caf",
+          "classificationOrder": 5,
+          "position": 5,
+          "driver": {
+            "id": "driver:gasly:0fca70394caf",
+            "name": "Pierre Gasly",
+            "aliases": [
+              "pierre-gasly"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:alpine:1e11dc0788a1",
+            "name": "Alpine F1 Team",
+            "aliases": [
+              "alpine"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "10",
+          "gridPosition": 8,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+2.927s",
+          "points": 10,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:6:driver:colapinto:b0daf67dc8e6",
+          "classificationOrder": 6,
+          "position": 6,
+          "driver": {
+            "id": "driver:colapinto:b0daf67dc8e6",
+            "name": "Franco Colapinto",
+            "aliases": [
+              "franco-colapinto"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:alpine:1e11dc0788a1",
+            "name": "Alpine F1 Team",
+            "aliases": [
+              "alpine"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "43",
+          "gridPosition": 9,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+7.955s",
+          "points": 8,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:7:driver:hamilton:528ad2ac33fa",
+          "classificationOrder": 7,
+          "position": 7,
+          "driver": {
+            "id": "driver:hamilton:528ad2ac33fa",
+            "name": "Lewis Hamilton",
+            "aliases": [
+              "lewis-hamilton"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:ferrari:d5aa0140c09c",
+            "name": "Ferrari",
+            "aliases": [
+              "ferrari"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "44",
+          "gridPosition": 11,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+12.795s",
+          "points": 6,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:8:driver:sainz:f4f0414a0a12",
+          "classificationOrder": 8,
+          "position": 8,
+          "driver": {
+            "id": "driver:sainz:f4f0414a0a12",
+            "name": "Carlos Sainz",
+            "aliases": [
+              "carlos-sainz"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:williams:4164dc156cb6",
+            "name": "Williams",
+            "aliases": [
+              "williams"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "55",
+          "gridPosition": 20,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+12.938s",
+          "points": 4,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "carlos-sainz",
+            "qualifyingPosition": 14,
+            "gridPosition": 20,
+            "places": 6,
+            "reason": null
+          }
+        },
+        {
+          "rowId": "result-v2:2026:21:9:driver:russell:0de59c03b0db",
+          "classificationOrder": 9,
+          "position": 9,
+          "driver": {
+            "id": "driver:russell:0de59c03b0db",
+            "name": "George Russell",
+            "aliases": [
+              "george-russell"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:mercedes:81ae28b14607",
+            "name": "Mercedes",
+            "aliases": [
+              "mercedes"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "63",
+          "gridPosition": 2,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+13.192s",
+          "points": 2,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:10:driver:leclerc:80a0e9f8790b",
+          "classificationOrder": 10,
+          "position": 10,
+          "driver": {
+            "id": "driver:leclerc:80a0e9f8790b",
+            "name": "Charles Leclerc",
+            "aliases": [
+              "charles-leclerc"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:ferrari:d5aa0140c09c",
+            "name": "Ferrari",
+            "aliases": [
+              "ferrari"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "16",
+          "gridPosition": 10,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+17.554s",
+          "points": 1,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:11:driver:hulkenberg:2b1121e9241c",
+          "classificationOrder": 11,
+          "position": 11,
+          "driver": {
+            "id": "driver:hulkenberg:2b1121e9241c",
+            "name": "Nico Hülkenberg",
+            "aliases": [
+              "nico-hulkenberg"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:audi:c53ccfbe90a3",
+            "name": "Audi",
+            "aliases": [
+              "audi"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "27",
+          "gridPosition": 12,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+22.720s",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:12:driver:bortoleto:4d5babd4495f",
+          "classificationOrder": 12,
+          "position": 12,
+          "driver": {
+            "id": "driver:bortoleto:4d5babd4495f",
+            "name": "Gabriel Bortoleto",
+            "aliases": [
+              "gabriel-bortoleto"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:audi:c53ccfbe90a3",
+            "name": "Audi",
+            "aliases": [
+              "audi"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "5",
+          "gridPosition": 13,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+28.602s",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:13:driver:bearman:77f13409c49b",
+          "classificationOrder": 13,
+          "position": 13,
+          "driver": {
+            "id": "driver:bearman:77f13409c49b",
+            "name": "Oliver Bearman",
+            "aliases": [
+              "oliver-bearman"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:haas:6657555dbb08",
+            "name": "Haas F1 Team",
+            "aliases": [
+              "haas"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "87",
+          "gridPosition": 22,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+28.843s",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:14:driver:lawson:a9641b5ad41f",
+          "classificationOrder": 14,
+          "position": 14,
+          "driver": {
+            "id": "driver:lawson:a9641b5ad41f",
+            "name": "Liam Lawson",
+            "aliases": [
+              "liam-lawson"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:rb:34926e4c6434",
+            "name": "RB F1 Team",
+            "aliases": [
+              "rb"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "30",
+          "gridPosition": 7,
+          "officialPole": false,
+          "fastestLap": true,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+36.588s",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:15:driver:hadjar:1f8ff5eef91d",
+          "classificationOrder": 15,
+          "position": 15,
+          "driver": {
+            "id": "driver:hadjar:1f8ff5eef91d",
+            "name": "Isack Hadjar",
+            "aliases": [
+              "isack-hadjar"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:red-bull:8307f488a798",
+            "name": "Red Bull",
+            "aliases": [
+              "red-bull"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "6",
+          "gridPosition": 4,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+46.488s",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:16:driver:rafael-camara:653000fe0f84",
+          "classificationOrder": 16,
+          "position": 16,
+          "driver": {
+            "id": "driver:rafael-camara:653000fe0f84",
+            "name": "Rafael Câmara",
+            "aliases": [
+              "rafael-camara"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:haas:6657555dbb08",
+            "name": "Haas F1 Team",
+            "aliases": [
+              "haas"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "51",
+          "gridPosition": 15,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+47.814s",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:17:driver:stroll:ab76996efc92",
+          "classificationOrder": 17,
+          "position": 17,
+          "driver": {
+            "id": "driver:stroll:ab76996efc92",
+            "name": "Lance Stroll",
+            "aliases": [
+              "lance-stroll"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:aston-martin:ebcdcb86f97f",
+            "name": "Aston Martin",
+            "aliases": [
+              "aston-martin"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "18",
+          "gridPosition": 21,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+68.353s",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "lance-stroll",
+            "qualifyingPosition": 20,
+            "gridPosition": 21,
+            "places": 1,
+            "reason": null
+          }
+        },
+        {
+          "rowId": "result-v2:2026:21:18:driver:bottas:cf1711492eee",
+          "classificationOrder": 18,
+          "position": 18,
+          "driver": {
+            "id": "driver:bottas:cf1711492eee",
+            "name": "Valtteri Bottas",
+            "aliases": [
+              "valtteri-bottas"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:cadillac:e6be4349c279",
+            "name": "Cadillac F1 Team",
+            "aliases": [
+              "cadillac"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "77",
+          "gridPosition": 19,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": true,
+          "classified": true,
+          "laps": 50,
+          "timeOrRetired": "+71.673s",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:19:driver:alonso:04d69c1d187a",
+          "classificationOrder": 19,
+          "position": 19,
+          "driver": {
+            "id": "driver:alonso:04d69c1d187a",
+            "name": "Fernando Alonso",
+            "aliases": [
+              "fernando-alonso"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:aston-martin:ebcdcb86f97f",
+            "name": "Aston Martin",
+            "aliases": [
+              "aston-martin"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "14",
+          "gridPosition": 18,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": false,
+          "classified": true,
+          "laps": 49,
+          "timeOrRetired": "DNF",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:20:driver:arvid-lindblad:0994b6f3b22f",
+          "classificationOrder": 20,
+          "position": "NC",
+          "driver": {
+            "id": "driver:arvid-lindblad:0994b6f3b22f",
+            "name": "Arvid Lindblad",
+            "aliases": [
+              "arvid-lindblad"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:rb:34926e4c6434",
+            "name": "RB F1 Team",
+            "aliases": [
+              "rb"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "41",
+          "gridPosition": 5,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": false,
+          "classified": false,
+          "laps": 19,
+          "timeOrRetired": "DNF",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:21:driver:perez:03c631191055",
+          "classificationOrder": 21,
+          "position": "NC",
+          "driver": {
+            "id": "driver:perez:03c631191055",
+            "name": "Sergio Pérez",
+            "aliases": [
+              "sergio-perez"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:cadillac:e6be4349c279",
+            "name": "Cadillac F1 Team",
+            "aliases": [
+              "cadillac"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "11",
+          "gridPosition": 16,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": false,
+          "classified": false,
+          "laps": 17,
+          "timeOrRetired": "DNF",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        },
+        {
+          "rowId": "result-v2:2026:21:22:driver:albon:20ec6817f0c4",
+          "classificationOrder": 22,
+          "position": "NC",
+          "driver": {
+            "id": "driver:albon:20ec6817f0c4",
+            "name": "Alexander Albon",
+            "aliases": [
+              "alexander-albon"
+            ]
+          },
+          "constructor": {
+            "id": "constructor:williams:4164dc156cb6",
+            "name": "Williams",
+            "aliases": [
+              "williams"
+            ]
+          },
+          "entrant": null,
+          "carNumber": "23",
+          "gridPosition": 14,
+          "officialPole": false,
+          "fastestLap": false,
+          "entered": true,
+          "started": true,
+          "finished": false,
+          "classified": false,
+          "laps": 0,
+          "timeOrRetired": "DNS",
+          "points": 0,
+          "sharedDrive": false,
+          "sharedDriveGroupId": null,
+          "deadHeat": false,
+          "deadHeatGroupId": null,
+          "creditedWin": false,
+          "creditedPodium": false,
+          "dataStatus": "verified"
+        }
+      ],
+      "officialEvidence": {
+        "coverage": "complete_event",
+        "sourceIds": [
+          "source:formula1-2026-21-race-result",
+          "source:formula1-2026-21-qualifying",
+          "source:formula1-2026-21-starting-grid",
+          "source:formula1-2026-21-fastest-laps"
+        ],
         "fieldSupport": {
           "classification": [
             "formula1.race_result"
@@ -18315,8 +19224,7 @@
             "formula1.fastest_laps"
           ],
           "postRaceStandings": [
-            "formula1.driver_standings",
-            "formula1.constructor_standings"
+            "fia.championship_points"
           ]
         }
       }
