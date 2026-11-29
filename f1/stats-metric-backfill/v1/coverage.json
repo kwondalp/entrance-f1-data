@@ -1,6 +1,6 @@
 {
   "schemaVersion": "stats-metric-backfill-coverage.v1",
-  "asOfRaceDate": "2026-11-22",
+  "asOfRaceDate": "2026-11-29",
   "counts": {
     "total": 144,
     "available": 144,
@@ -38,9 +38,9 @@
     }
   },
   "sourceCoverage": {
-    "archiveRaceCount": 1170,
-    "archiveClassificationRowCount": 26363,
-    "fastestLapKnownRaceCount": 453,
+    "archiveRaceCount": 1171,
+    "archiveClassificationRowCount": 26385,
+    "fastestLapKnownRaceCount": 454,
     "unknownStartClassificationRowCount": 11,
     "unknownGridClassificationRowCount": 92,
     "ambiguousSharedDriveGridGroupCount": 63,
@@ -107,7 +107,7 @@
       "openF1CrossCheckUnresolvedEventCount": 0
     },
     "openData": {
-      "mappedRaceCount": 1170,
+      "mappedRaceCount": 1171,
       "driverIdentity": {
         "sourceCount": 917,
         "resolvedCount": 788,
@@ -223,6 +223,16 @@
           "repository": "entrance-f1-data-tools",
           "relativePath": "fixtures/post-session-ledgers/2026/round-21-race.v1.json",
           "contentSha256": "4ad985fb53f1e35cca31db2f38ca5fb62f3d3a8c9784505f0bbb68d61bae7d08"
+        },
+        {
+          "repository": "entrance-f1-data-tools",
+          "relativePath": "fixtures/post-session-ledgers/2026/round-22-qualifying.v1.json",
+          "contentSha256": "65ea2291b3ac95ab3434b7be5295f873ca539d2d5e649c7a652e073052a19831"
+        },
+        {
+          "repository": "entrance-f1-data-tools",
+          "relativePath": "fixtures/post-session-ledgers/2026/round-22-race.v1.json",
+          "contentSha256": "381cb0055e8f8551c4c8e9927df6c33ae56f6acb917377f03126a46c03202427"
         },
         {
           "repository": "entrance-f1-data",
@@ -894,6 +904,34 @@
           "path": "sessions/3adeea34e0456e7a069dd6ece215e2eb9d350a5a5ab93df73555e551a86efc6d.json",
           "sha256": "3adeea34e0456e7a069dd6ece215e2eb9d350a5a5ab93df73555e551a86efc6d",
           "byteSize": 19461,
+          "publicationState": "complete"
+        },
+        {
+          "repository": "entrance-f1-data",
+          "namespace": "f1/session-results/v1",
+          "season": 2026,
+          "round": 22,
+          "session": "qualifying",
+          "raceSlug": "qatar",
+          "scheduledStartUtc": "2026-11-28T18:00:00Z",
+          "inputFingerprint": "e4f6ecb4b8893d3633ef2e4d03dab61b3c9be2b6f1ad04ad38c4ab931f0d6515",
+          "path": "sessions/7d58e48f2be188abdecc15cb7d2ab5056e2e5072640021ea0c246522f937d46d.json",
+          "sha256": "7d58e48f2be188abdecc15cb7d2ab5056e2e5072640021ea0c246522f937d46d",
+          "byteSize": 9160,
+          "publicationState": "complete"
+        },
+        {
+          "repository": "entrance-f1-data",
+          "namespace": "f1/session-results/v1",
+          "season": 2026,
+          "round": 22,
+          "session": "race",
+          "raceSlug": "qatar",
+          "scheduledStartUtc": "2026-11-29T16:00:00Z",
+          "inputFingerprint": "2edd58b3815018267de13aeb0f6d2ada4c79631990b5638f07cb1f3f404c3d8a",
+          "path": "sessions/d6d653ea4d863727164f575b83f9d0a8f616023df933acd183fb4d9dd030a648.json",
+          "sha256": "d6d653ea4d863727164f575b83f9d0a8f616023df933acd183fb4d9dd030a648",
+          "byteSize": 19854,
           "publicationState": "complete"
         },
         {

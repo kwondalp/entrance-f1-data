@@ -4,14 +4,14 @@
   "statisticId": "race_lap_records",
   "metricId": "constructorRaceLapRecords",
   "status": "partial",
-  "cutoff": "2026-11-22",
+  "cutoff": "2026-11-29",
   "completeness": {
     "current": {
-      "resultRowCount": 18,
+      "resultRowCount": 17,
       "observedCircuitConfigurationCount": 160,
       "verifiedCircuitConfigurationCount": 122,
       "excludedCircuitConfigurationCount": 38,
-      "candidateLapCount": 17300,
+      "candidateLapCount": 17322,
       "eligibleSessionTypes": [
         "race"
       ],
@@ -177,7 +177,7 @@
       "sprintExcluded": true
     }
   },
-  "rowCount": 18,
+  "rowCount": 17,
   "rows": [
     {
       "entityId": "constructor:ferrari:d5aa0140c09c",
@@ -1790,7 +1790,7 @@
     {
       "entityId": "constructor:mercedes:81ae28b14607",
       "entityName": "Mercedes",
-      "value": 15,
+      "value": 16,
       "recordOwnerships": [
         {
           "circuitConfigurationId": "bahrain-3",
@@ -2123,6 +2123,30 @@
               "lapNumber": 53,
               "driverId": "driver:hamilton:528ad2ac33fa",
               "driverName": "Lewis Hamilton",
+              "constructorId": "constructor:mercedes:81ae28b14607",
+              "constructorName": "Mercedes"
+            }
+          ]
+        },
+        {
+          "circuitConfigurationId": "yas-marina-2",
+          "tie": false,
+          "holders": [
+            {
+              "eventId": "event:2026-22:f369656347c4",
+              "eventIndex": 1170,
+              "season": 2026,
+              "round": 22,
+              "date": "2026-11-29",
+              "grandPrixName": "Qatar Grand Prix",
+              "circuitId": "lusail",
+              "circuitConfigurationId": "yas-marina-2",
+              "sessionType": "race",
+              "lapTime": "1:25.407",
+              "lapTimeMillis": 85407,
+              "lapNumber": 37,
+              "driverId": "driver:antonelli:0ab4d82d3440",
+              "driverName": "Kimi Antonelli",
               "constructorId": "constructor:mercedes:81ae28b14607",
               "constructorName": "Mercedes"
             }
@@ -3058,38 +3082,6 @@
         }
       ],
       "rank": 11
-    },
-    {
-      "entityId": "constructor:haas:6657555dbb08",
-      "entityName": "Haas F1 Team",
-      "value": 1,
-      "recordOwnerships": [
-        {
-          "circuitConfigurationId": "yas-marina-2",
-          "tie": false,
-          "holders": [
-            {
-              "eventId": "event:2024-24:f8050dd3423a",
-              "eventIndex": 1124,
-              "season": 2024,
-              "round": 24,
-              "date": "2024-12-08",
-              "grandPrixName": "Abu Dhabi Grand Prix",
-              "circuitId": "yas_marina",
-              "circuitConfigurationId": "yas-marina-2",
-              "sessionType": "race",
-              "lapTime": "1:25.637",
-              "lapTimeMillis": 85637,
-              "lapNumber": 57,
-              "driverId": "driver:kevin-magnussen:10cdaad4587a",
-              "driverName": "Kevin Magnussen",
-              "constructorId": "constructor:haas:6657555dbb08",
-              "constructorName": "Haas F1 Team"
-            }
-          ]
-        }
-      ],
-      "rank": 13
     },
     {
       "entityId": "constructor:march:373ae2f4adda",
