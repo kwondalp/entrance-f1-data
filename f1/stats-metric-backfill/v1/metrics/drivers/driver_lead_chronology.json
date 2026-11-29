@@ -4,10 +4,10 @@
   "statisticId": "driver_lead_chronology",
   "metricId": "driverLeadChronology",
   "status": "partial",
-  "cutoff": "2026-11-22",
+  "cutoff": "2026-11-29",
   "completeness": {
     "current": {
-      "resultRowCount": 1994,
+      "resultRowCount": 1998,
       "coveredSeasons": [
         1982,
         1983,
@@ -56,8 +56,8 @@
         2026
       ],
       "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-      "completeEventCount": 805,
-      "incompleteEventCount": 366,
+      "completeEventCount": 806,
+      "incompleteEventCount": 365,
       "earliestCoveredEvent": {
         "eventId": "event:1982-1:62f155f2687b",
         "eventIndex": 357,
@@ -68,18 +68,16 @@
         "circuitId": "kyalami"
       },
       "latestCoveredEvent": {
-        "eventId": "event:2026-21:8661869f2ca8",
-        "eventIndex": 1169,
+        "eventId": "event:2026-22:f369656347c4",
+        "eventIndex": 1170,
         "season": 2026,
-        "round": 21,
-        "grandPrixName": "Las Vegas Grand Prix",
-        "circuitId": "las-vegas",
-        "date": "2026-11-22"
+        "round": 22,
+        "grandPrixName": "Qatar Grand Prix",
+        "circuitId": "lusail",
+        "date": "2026-11-29"
       },
-      "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-      "pendingCurrentEventIds": [
-        "event:2026-22:f369656347c4"
-      ]
+      "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+      "pendingCurrentEventIds": []
     },
     "target": {
       "cutoff": "2026-08-23",
@@ -87,7 +85,7 @@
       "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero"
     }
   },
-  "rowCount": 1994,
+  "rowCount": 1998,
   "rows": [
     {
       "entityId": "driver:arnoux:3628c7479aa0",
@@ -70675,8 +70673,8 @@
         "circuitId": "las-vegas",
         "date": "2026-11-22"
       },
-      "circuitConfigurationId": "lusail-1",
-      "distanceKm": 5.419,
+      "circuitConfigurationId": "las-vegas-1",
+      "distanceKm": 6.201,
       "record": {
         "firstLedLap": 43,
         "lastLedLap": 43,
@@ -70707,8 +70705,8 @@
         "circuitId": "las-vegas",
         "date": "2026-11-22"
       },
-      "circuitConfigurationId": "lusail-1",
-      "distanceKm": 243.855,
+      "circuitConfigurationId": "las-vegas-1",
+      "distanceKm": 279.045,
       "record": {
         "firstLedLap": 1,
         "lastLedLap": 50,
@@ -70767,8 +70765,8 @@
         "circuitId": "las-vegas",
         "date": "2026-11-22"
       },
-      "circuitConfigurationId": "lusail-1",
-      "distanceKm": 21.676,
+      "circuitConfigurationId": "las-vegas-1",
+      "distanceKm": 24.804,
       "record": {
         "firstLedLap": 28,
         "lastLedLap": 37,
@@ -70792,6 +70790,148 @@
             "startLap": 36,
             "endLap": 37,
             "lapCount": 2,
+            "driverId": "driver:russell:0de59c03b0db",
+            "constructorId": "constructor:mercedes:81ae28b14607"
+          }
+        ],
+        "valueScope": "positively observed complete event"
+      }
+    },
+    {
+      "entityId": "driver:antonelli:0ab4d82d3440",
+      "entityName": "Kimi Antonelli",
+      "value": 22,
+      "rank": 1995,
+      "event": {
+        "eventId": "event:2026-22:f369656347c4",
+        "eventIndex": 1170,
+        "season": 2026,
+        "round": 22,
+        "grandPrixName": "Qatar Grand Prix",
+        "circuitId": "lusail",
+        "date": "2026-11-29"
+      },
+      "circuitConfigurationId": "lusail-1",
+      "distanceKm": 119.218,
+      "record": {
+        "firstLedLap": 34,
+        "lastLedLap": 57,
+        "leaderSegmentCount": 2,
+        "leaderSegments": [
+          {
+            "startLap": 34,
+            "endLap": 35,
+            "lapCount": 2,
+            "driverId": "driver:antonelli:0ab4d82d3440",
+            "constructorId": "constructor:mercedes:81ae28b14607"
+          },
+          {
+            "startLap": 38,
+            "endLap": 57,
+            "lapCount": 20,
+            "driverId": "driver:antonelli:0ab4d82d3440",
+            "constructorId": "constructor:mercedes:81ae28b14607"
+          }
+        ],
+        "valueScope": "positively observed complete event"
+      }
+    },
+    {
+      "entityId": "driver:leclerc:80a0e9f8790b",
+      "entityName": "Charles Leclerc",
+      "value": 2,
+      "rank": 1996,
+      "event": {
+        "eventId": "event:2026-22:f369656347c4",
+        "eventIndex": 1170,
+        "season": 2026,
+        "round": 22,
+        "grandPrixName": "Qatar Grand Prix",
+        "circuitId": "lusail",
+        "date": "2026-11-29"
+      },
+      "circuitConfigurationId": "lusail-1",
+      "distanceKm": 10.838,
+      "record": {
+        "firstLedLap": 12,
+        "lastLedLap": 13,
+        "leaderSegmentCount": 1,
+        "leaderSegments": [
+          {
+            "startLap": 12,
+            "endLap": 13,
+            "lapCount": 2,
+            "driverId": "driver:leclerc:80a0e9f8790b",
+            "constructorId": "constructor:ferrari:d5aa0140c09c"
+          }
+        ],
+        "valueScope": "positively observed complete event"
+      }
+    },
+    {
+      "entityId": "driver:norris:5581145e4767",
+      "entityName": "Lando Norris",
+      "value": 2,
+      "rank": 1997,
+      "event": {
+        "eventId": "event:2026-22:f369656347c4",
+        "eventIndex": 1170,
+        "season": 2026,
+        "round": 22,
+        "grandPrixName": "Qatar Grand Prix",
+        "circuitId": "lusail",
+        "date": "2026-11-29"
+      },
+      "circuitConfigurationId": "lusail-1",
+      "distanceKm": 10.838,
+      "record": {
+        "firstLedLap": 36,
+        "lastLedLap": 37,
+        "leaderSegmentCount": 1,
+        "leaderSegments": [
+          {
+            "startLap": 36,
+            "endLap": 37,
+            "lapCount": 2,
+            "driverId": "driver:norris:5581145e4767",
+            "constructorId": "constructor:mclaren:f3759103103f"
+          }
+        ],
+        "valueScope": "positively observed complete event"
+      }
+    },
+    {
+      "entityId": "driver:russell:0de59c03b0db",
+      "entityName": "George Russell",
+      "value": 31,
+      "rank": 1998,
+      "event": {
+        "eventId": "event:2026-22:f369656347c4",
+        "eventIndex": 1170,
+        "season": 2026,
+        "round": 22,
+        "grandPrixName": "Qatar Grand Prix",
+        "circuitId": "lusail",
+        "date": "2026-11-29"
+      },
+      "circuitConfigurationId": "lusail-1",
+      "distanceKm": 167.989,
+      "record": {
+        "firstLedLap": 1,
+        "lastLedLap": 33,
+        "leaderSegmentCount": 2,
+        "leaderSegments": [
+          {
+            "startLap": 1,
+            "endLap": 11,
+            "lapCount": 11,
+            "driverId": "driver:russell:0de59c03b0db",
+            "constructorId": "constructor:mercedes:81ae28b14607"
+          },
+          {
+            "startLap": 14,
+            "endLap": 33,
+            "lapCount": 20,
             "driverId": "driver:russell:0de59c03b0db",
             "constructorId": "constructor:mercedes:81ae28b14607"
           }
