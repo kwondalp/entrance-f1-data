@@ -503,9 +503,9 @@
         "screenSubstantivelyEmpty": true
       },
       "backfillCoverage": {
-        "resultRowCount": 263,
-        "observedCircuitConfigurationCount": 159,
-        "verifiedCircuitConfigurationCount": 89,
+        "resultRowCount": 264,
+        "observedCircuitConfigurationCount": 160,
+        "verifiedCircuitConfigurationCount": 90,
         "excludedCircuitConfigurationCount": 70,
         "candidateLapCount": 44253,
         "eligibleSessionTypes": [
@@ -1094,17 +1094,17 @@
       "backfillCoverage": {
         "resultRowCount": 1,
         "qualifyingResultRowCount": 27218,
-        "qualifyingValidTimeFieldCount": 37000,
+        "qualifyingValidTimeFieldCount": 37519,
         "raceFastestLapRowCount": 17343,
-        "raceFastestValidTimeCount": 17106,
-        "candidateLapCount": 54106,
+        "raceFastestValidTimeCount": 17343,
+        "candidateLapCount": 54862,
         "higherAverageSpeedCandidateCount": 0,
         "maximumAverageSpeedKph": 264.682,
         "officialHistoricalClaimCorroborated": true
       },
       "targetCoverage": {
         "coverageDescription": "1950 through the 2026 Hungarian Grand Prix, Round 11",
-        "candidateLapCount": 54106,
+        "candidateLapCount": 54862,
         "higherAverageSpeedCandidateCount": 0,
         "officialHistoricalClaimCorroborated": true
       },
@@ -1285,8 +1285,8 @@
       },
       "backfillCoverage": {
         "resultRowCount": 17,
-        "observedCircuitConfigurationCount": 159,
-        "verifiedCircuitConfigurationCount": 113,
+        "observedCircuitConfigurationCount": 160,
+        "verifiedCircuitConfigurationCount": 114,
         "excludedCircuitConfigurationCount": 46,
         "candidateLapCount": 26910,
         "eligibleSessionTypes": [
@@ -1529,8 +1529,8 @@
       },
       "backfillCoverage": {
         "resultRowCount": 18,
-        "observedCircuitConfigurationCount": 159,
-        "verifiedCircuitConfigurationCount": 121,
+        "observedCircuitConfigurationCount": 160,
+        "verifiedCircuitConfigurationCount": 122,
         "excludedCircuitConfigurationCount": 38,
         "candidateLapCount": 17343,
         "eligibleSessionTypes": [
@@ -1746,7 +1746,7 @@
           2026
         ],
         "excludedSeasons": "2021-2024: explicit rank-one fastest-lap evidence absent in the pinned source",
-        "completeEventCount": 11,
+        "completeEventCount": 12,
         "incompleteEventCount": 18,
         "earliestCoveredEvent": {
           "eventId": "event:2025-2:e05a33739015",
@@ -1758,20 +1758,20 @@
           "circuitId": "shanghai"
         },
         "latestCoveredEvent": {
-          "eventId": "event:2026-12:2e33e12944a2",
-          "eventIndex": 1160,
+          "eventId": "event:2026-17:7a9c2bcbb80e",
+          "eventIndex": 1165,
           "season": 2026,
-          "round": 12,
-          "date": "2026-08-23",
-          "grandPrixName": "Dutch Grand Prix",
-          "circuitId": "zandvoort"
+          "round": 17,
+          "grandPrixName": "Singapore Grand Prix",
+          "circuitId": "marina_bay",
+          "date": "2026-10-11"
         },
-        "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
+        "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
         "publicationStatus": "partial",
-        "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
+        "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
       },
       "evidenceClass": "C",
       "previousEvidenceState": "official_evidence_partial",
@@ -1819,8 +1819,8 @@
       },
       "backfillCoverage": {
         "resultRowCount": 18,
-        "observedCircuitConfigurationCount": 159,
-        "verifiedCircuitConfigurationCount": 113,
+        "observedCircuitConfigurationCount": 160,
+        "verifiedCircuitConfigurationCount": 114,
         "excludedCircuitConfigurationCount": 46,
         "candidateLapCount": 44253,
         "eligibleSessionTypes": [
@@ -3025,8 +3025,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -3045,19 +3045,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -3166,8 +3155,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -3186,19 +3175,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -3307,8 +3285,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -3327,19 +3305,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -3950,8 +3917,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -3970,19 +3937,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -4235,8 +4191,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -4255,19 +4211,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -4376,8 +4321,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -4396,19 +4341,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -4468,7 +4402,7 @@
         "screenSubstantivelyEmpty": true
       },
       "backfillCoverage": {
-        "resultRowCount": 1587,
+        "resultRowCount": 1610,
         "coveredSeasons": [
           1982,
           1983,
@@ -4517,8 +4451,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -4537,19 +4471,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -4658,8 +4581,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -4678,19 +4601,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -5306,8 +5218,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -5326,19 +5238,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -5404,7 +5305,7 @@
           2026
         ],
         "excludedSeasons": "2021-2024: explicit rank-one fastest-lap evidence absent in the pinned source",
-        "completeEventCount": 11,
+        "completeEventCount": 12,
         "incompleteEventCount": 18,
         "earliestCoveredEvent": {
           "eventId": "event:2025-2:e05a33739015",
@@ -5416,20 +5317,20 @@
           "circuitId": "shanghai"
         },
         "latestCoveredEvent": {
-          "eventId": "event:2026-12:2e33e12944a2",
-          "eventIndex": 1160,
+          "eventId": "event:2026-17:7a9c2bcbb80e",
+          "eventIndex": 1165,
           "season": 2026,
-          "round": 12,
-          "date": "2026-08-23",
-          "grandPrixName": "Dutch Grand Prix",
-          "circuitId": "zandvoort"
+          "round": 17,
+          "grandPrixName": "Singapore Grand Prix",
+          "circuitId": "marina_bay",
+          "date": "2026-10-11"
         },
-        "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
+        "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
         "publicationStatus": "partial",
-        "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
+        "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
       },
       "evidenceClass": "C",
       "previousEvidenceState": "official_evidence_partial",
@@ -5486,8 +5387,8 @@
           2026
         ],
         "excludedSeasons": [],
-        "completeEventCount": 29,
-        "incompleteEventCount": 1,
+        "completeEventCount": 30,
+        "incompleteEventCount": 0,
         "earliestCoveredEvent": {
           "eventId": "event:2021-10:d711fd4c5fa9",
           "eventIndex": 1044,
@@ -5498,23 +5399,21 @@
           "circuitId": "silverstone"
         },
         "latestCoveredEvent": {
-          "eventId": "event:2026-12:2e33e12944a2",
-          "eventIndex": 1160,
+          "eventId": "event:2026-17:7a9c2bcbb80e",
+          "eventIndex": 1165,
           "season": 2026,
-          "round": 12,
-          "date": "2026-08-23",
-          "grandPrixName": "Dutch Grand Prix",
-          "circuitId": "zandvoort"
+          "round": 17,
+          "grandPrixName": "Singapore Grand Prix",
+          "circuitId": "marina_bay",
+          "date": "2026-10-11"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-17:7a9c2bcbb80e"
-        ]
+        "valueScope": "Complete Sprint leader observations through 2026-10-11",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
         "publicationStatus": "complete_through_cutoff",
-        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
+        "valueScope": "Complete Sprint leader observations through 2026-10-11"
       },
       "evidenceClass": "C",
       "previousEvidenceState": "official_evidence_partial",
@@ -5552,7 +5451,7 @@
         "endSeason": 2026,
         "eventEligibility": "Every Formula 1 Sprint from the first Sprint in 2021 through the completed 2026 Dutch Grand Prix Sprint"
       },
-      "status": "partial",
+      "status": "complete_through_cutoff",
       "blockingReason": null
     },
     {
@@ -5581,8 +5480,8 @@
           2026
         ],
         "excludedSeasons": [],
-        "completeEventCount": 29,
-        "incompleteEventCount": 1,
+        "completeEventCount": 30,
+        "incompleteEventCount": 0,
         "earliestCoveredEvent": {
           "eventId": "event:2021-10:d711fd4c5fa9",
           "eventIndex": 1044,
@@ -5593,23 +5492,21 @@
           "circuitId": "silverstone"
         },
         "latestCoveredEvent": {
-          "eventId": "event:2026-12:2e33e12944a2",
-          "eventIndex": 1160,
+          "eventId": "event:2026-17:7a9c2bcbb80e",
+          "eventIndex": 1165,
           "season": 2026,
-          "round": 12,
-          "date": "2026-08-23",
-          "grandPrixName": "Dutch Grand Prix",
-          "circuitId": "zandvoort"
+          "round": 17,
+          "grandPrixName": "Singapore Grand Prix",
+          "circuitId": "marina_bay",
+          "date": "2026-10-11"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-17:7a9c2bcbb80e"
-        ]
+        "valueScope": "Complete Sprint leader observations through 2026-10-11",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
         "publicationStatus": "complete_through_cutoff",
-        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
+        "valueScope": "Complete Sprint leader observations through 2026-10-11"
       },
       "evidenceClass": "C",
       "previousEvidenceState": "official_evidence_partial",
@@ -5647,7 +5544,7 @@
         "endSeason": 2026,
         "eventEligibility": "Every Formula 1 Sprint from the first Sprint in 2021 through the completed 2026 Dutch Grand Prix Sprint"
       },
-      "status": "partial",
+      "status": "complete_through_cutoff",
       "blockingReason": null
     },
     {
@@ -6388,9 +6285,9 @@
         "screenSubstantivelyEmpty": true
       },
       "backfillCoverage": {
-        "resultRowCount": 263,
-        "observedCircuitConfigurationCount": 159,
-        "verifiedCircuitConfigurationCount": 89,
+        "resultRowCount": 264,
+        "observedCircuitConfigurationCount": 160,
+        "verifiedCircuitConfigurationCount": 90,
         "excludedCircuitConfigurationCount": 70,
         "candidateLapCount": 44253,
         "eligibleSessionTypes": [
@@ -6979,17 +6876,17 @@
       "backfillCoverage": {
         "resultRowCount": 1,
         "qualifyingResultRowCount": 27218,
-        "qualifyingValidTimeFieldCount": 37000,
+        "qualifyingValidTimeFieldCount": 37519,
         "raceFastestLapRowCount": 17343,
-        "raceFastestValidTimeCount": 17106,
-        "candidateLapCount": 54106,
+        "raceFastestValidTimeCount": 17343,
+        "candidateLapCount": 54862,
         "higherAverageSpeedCandidateCount": 0,
         "maximumAverageSpeedKph": 264.682,
         "officialHistoricalClaimCorroborated": true
       },
       "targetCoverage": {
         "coverageDescription": "1950 through the 2026 Hungarian Grand Prix, Round 11",
-        "candidateLapCount": 54106,
+        "candidateLapCount": 54862,
         "higherAverageSpeedCandidateCount": 0,
         "officialHistoricalClaimCorroborated": true
       },
@@ -7294,8 +7191,8 @@
       },
       "backfillCoverage": {
         "resultRowCount": 46,
-        "observedCircuitConfigurationCount": 159,
-        "verifiedCircuitConfigurationCount": 113,
+        "observedCircuitConfigurationCount": 160,
+        "verifiedCircuitConfigurationCount": 114,
         "excludedCircuitConfigurationCount": 46,
         "candidateLapCount": 26910,
         "eligibleSessionTypes": [
@@ -7538,8 +7435,8 @@
       },
       "backfillCoverage": {
         "resultRowCount": 57,
-        "observedCircuitConfigurationCount": 159,
-        "verifiedCircuitConfigurationCount": 121,
+        "observedCircuitConfigurationCount": 160,
+        "verifiedCircuitConfigurationCount": 122,
         "excludedCircuitConfigurationCount": 38,
         "candidateLapCount": 17343,
         "eligibleSessionTypes": [
@@ -7749,13 +7646,13 @@
         "screenSubstantivelyEmpty": true
       },
       "backfillCoverage": {
-        "resultRowCount": 5,
+        "resultRowCount": 6,
         "coveredSeasons": [
           2025,
           2026
         ],
         "excludedSeasons": "2021-2024: explicit rank-one fastest-lap evidence absent in the pinned source",
-        "completeEventCount": 11,
+        "completeEventCount": 12,
         "incompleteEventCount": 18,
         "earliestCoveredEvent": {
           "eventId": "event:2025-2:e05a33739015",
@@ -7767,20 +7664,20 @@
           "circuitId": "shanghai"
         },
         "latestCoveredEvent": {
-          "eventId": "event:2026-12:2e33e12944a2",
-          "eventIndex": 1160,
+          "eventId": "event:2026-17:7a9c2bcbb80e",
+          "eventIndex": 1165,
           "season": 2026,
-          "round": 12,
-          "date": "2026-08-23",
-          "grandPrixName": "Dutch Grand Prix",
-          "circuitId": "zandvoort"
+          "round": 17,
+          "grandPrixName": "Singapore Grand Prix",
+          "circuitId": "marina_bay",
+          "date": "2026-10-11"
         },
-        "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
+        "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
         "publicationStatus": "partial",
-        "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
+        "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
       },
       "evidenceClass": "C",
       "previousEvidenceState": "official_evidence_partial",
@@ -7828,8 +7725,8 @@
       },
       "backfillCoverage": {
         "resultRowCount": 46,
-        "observedCircuitConfigurationCount": 159,
-        "verifiedCircuitConfigurationCount": 113,
+        "observedCircuitConfigurationCount": 160,
+        "verifiedCircuitConfigurationCount": 114,
         "excludedCircuitConfigurationCount": 46,
         "candidateLapCount": 44253,
         "eligibleSessionTypes": [
@@ -8125,7 +8022,7 @@
         "screenSubstantivelyEmpty": true
       },
       "backfillCoverage": {
-        "resultRowCount": 770
+        "resultRowCount": 771
       },
       "targetCoverage": {
         "seasonCount": 77,
@@ -8966,8 +8863,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -8986,19 +8883,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -9107,8 +8993,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -9127,19 +9013,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -9418,7 +9293,7 @@
         "screenSubstantivelyEmpty": true
       },
       "backfillCoverage": {
-        "resultRowCount": 789
+        "resultRowCount": 790
       },
       "targetCoverage": {
         "seasonCount": 77,
@@ -9987,8 +9862,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -10007,19 +9882,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -10272,8 +10136,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -10292,19 +10156,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -10413,8 +10266,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -10433,19 +10286,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -10554,8 +10396,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -10574,19 +10416,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -10646,7 +10477,7 @@
         "screenSubstantivelyEmpty": true
       },
       "backfillCoverage": {
-        "resultRowCount": 1978,
+        "resultRowCount": 2004,
         "coveredSeasons": [
           1982,
           1983,
@@ -10695,8 +10526,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -10715,19 +10546,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -10836,8 +10656,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -10856,19 +10676,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -10928,7 +10737,7 @@
         "screenSubstantivelyEmpty": true
       },
       "backfillCoverage": {
-        "resultRowCount": 33,
+        "resultRowCount": 34,
         "coveredSeasons": [
           1982,
           1983,
@@ -10977,8 +10786,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -10997,19 +10806,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -11556,8 +11354,8 @@
           2026
         ],
         "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-        "completeEventCount": 797,
-        "incompleteEventCount": 375,
+        "completeEventCount": 807,
+        "incompleteEventCount": 365,
         "earliestCoveredEvent": {
           "eventId": "event:1982-1:62f155f2687b",
           "eventIndex": 357,
@@ -11576,19 +11374,8 @@
           "circuitId": "yas_marina",
           "date": "2026-12-06"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-15:f1678fdfd3bd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-19:bf96116508a0",
-          "event:2026-20:83da7601870a",
-          "event:2026-21:8661869f2ca8",
-          "event:2026-22:f369656347c4"
-        ]
+        "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
@@ -11654,7 +11441,7 @@
           2026
         ],
         "excludedSeasons": "2021-2024: explicit rank-one fastest-lap evidence absent in the pinned source",
-        "completeEventCount": 11,
+        "completeEventCount": 12,
         "incompleteEventCount": 18,
         "earliestCoveredEvent": {
           "eventId": "event:2025-2:e05a33739015",
@@ -11666,20 +11453,20 @@
           "circuitId": "shanghai"
         },
         "latestCoveredEvent": {
-          "eventId": "event:2026-12:2e33e12944a2",
-          "eventIndex": 1160,
+          "eventId": "event:2026-17:7a9c2bcbb80e",
+          "eventIndex": 1165,
           "season": 2026,
-          "round": 12,
-          "date": "2026-08-23",
-          "grandPrixName": "Dutch Grand Prix",
-          "circuitId": "zandvoort"
+          "round": 17,
+          "grandPrixName": "Singapore Grand Prix",
+          "circuitId": "marina_bay",
+          "date": "2026-10-11"
         },
-        "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
+        "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
         "publicationStatus": "partial",
-        "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
+        "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
       },
       "evidenceClass": "C",
       "previousEvidenceState": "official_evidence_partial",
@@ -11736,8 +11523,8 @@
           2026
         ],
         "excludedSeasons": [],
-        "completeEventCount": 29,
-        "incompleteEventCount": 1,
+        "completeEventCount": 30,
+        "incompleteEventCount": 0,
         "earliestCoveredEvent": {
           "eventId": "event:2021-10:d711fd4c5fa9",
           "eventIndex": 1044,
@@ -11748,23 +11535,21 @@
           "circuitId": "silverstone"
         },
         "latestCoveredEvent": {
-          "eventId": "event:2026-12:2e33e12944a2",
-          "eventIndex": 1160,
+          "eventId": "event:2026-17:7a9c2bcbb80e",
+          "eventIndex": 1165,
           "season": 2026,
-          "round": 12,
-          "date": "2026-08-23",
-          "grandPrixName": "Dutch Grand Prix",
-          "circuitId": "zandvoort"
+          "round": 17,
+          "grandPrixName": "Singapore Grand Prix",
+          "circuitId": "marina_bay",
+          "date": "2026-10-11"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-17:7a9c2bcbb80e"
-        ]
+        "valueScope": "Complete Sprint leader observations through 2026-10-11",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
         "publicationStatus": "complete_through_cutoff",
-        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
+        "valueScope": "Complete Sprint leader observations through 2026-10-11"
       },
       "evidenceClass": "C",
       "previousEvidenceState": "official_evidence_partial",
@@ -11802,7 +11587,7 @@
         "endSeason": 2026,
         "eventEligibility": "Every Formula 1 Sprint from the first Sprint in 2021 through the completed 2026 Dutch Grand Prix Sprint"
       },
-      "status": "partial",
+      "status": "complete_through_cutoff",
       "blockingReason": null
     },
     {
@@ -11831,8 +11616,8 @@
           2026
         ],
         "excludedSeasons": [],
-        "completeEventCount": 29,
-        "incompleteEventCount": 1,
+        "completeEventCount": 30,
+        "incompleteEventCount": 0,
         "earliestCoveredEvent": {
           "eventId": "event:2021-10:d711fd4c5fa9",
           "eventIndex": 1044,
@@ -11843,23 +11628,21 @@
           "circuitId": "silverstone"
         },
         "latestCoveredEvent": {
-          "eventId": "event:2026-12:2e33e12944a2",
-          "eventIndex": 1160,
+          "eventId": "event:2026-17:7a9c2bcbb80e",
+          "eventIndex": 1165,
           "season": 2026,
-          "round": 12,
-          "date": "2026-08-23",
-          "grandPrixName": "Dutch Grand Prix",
-          "circuitId": "zandvoort"
+          "round": 17,
+          "grandPrixName": "Singapore Grand Prix",
+          "circuitId": "marina_bay",
+          "date": "2026-10-11"
         },
-        "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-        "pendingCurrentEventIds": [
-          "event:2026-17:7a9c2bcbb80e"
-        ]
+        "valueScope": "Complete Sprint leader observations through 2026-10-11",
+        "pendingCurrentEventIds": []
       },
       "targetCoverage": {
         "cutoff": "2026-08-23",
         "publicationStatus": "complete_through_cutoff",
-        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
+        "valueScope": "Complete Sprint leader observations through 2026-10-11"
       },
       "evidenceClass": "C",
       "previousEvidenceState": "official_evidence_partial",
@@ -11897,7 +11680,7 @@
         "endSeason": 2026,
         "eventEligibility": "Every Formula 1 Sprint from the first Sprint in 2021 through the completed 2026 Dutch Grand Prix Sprint"
       },
-      "status": "partial",
+      "status": "complete_through_cutoff",
       "blockingReason": null
     },
     {

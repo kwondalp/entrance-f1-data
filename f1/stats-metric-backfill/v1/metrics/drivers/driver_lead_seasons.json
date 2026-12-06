@@ -56,8 +56,8 @@
         2026
       ],
       "excludedSeasons": "1950-1981 have no lap-position rows; eight later events are explicitly excluded",
-      "completeEventCount": 797,
-      "incompleteEventCount": 375,
+      "completeEventCount": 807,
+      "incompleteEventCount": 365,
       "earliestCoveredEvent": {
         "eventId": "event:1982-1:62f155f2687b",
         "eventIndex": 357,
@@ -76,19 +76,8 @@
         "circuitId": "yas_marina",
         "date": "2026-12-06"
       },
-      "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
-      "pendingCurrentEventIds": [
-        "event:2026-13:24e3e42cf8a5",
-        "event:2026-14:c5436ea4a949",
-        "event:2026-15:f1678fdfd3bd",
-        "event:2026-16:7b5791036ca8",
-        "event:2026-17:7a9c2bcbb80e",
-        "event:2026-18:5dc2f335e310",
-        "event:2026-19:bf96116508a0",
-        "event:2026-20:83da7601870a",
-        "event:2026-21:8661869f2ca8",
-        "event:2026-22:f369656347c4"
-      ]
+      "valueScope": "bounded partial totals across positively complete Grand Prix events; missing events are unknown, not zero",
+      "pendingCurrentEventIds": []
     },
     "target": {
       "cutoff": "2026-08-23",
@@ -1111,6 +1100,19 @@
       "rank": 47
     },
     {
+      "entityId": "driver:gasly:0fca70394caf",
+      "entityName": "Pierre Gasly",
+      "value": 2,
+      "seasons": [
+        2020,
+        2026
+      ],
+      "record": {
+        "valueScope": "distinct observed seasons; incomplete events remain unknown"
+      },
+      "rank": 47
+    },
+    {
       "entityId": "driver:grosjean:47652bcecb94",
       "entityName": "Romain Grosjean",
       "value": 2,
@@ -1159,7 +1161,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:giovinazzi:1f6a3b48d31c",
@@ -1171,7 +1173,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:pizzonia:12e6382a7d42",
@@ -1183,7 +1185,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:matta:9a1970495e7a",
@@ -1195,7 +1197,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:pironi:e419fd33c039",
@@ -1207,7 +1209,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:gutierrez:8297f3d8d107",
@@ -1219,7 +1221,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:gilles-villeneuve:92aad873d6ed",
@@ -1231,7 +1233,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:stroll:ab76996efc92",
@@ -1243,7 +1245,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:markus-winkelhock:4101db08ec6e",
@@ -1255,7 +1257,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:salo:781a02b584f4",
@@ -1267,7 +1269,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:piquet-jr:6a7023ce2da9",
@@ -1279,7 +1281,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:panis:b03d10e03261",
@@ -1291,7 +1293,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:maldonado:87cbc81409ca",
@@ -1303,7 +1305,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:martini:208a122d480a",
@@ -1315,19 +1317,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
-    },
-    {
-      "entityId": "driver:gasly:0fca70394caf",
-      "entityName": "Pierre Gasly",
-      "value": 1,
-      "seasons": [
-        2020
-      ],
-      "record": {
-        "valueScope": "distinct observed seasons; incomplete events remain unknown"
-      },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:bourdais:b80876a32b7b",
@@ -1339,7 +1329,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:buemi:d1230df074dd",
@@ -1351,7 +1341,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:sato:1e3f20b0ae9f",
@@ -1363,7 +1353,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     },
     {
       "entityId": "driver:tsunoda:d77287c8b9c8",
@@ -1375,7 +1365,7 @@
       "record": {
         "valueScope": "distinct observed seasons; incomplete events remain unknown"
       },
-      "rank": 62
+      "rank": 63
     }
   ]
 }
