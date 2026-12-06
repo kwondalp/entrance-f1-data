@@ -674,6 +674,16 @@
       "contentSha256": "e259d3dd28ff38dde4237a22ff52f40371e8172868e81ca931aa1dab216a4e46"
     },
     {
+      "repository": "entrance-f1-data-tools",
+      "relativePath": "fixtures/stats-lab-official-pole-corrections.v1.json",
+      "contentSha256": "090fbda8c78d03bed7aafda4bc70a87efeb42f693c28e98db7a21e7afaa2d4c6"
+    },
+    {
+      "repository": "entrance-f1-data-tools",
+      "relativePath": "docs/stats-pole-correction-20261211.v1.json",
+      "contentSha256": "2b77d69fb8de3eb8fe14caf0730e5acb99449d6c3c3ff94fa05447b75f90e2b9"
+    },
+    {
       "repository": "entrance-f1-data",
       "relativePath": "f1/stats-metric-backfill/v1/metrics/drivers/driver_lead_chronology.json",
       "contentSha256": "f3aaec446b061259cf3342b331fda16f6402636695fd929c81e832f752c51c8d"
@@ -2961,10 +2971,10 @@
         "missingEvidence": ""
       },
       "dataPath": "metrics/drivers/youngest_pole_sitters.json",
-      "sha256": "b44d7cc2226a54d44adfff530b69657c71dd769ce01a8c63c8e696ff0dfcd384",
-      "byteSize": 91937,
+      "sha256": "db551dde52955ecbf348ca4b3e6d1c2fada92baabc714f6a0ec5b96c86f88e26",
+      "byteSize": 92793,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3058,10 +3068,10 @@
         "missingEvidence": ""
       },
       "dataPath": "metrics/drivers/youngest_pole_sitters_by_nation.json",
-      "sha256": "30a03e019c1007224d3c2928806b2b3f21e312bf3bff02987425810f6779a433",
-      "byteSize": 22177,
+      "sha256": "0e486cb13760c8b34bb3b9fccf5b7a84e7d7acd93fef9132bc664ae2deb95a45",
+      "byteSize": 23091,
       "availability": "available",
-      "rowCount": 23,
+      "rowCount": 24,
       "rangeModes": [
         "all-time"
       ]
@@ -3114,10 +3124,10 @@
         "missingEvidence": ""
       },
       "dataPath": "metrics/drivers/oldest_pole_sitters.json",
-      "sha256": "faae6300012b3fbd0100cced275926b9fb8d60aee464fa73b915c414b84e2e49",
-      "byteSize": 92065,
+      "sha256": "ce30c6ab249f723fdc4fd7c2e25713d8c33d4703895ba50e1339343676d9feec",
+      "byteSize": 92921,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3196,8 +3206,8 @@
       "grouping": "entity",
       "countingUnit": "days",
       "dataPath": "metrics/drivers/longest_gap_between_poles.json",
-      "sha256": "aa88c52ab7f7cefca5513bb2c411d0d4611fd147363515f512a68f5599cac249",
-      "byteSize": 117579,
+      "sha256": "6712dcea009db0b1c4beb03937247baba78080bd963a0dee362ddf6a9d4ec531",
+      "byteSize": 117501,
       "availability": "available",
       "rowCount": 76,
       "rangeModes": [
@@ -3237,10 +3247,10 @@
       "grouping": "entity",
       "countingUnit": "seasons",
       "dataPath": "metrics/drivers/consecutive_seasons_with_a_pole.json",
-      "sha256": "1753c689e05a65399daa35ffc518733b4c2015ce2a29098c1e067e4d9787c698",
-      "byteSize": 132306,
+      "sha256": "c87806ea409fcae90ce7b58ad866c31ac4b23501cc4051d2008343e7c910b445",
+      "byteSize": 132701,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3319,10 +3329,10 @@
       "grouping": "group",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/poles_with_the_same_team.json",
-      "sha256": "a3044a27462be6f67ff91de0d4345500f236703f4bbe530f63862d6f8db6e2f8",
-      "byteSize": 174926,
+      "sha256": "a0a65e0dce5eb2ba2045a38bf3c2690ba94e47e94d8ee77e30926df782532faf",
+      "byteSize": 175408,
       "availability": "available",
-      "rowCount": 181,
+      "rowCount": 182,
       "rangeModes": [
         "all-time"
       ]
@@ -3360,10 +3370,10 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/poles_with_different_teams.json",
-      "sha256": "dfb419ace4767cd3af671270ea1b58044d510ae65bc24013534ccffa4baecc3b",
-      "byteSize": 132288,
+      "sha256": "db40467611fd24466429500de6f219605a62868f9822073f20974411cdde8cf5",
+      "byteSize": 132683,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3401,10 +3411,10 @@
       "grouping": "group",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/poles_with_the_same_engine.json",
-      "sha256": "13ee268e51a4c88c73bd9551d2a930ad3b5048caec8fc5ddbd3df9944640254b",
-      "byteSize": 168898,
+      "sha256": "a5c8ca057a112f669ab38d3e87db348489d54f7f522158b934dd67e4850c1b42",
+      "byteSize": 169353,
       "availability": "available",
-      "rowCount": 178,
+      "rowCount": 179,
       "rangeModes": [
         "all-time"
       ]
@@ -3442,10 +3452,10 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/poles_with_different_engines.json",
-      "sha256": "b680476ecac3a09b67404b131e4c5e149571183c7131a62e006fc397198c98d1",
-      "byteSize": 132293,
+      "sha256": "2421d41fda6255ffc836700e8a09a4ae12535bbe30c3389481bf3586be2f8764",
+      "byteSize": 132688,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3483,8 +3493,8 @@
       "grouping": "group",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/consecutive_poles_at_the_same_grand_prix.json",
-      "sha256": "5374f96bc88b8232ca20bfc924851db11653ec265abbc60c8ffbea254c9c37e7",
-      "byteSize": 410828,
+      "sha256": "2750a6d79510be4d78b94e31b48a52ccf7ddb7f1d10641d310e1fa3e98887ff4",
+      "byteSize": 410845,
       "availability": "available",
       "rowCount": 691,
       "rangeModes": [
@@ -3524,10 +3534,10 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/different_grands_prix_with_a_pole.json",
-      "sha256": "61fe9fe998e7bb58e71aa63fa5edef7262686c44d499e98be015182b86818428",
-      "byteSize": 132335,
+      "sha256": "1385f92ae258b58b0e4c3bba4a3d64f92fff3519f25ee85f7cd142ab06300e8f",
+      "byteSize": 132730,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3565,8 +3575,8 @@
       "grouping": "group",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/consecutive_poles_at_the_same_circuit.json",
-      "sha256": "fc6c436e2c9b77237b64b817bf6a92548e4d89d8faa40bf572d63d5f8341b4bc",
-      "byteSize": 416840,
+      "sha256": "e0e204d6d45338857532dc28af4f68bdc43b6aad68f2fbaa72f2c40d335f0f16",
+      "byteSize": 416857,
       "availability": "available",
       "rowCount": 716,
       "rangeModes": [
@@ -3606,10 +3616,10 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/different_circuits_with_a_pole.json",
-      "sha256": "35d8332b81d28a43e8e32403189bf31c783af5571b219f6f03c0c9be6506f324",
-      "byteSize": 132334,
+      "sha256": "6471ab13b3b4e4e55f09a542513d605e343374add8dd1993503240634aea3074",
+      "byteSize": 132729,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3703,10 +3713,10 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/pole_to_win_conversions.json",
-      "sha256": "af6c5c943083938616641438d184137f86300879c3373e11fc9117aaffeb22c0",
-      "byteSize": 74019,
+      "sha256": "d65f1355771a3d0d6b8cce3d4d5a9f707f748099bcc617d6c0112795321e71e6",
+      "byteSize": 74135,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3744,10 +3754,10 @@
       "grouping": "entity",
       "countingUnit": "percent",
       "dataPath": "metrics/drivers/win_rate_from_pole.json",
-      "sha256": "986034aadd2922ac77c21c084c6d87e74bb2af1bb3a1c72fd6d19db181b0e825",
-      "byteSize": 74479,
+      "sha256": "36c7f37ced175ff8a09dadce54f84a16d4b3f7ea93a08756928160878a7eb37c",
+      "byteSize": 74602,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3785,10 +3795,10 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/poles_without_a_win.json",
-      "sha256": "2f3e602ac913ae921b9eb31ec88495ed791fcb3445120933f3899473dfcdfb07",
-      "byteSize": 91854,
+      "sha256": "8cd4a8d42851d47f79ee6006a9873f6d58cbc93b263a973d693776ae67570923",
+      "byteSize": 92327,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3826,10 +3836,10 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/poles_without_starting.json",
-      "sha256": "669f66cbda1aa1f2eac7bae4756b5428139538920fd969255e3dfdecd54d0d6f",
-      "byteSize": 21854,
+      "sha256": "20624a4118cbe47b5e44010995709feea4a990b519d8ea6f831efd7c35039746",
+      "byteSize": 22047,
       "availability": "available",
-      "rowCount": 109,
+      "rowCount": 110,
       "rangeModes": [
         "all-time"
       ]
@@ -3883,8 +3893,8 @@
         }
       ],
       "dataPath": "metrics/drivers/different_pole_sitters_in_a_season.json",
-      "sha256": "5ea4d274c881444c34da245a1d489c79700d6d982f505b7b6ae9379f81e2fe2a",
-      "byteSize": 15610,
+      "sha256": "f3c7ae1669153656174bb8f8e9c09cdcc42cf8cb32095024776f334410c83003",
+      "byteSize": 15627,
       "availability": "available",
       "rowCount": 77,
       "rangeModes": [
@@ -5581,7 +5591,7 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/gps_without_a_pole.json",
-      "sha256": "858f56b98a0c272719a9385200a12f74bd6602fd127123354ceaeb7c50d3b82e",
+      "sha256": "766484c57fcd7a89ccf196afd97d27649bc60defb711bc56c987167adcedb4a0",
       "byteSize": 2205600,
       "availability": "available",
       "rowCount": 795,
@@ -5663,8 +5673,8 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/drivers/gps_without_a_win_pole_or_fastest_lap.json",
-      "sha256": "9e36de495ffc5102589a7c49b6540932fb8b09dbcc26781bddb9799d112dd244",
-      "byteSize": 2107391,
+      "sha256": "4636d717d74c5b5423e4a6af3c340782269d4b1d8eeddf57554b65bbe930b810",
+      "byteSize": 2107313,
       "availability": "available",
       "rowCount": 795,
       "rangeModes": [
@@ -6759,8 +6769,8 @@
         "missingEvidence": ""
       },
       "dataPath": "metrics/drivers/youngest_hat_trick_drivers.json",
-      "sha256": "bd7db37a46453f51b5c700e53bac40822bee176f4e925e43c4e83c923b08bfbe",
-      "byteSize": 43662,
+      "sha256": "525649958864245a45c3f9020b5e468b8acb2792cf8c939149dd1a43735a2725",
+      "byteSize": 43660,
       "availability": "available",
       "rowCount": 51,
       "rangeModes": [
@@ -7745,10 +7755,10 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/constructors/first_pole.json",
-      "sha256": "88fde7f9993dccdc0fe5e0b9276af4c52f49236d682f5ad62e3958481dd99ba0",
-      "byteSize": 30618,
+      "sha256": "195d60746ed72be22ed5f513242c9bb716af369c827e2fd5ed24a08d14c4b8e0",
+      "byteSize": 31351,
       "availability": "available",
-      "rowCount": 41,
+      "rowCount": 42,
       "rangeModes": [
         "all-time"
       ]
@@ -7786,8 +7796,8 @@
       "grouping": "entity",
       "countingUnit": "days",
       "dataPath": "metrics/constructors/longest_gap_between_poles.json",
-      "sha256": "27bb5cad0b50426f15ea4cdf390e507e8475dc76769ae0a61fa194c84756f24b",
-      "byteSize": 100516,
+      "sha256": "ee0fc7241fa9a9a1600291e25fb4bb0e05eda468ec8b3613ea345565a28fa70d",
+      "byteSize": 100438,
       "availability": "available",
       "rowCount": 27,
       "rangeModes": [
@@ -7870,10 +7880,10 @@
       "grouping": "group",
       "countingUnit": "count",
       "dataPath": "metrics/constructors/consecutive_poles_at_the_same_circuit.json",
-      "sha256": "42a4e46fcb6cb0875099d9cc67ca93d864be3fc2aabf8504a000af681de9552e",
-      "byteSize": 269989,
+      "sha256": "63c9178d96551731661c6e18d5856ce5f6ac0e93a750f9764913af05c46ad2a1",
+      "byteSize": 270458,
       "availability": "available",
-      "rowCount": 387,
+      "rowCount": 388,
       "rangeModes": [
         "all-time"
       ]
@@ -8127,8 +8137,8 @@
       "grouping": "entity",
       "countingUnit": "count",
       "dataPath": "metrics/constructors/gps_without_a_win_pole_or_fastest_lap.json",
-      "sha256": "59b776bf0f39dbcd75443f988db8b5c0ead3eeea1cdddc882cb4a4f7fc73624a",
-      "byteSize": 852694,
+      "sha256": "ff0bb25ac5ce90a00f682c825f2e2634ba8b7a12cd8b96729f33f7be84fabd18",
+      "byteSize": 852616,
       "availability": "available",
       "rowCount": 153,
       "rangeModes": [
