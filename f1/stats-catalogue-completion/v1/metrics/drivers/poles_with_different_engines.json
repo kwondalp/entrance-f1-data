@@ -3,8 +3,8 @@
   "entity": "drivers",
   "statisticId": "poles_with_different_engines",
   "metricId": "approvedDriverPolePositionsPolesWithDifferentEngines",
-  "loadedRowCount": 108,
-  "rowCount": 108,
+  "loadedRowCount": 109,
+  "rowCount": 109,
   "rows": [
     {
       "entityId": "driver:surtees:5519e1946624",
@@ -2977,6 +2977,24 @@
       }
     },
     {
+      "entityId": "driver:hadjar:1f8ff5eef91d",
+      "entityName": "Isack Hadjar",
+      "value": 1,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2026-23:574f4c5c5f9b"
+      ],
+      "rank": 49,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:hadjar:1f8ff5eef91d",
+        "sourcePath": "details/drivers/d.json",
+        "eventIds": [
+          "event:2026-23:574f4c5c5f9b"
+        ]
+      }
+    },
+    {
       "entityId": "driver:mcgrath:f9c176323e1c",
       "entityName": "Jack McGrath",
       "value": 1,
@@ -4087,20 +4105,12 @@
     "provisionalSeasonCount": 0,
     "historicalStandingsStatus": "provisional_identity_reconciliation_required",
     "asOfRaceDate": "2026-12-06",
-    "resultsArchiveManifestSha256": "679fb1c678b0c54b70d82796435c4bbe4135fb051224a7aac7a9b0c793c0212b",
+    "resultsArchiveManifestSha256": "69de7b90f27dff461cd99dd870a5303fc2ccb9f00a26b0e8d05c0ff3dff66bfc",
     "evidenceAssessment": null,
     "note": "Completed Grand Prix classifications; canonical constructor identities remain distinct.",
-    "knownExclusions": [
-      "Unbound source rows excluded from distinct values."
-    ],
-    "excludedEntityCount": 1,
+    "knownExclusions": [],
+    "excludedEntityCount": 0,
     "excludedEventCount": 0
   },
-  "exclusions": [
-    {
-      "entityId": "driver:hadjar:1f8ff5eef91d",
-      "field": "engine",
-      "reason": "Unbound source rows excluded from distinct values."
-    }
-  ]
+  "exclusions": []
 }
