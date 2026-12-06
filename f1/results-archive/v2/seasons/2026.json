@@ -7,7 +7,7 @@
   "archiveAsOfDate": "2026-12-06",
   "sourceCoverage": {
     "checkpointType": "formula1_and_fia_final_classification",
-    "sourceChecksumSha256": "0981df5f8b3b006049e3cacbb64f5abdeae4c398ee2dc7f7c5a038e7d66687a6",
+    "sourceChecksumSha256": "c76498a65d7bca6321e9eb41f1111e7fa7fa2180dc41d792ad0b2ed939d795e2",
     "statusExplanation": "Rounds 1-22 retain prior verified evidence; Round 23 reconciles to Formula1.com official classification, grid, fastest lap and standings."
   },
   "coverage": {
@@ -29,9 +29,35 @@
     }
   ],
   "championship": {
-    "dataStatus": "unsupported",
-    "drivers": [],
-    "constructors": []
+    "dataStatus": "verified",
+    "drivers": [
+      {
+        "id": "driver:antonelli:0ab4d82d3440",
+        "name": "Andrea Kimi Antonelli",
+        "aliases": [
+          "kimi-antonelli"
+        ]
+      }
+    ],
+    "constructors": [
+      {
+        "id": "constructor:mercedes:81ae28b14607",
+        "name": "Mercedes",
+        "aliases": [
+          "mercedes"
+        ]
+      }
+    ],
+    "officialEvidence": {
+      "coverage": "final_season_champion_identity",
+      "basis": "official_final_standings_after_last_round",
+      "sourceIds": [
+        "source:formula1-2026-23-race-result",
+        "source:formula1-2026-23-qualifying",
+        "source:formula1-2026-23-starting-grid",
+        "source:formula1-2026-23-fastest-laps"
+      ]
+    }
   },
   "standings": {
     "drivers": [
