@@ -3,8 +3,8 @@
   "entity": "drivers",
   "statisticId": "distance_led_by_circuit",
   "metricId": "approvedDriverRacePerformanceDistanceLedByCircuit",
-  "loadedRowCount": 874,
-  "rowCount": 874,
+  "loadedRowCount": 863,
+  "rowCount": 863,
   "rows": [
     {
       "entityId": "driver:hamilton:528ad2ac33fa",
@@ -253,7 +253,7 @@
     {
       "entityId": "driver:hamilton:528ad2ac33fa",
       "entityName": "Lewis Hamilton",
-      "value": 1757.803,
+      "value": 1763.084,
       "series": [],
       "evidenceEventIds": [
         "event:2009-17:42eed448f174",
@@ -265,7 +265,8 @@
         "event:2017-20:d644d1c6ba89",
         "event:2018-21:7cc9e3eb33b2",
         "event:2019-21:f0312a8dac89",
-        "event:2021-22:986300d4d137"
+        "event:2021-22:986300d4d137",
+        "event:2026-23:574f4c5c5f9b"
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
@@ -284,7 +285,8 @@
           "event:2017-20:d644d1c6ba89",
           "event:2018-21:7cc9e3eb33b2",
           "event:2019-21:f0312a8dac89",
-          "event:2021-22:986300d4d137"
+          "event:2021-22:986300d4d137",
+          "event:2026-23:574f4c5c5f9b"
         ]
       }
     },
@@ -405,6 +407,38 @@
       }
     },
     {
+      "entityId": "driver:max-verstappen:1f6847211200",
+      "entityName": "Max Verstappen",
+      "value": 1545.136,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2017-18:00422ed65a6b",
+        "event:2018-19:49c1e1689bd4",
+        "event:2021-18:3aaf3c8413ec",
+        "event:2022-20:319fcadb2bba",
+        "event:2023-19:ffac227f14b1",
+        "event:2024-20:f5fe57f1893a",
+        "event:2026-19:bf96116508a0"
+      ],
+      "groupId": "rodriguez",
+      "groupLabel": "Autódromo Hermanos Rodríguez",
+      "rank": 11,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:max-verstappen:1f6847211200",
+        "sourcePath": "details/drivers/d.json",
+        "eventIds": [
+          "event:2017-18:00422ed65a6b",
+          "event:2018-19:49c1e1689bd4",
+          "event:2021-18:3aaf3c8413ec",
+          "event:2022-20:319fcadb2bba",
+          "event:2023-19:ffac227f14b1",
+          "event:2024-20:f5fe57f1893a",
+          "event:2026-19:bf96116508a0"
+        ]
+      }
+    },
+    {
       "entityId": "driver:hamilton:528ad2ac33fa",
       "entityName": "Lewis Hamilton",
       "value": 1543.794,
@@ -423,7 +457,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 11,
+      "rank": 12,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -460,7 +494,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 12,
+      "rank": 13,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -494,7 +528,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 13,
+      "rank": 14,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -528,7 +562,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 14,
+      "rank": 15,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:michael-schumacher:6f4f07ba2368",
@@ -565,7 +599,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 15,
+      "rank": 16,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -581,36 +615,6 @@
           "event:2020-8:7754e51c8a5b",
           "event:2021-14:e08fdd10a891",
           "event:2023-14:86074fd29efb"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:max-verstappen:1f6847211200",
-      "entityName": "Max Verstappen",
-      "value": 1424.624,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2017-18:00422ed65a6b",
-        "event:2018-19:49c1e1689bd4",
-        "event:2021-18:3aaf3c8413ec",
-        "event:2022-20:319fcadb2bba",
-        "event:2023-19:ffac227f14b1",
-        "event:2024-20:f5fe57f1893a"
-      ],
-      "groupId": "rodriguez",
-      "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 16,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:max-verstappen:1f6847211200",
-        "sourcePath": "details/drivers/d.json",
-        "eventIds": [
-          "event:2017-18:00422ed65a6b",
-          "event:2018-19:49c1e1689bd4",
-          "event:2021-18:3aaf3c8413ec",
-          "event:2022-20:319fcadb2bba",
-          "event:2023-19:ffac227f14b1",
-          "event:2024-20:f5fe57f1893a"
         ]
       }
     },
@@ -1167,14 +1171,15 @@
     {
       "entityId": "driver:max-verstappen:1f6847211200",
       "entityName": "Max Verstappen",
-      "value": 1102.901,
+      "value": 1113.463,
       "series": [],
       "evidenceEventIds": [
         "event:2020-17:c73b67788001",
         "event:2021-22:986300d4d137",
         "event:2022-22:33970cdef478",
         "event:2023-22:4408473167ab",
-        "event:2025-24:e391c058dffd"
+        "event:2025-24:e391c058dffd",
+        "event:2026-23:574f4c5c5f9b"
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
@@ -1188,7 +1193,8 @@
           "event:2021-22:986300d4d137",
           "event:2022-22:33970cdef478",
           "event:2023-22:4408473167ab",
-          "event:2025-24:e391c058dffd"
+          "event:2025-24:e391c058dffd",
+          "event:2026-23:574f4c5c5f9b"
         ]
       }
     },
@@ -1653,6 +1659,36 @@
       }
     },
     {
+      "entityId": "driver:max-verstappen:1f6847211200",
+      "entityName": "Max Verstappen",
+      "value": 915.158,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2017-17:0bfb90287ef3",
+        "event:2021-17:c968643e008f",
+        "event:2022-19:dbc7e748455c",
+        "event:2023-18:723ffb050b3e",
+        "event:2025-19:faed7f152902",
+        "event:2026-18:5dc2f335e310"
+      ],
+      "groupId": "americas",
+      "groupLabel": "Circuit of the Americas",
+      "rank": 51,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:max-verstappen:1f6847211200",
+        "sourcePath": "details/drivers/d.json",
+        "eventIds": [
+          "event:2017-17:0bfb90287ef3",
+          "event:2021-17:c968643e008f",
+          "event:2022-19:dbc7e748455c",
+          "event:2023-18:723ffb050b3e",
+          "event:2025-19:faed7f152902",
+          "event:2026-18:5dc2f335e310"
+        ]
+      }
+    },
+    {
       "entityId": "driver:senna:97c74c7d172e",
       "entityName": "Ayrton Senna",
       "value": 913.64,
@@ -1666,7 +1702,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 51,
+      "rank": 52,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -1694,7 +1730,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 52,
+      "rank": 53,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -1705,34 +1741,6 @@
           "event:1988-7:2fa71d62784b",
           "event:1989-7:ea9eb8cfc4fa",
           "event:1990-7:bb9be1db411b"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:max-verstappen:1f6847211200",
-      "entityName": "Max Verstappen",
-      "value": 876.567,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2017-17:0bfb90287ef3",
-        "event:2021-17:c968643e008f",
-        "event:2022-19:dbc7e748455c",
-        "event:2023-18:723ffb050b3e",
-        "event:2025-19:faed7f152902"
-      ],
-      "groupId": "americas",
-      "groupLabel": "Circuit of the Americas",
-      "rank": 53,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:max-verstappen:1f6847211200",
-        "sourcePath": "details/drivers/d.json",
-        "eventIds": [
-          "event:2017-17:0bfb90287ef3",
-          "event:2021-17:c968643e008f",
-          "event:2022-19:dbc7e748455c",
-          "event:2023-18:723ffb050b3e",
-          "event:2025-19:faed7f152902"
         ]
       }
     },
@@ -2311,6 +2319,30 @@
       }
     },
     {
+      "entityId": "driver:max-verstappen:1f6847211200",
+      "entityName": "Max Verstappen",
+      "value": 768.924,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2023-21:416edd9c42d8",
+        "event:2025-22:5c5653c5c0f0",
+        "event:2026-21:8661869f2ca8"
+      ],
+      "groupId": "vegas",
+      "groupLabel": "Las Vegas Street Circuit",
+      "rank": 75,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:max-verstappen:1f6847211200",
+        "sourcePath": "details/drivers/d.json",
+        "eventIds": [
+          "event:2023-21:416edd9c42d8",
+          "event:2025-22:5c5653c5c0f0",
+          "event:2026-21:8661869f2ca8"
+        ]
+      }
+    },
+    {
       "entityId": "driver:piquet:009ec3fd7514",
       "entityName": "Nelson Piquet",
       "value": 764.712,
@@ -2323,7 +2355,7 @@
       ],
       "groupId": "jacarepagua",
       "groupLabel": "Autódromo Internacional Nelson Piquet",
-      "rank": 75,
+      "rank": 76,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -2349,7 +2381,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 76,
+      "rank": 77,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -2375,7 +2407,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 77,
+      "rank": 78,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -2405,7 +2437,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 78,
+      "rank": 79,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:michael-schumacher:6f4f07ba2368",
@@ -2435,7 +2467,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 79,
+      "rank": 80,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -2463,7 +2495,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 80,
+      "rank": 81,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
@@ -2491,7 +2523,7 @@
       ],
       "groupId": "baku",
       "groupLabel": "Baku City Circuit",
-      "rank": 81,
+      "rank": 82,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -2516,7 +2548,7 @@
       ],
       "groupId": "losail",
       "groupLabel": "Lusail International Circuit",
-      "rank": 82,
+      "rank": 83,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -2542,7 +2574,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 83,
+      "rank": 84,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -2572,7 +2604,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 84,
+      "rank": 85,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -2600,7 +2632,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 85,
+      "rank": 86,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -2625,7 +2657,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 86,
+      "rank": 87,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -2651,7 +2683,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 87,
+      "rank": 88,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -2678,7 +2710,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 88,
+      "rank": 89,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -2705,7 +2737,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 89,
+      "rank": 90,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -2732,7 +2764,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 90,
+      "rank": 91,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -2758,7 +2790,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 91,
+      "rank": 92,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -2785,7 +2817,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 92,
+      "rank": 93,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -2814,7 +2846,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 93,
+      "rank": 94,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -2842,7 +2874,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 94,
+      "rank": 95,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -2870,7 +2902,7 @@
       ],
       "groupId": "miami",
       "groupLabel": "Miami International Autodrome",
-      "rank": 95,
+      "rank": 96,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -2898,7 +2930,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 96,
+      "rank": 97,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -2927,7 +2959,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 97,
+      "rank": 98,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -2955,7 +2987,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 98,
+      "rank": 99,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -2982,7 +3014,7 @@
       ],
       "groupId": "adelaide",
       "groupLabel": "Adelaide Street Circuit",
-      "rank": 99,
+      "rank": 100,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -3009,7 +3041,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 100,
+      "rank": 101,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -3035,7 +3067,7 @@
       ],
       "groupId": "jeddah",
       "groupLabel": "Jeddah Corniche Circuit",
-      "rank": 101,
+      "rank": 102,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -3063,7 +3095,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 102,
+      "rank": 103,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -3090,7 +3122,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 103,
+      "rank": 104,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -3114,7 +3146,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 104,
+      "rank": 105,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -3139,7 +3171,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 105,
+      "rank": 106,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -3166,7 +3198,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 106,
+      "rank": 107,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -3193,7 +3225,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 107,
+      "rank": 108,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -3219,7 +3251,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 108,
+      "rank": 109,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:damon-hill:3cf4df1bacf7",
@@ -3244,7 +3276,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 109,
+      "rank": 110,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -3268,7 +3300,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 110,
+      "rank": 111,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -3292,7 +3324,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 111,
+      "rank": 112,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -3318,7 +3350,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 112,
+      "rank": 113,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -3344,7 +3376,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 113,
+      "rank": 114,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -3367,7 +3399,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 114,
+      "rank": 115,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -3390,7 +3422,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 115,
+      "rank": 116,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -3414,7 +3446,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 116,
+      "rank": 117,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -3437,7 +3469,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 117,
+      "rank": 118,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -3462,7 +3494,7 @@
       ],
       "groupId": "americas",
       "groupLabel": "Circuit of the Americas",
-      "rank": 118,
+      "rank": 119,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
@@ -3488,7 +3520,7 @@
       ],
       "groupId": "phoenix",
       "groupLabel": "Phoenix Street Circuit",
-      "rank": 119,
+      "rank": 120,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -3511,7 +3543,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 120,
+      "rank": 121,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -3535,7 +3567,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 121,
+      "rank": 122,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -3560,7 +3592,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 122,
+      "rank": 123,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -3584,7 +3616,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 123,
+      "rank": 124,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -3609,7 +3641,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 124,
+      "rank": 125,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:berger:721f3dbb508a",
@@ -3634,7 +3666,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 125,
+      "rank": 126,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -3657,7 +3689,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 126,
+      "rank": 127,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -3680,7 +3712,7 @@
       ],
       "groupId": "sochi",
       "groupLabel": "Sochi Autodrom",
-      "rank": 127,
+      "rank": 128,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -3705,7 +3737,7 @@
       ],
       "groupId": "jacarepagua",
       "groupLabel": "Autódromo Internacional Nelson Piquet",
-      "rank": 128,
+      "rank": 129,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -3732,7 +3764,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 129,
+      "rank": 130,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -3758,7 +3790,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 130,
+      "rank": 131,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -3784,7 +3816,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 131,
+      "rank": 132,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -3809,7 +3841,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 132,
+      "rank": 133,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -3832,7 +3864,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 133,
+      "rank": 134,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -3859,7 +3891,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 134,
+      "rank": 135,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -3887,7 +3919,7 @@
       ],
       "groupId": "detroit",
       "groupLabel": "Detroit Street Circuit",
-      "rank": 135,
+      "rank": 136,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -3915,7 +3947,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 136,
+      "rank": 137,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -3943,7 +3975,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 137,
+      "rank": 138,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -3967,7 +3999,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 138,
+      "rank": 139,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -3992,7 +4024,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 139,
+      "rank": 140,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -4019,7 +4051,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 140,
+      "rank": 141,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:damon-hill:3cf4df1bacf7",
@@ -4044,7 +4076,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 141,
+      "rank": 142,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -4068,7 +4100,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 142,
+      "rank": 143,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -4094,7 +4126,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 143,
+      "rank": 144,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -4120,7 +4152,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 144,
+      "rank": 145,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -4145,7 +4177,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 145,
+      "rank": 146,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
@@ -4169,7 +4201,7 @@
       ],
       "groupId": "brands_hatch",
       "groupLabel": "Brands Hatch",
-      "rank": 146,
+      "rank": 147,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -4193,7 +4225,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 147,
+      "rank": 148,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alesi:81d9c1b96672",
@@ -4218,7 +4250,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 148,
+      "rank": 149,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -4241,7 +4273,7 @@
       ],
       "groupId": "jerez",
       "groupLabel": "Circuito de Jerez",
-      "rank": 149,
+      "rank": 150,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -4265,7 +4297,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 150,
+      "rank": 151,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -4275,28 +4307,6 @@
           "event:1996-5:f3f31923a481",
           "event:1998-4:4ab51cee0678",
           "event:1999-3:292b7f3ca56c"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:max-verstappen:1f6847211200",
-      "entityName": "Max Verstappen",
-      "value": 489.879,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2023-21:416edd9c42d8",
-        "event:2025-22:5c5653c5c0f0"
-      ],
-      "groupId": "vegas",
-      "groupLabel": "Las Vegas Street Circuit",
-      "rank": 151,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:max-verstappen:1f6847211200",
-        "sourcePath": "details/drivers/d.json",
-        "eventIds": [
-          "event:2023-21:416edd9c42d8",
-          "event:2025-22:5c5653c5c0f0"
         ]
       }
     },
@@ -5549,6 +5559,28 @@
       }
     },
     {
+      "entityId": "driver:norris:5581145e4767",
+      "entityName": "Lando Norris",
+      "value": 390.794,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2024-24:f8050dd3423a",
+        "event:2026-23:574f4c5c5f9b"
+      ],
+      "groupId": "yas_marina",
+      "groupLabel": "Yas Marina Circuit",
+      "rank": 203,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:norris:5581145e4767",
+        "sourcePath": "details/drivers/f.json",
+        "eventIds": [
+          "event:2024-24:f8050dd3423a",
+          "event:2026-23:574f4c5c5f9b"
+        ]
+      }
+    },
+    {
       "entityId": "driver:berger:721f3dbb508a",
       "entityName": "Gerhard Berger",
       "value": 387.6,
@@ -5559,7 +5591,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 203,
+      "rank": 204,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:berger:721f3dbb508a",
@@ -5582,7 +5614,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 204,
+      "rank": 205,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -5606,7 +5638,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 205,
+      "rank": 206,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -5632,7 +5664,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 205,
+      "rank": 206,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -5658,7 +5690,7 @@
       ],
       "groupId": "baku",
       "groupLabel": "Baku City Circuit",
-      "rank": 207,
+      "rank": 208,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -5681,7 +5713,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 208,
+      "rank": 209,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -5704,7 +5736,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 209,
+      "rank": 210,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -5728,7 +5760,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 210,
+      "rank": 211,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:damon-hill:3cf4df1bacf7",
@@ -5752,7 +5784,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 211,
+      "rank": 212,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -5775,7 +5807,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 212,
+      "rank": 213,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -5797,7 +5829,7 @@
       ],
       "groupId": "jeddah",
       "groupLabel": "Jeddah Corniche Circuit",
-      "rank": 213,
+      "rank": 214,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -5819,7 +5851,7 @@
       ],
       "groupId": "portimao",
       "groupLabel": "Algarve International Circuit",
-      "rank": 214,
+      "rank": 215,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -5843,7 +5875,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 215,
+      "rank": 216,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -5868,7 +5900,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 216,
+      "rank": 217,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -5891,7 +5923,7 @@
       ],
       "groupId": "kyalami",
       "groupLabel": "Kyalami Racing Circuit",
-      "rank": 217,
+      "rank": 218,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -5913,7 +5945,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 218,
+      "rank": 219,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -5937,7 +5969,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 219,
+      "rank": 220,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
@@ -5961,7 +5993,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 220,
+      "rank": 221,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -5984,7 +6016,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 221,
+      "rank": 222,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -6007,7 +6039,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 222,
+      "rank": 223,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -6030,7 +6062,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 223,
+      "rank": 224,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -6054,7 +6086,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 224,
+      "rank": 225,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -6078,7 +6110,7 @@
       ],
       "groupId": "zandvoort",
       "groupLabel": "Circuit Park Zandvoort",
-      "rank": 225,
+      "rank": 226,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -6102,7 +6134,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 226,
+      "rank": 227,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -6125,7 +6157,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 227,
+      "rank": 228,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -6148,7 +6180,7 @@
       ],
       "groupId": "adelaide",
       "groupLabel": "Adelaide Street Circuit",
-      "rank": 228,
+      "rank": 229,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -6172,7 +6204,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 229,
+      "rank": 230,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -6195,7 +6227,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 230,
+      "rank": 231,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:villeneuve:5349509be1a5",
@@ -6217,7 +6249,7 @@
       ],
       "groupId": "sochi",
       "groupLabel": "Sochi Autodrom",
-      "rank": 231,
+      "rank": 232,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -6239,7 +6271,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 232,
+      "rank": 233,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -6261,7 +6293,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 233,
+      "rank": 234,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -6283,7 +6315,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 234,
+      "rank": 235,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -6305,7 +6337,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 235,
+      "rank": 236,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -6327,7 +6359,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 236,
+      "rank": 237,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -6349,7 +6381,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 237,
+      "rank": 238,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -6371,7 +6403,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 238,
+      "rank": 239,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -6394,7 +6426,7 @@
       ],
       "groupId": "zandvoort",
       "groupLabel": "Circuit Park Zandvoort",
-      "rank": 239,
+      "rank": 240,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -6419,7 +6451,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 240,
+      "rank": 241,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -6444,7 +6476,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 241,
+      "rank": 242,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -6453,6 +6485,28 @@
           "event:2024-13:50d19c94a6f4",
           "event:2025-14:62425562d11c",
           "event:2026-11:e63cf3e76869"
+        ]
+      }
+    },
+    {
+      "entityId": "driver:russell:0de59c03b0db",
+      "entityName": "George Russell",
+      "value": 328.653,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2024-22:364548393e81",
+        "event:2026-21:8661869f2ca8"
+      ],
+      "groupId": "vegas",
+      "groupLabel": "Las Vegas Street Circuit",
+      "rank": 243,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:russell:0de59c03b0db",
+        "sourcePath": "details/drivers/8.json",
+        "eventIds": [
+          "event:2024-22:364548393e81",
+          "event:2026-21:8661869f2ca8"
         ]
       }
     },
@@ -6467,7 +6521,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 242,
+      "rank": 244,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -6490,7 +6544,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 243,
+      "rank": 245,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -6513,7 +6567,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 244,
+      "rank": 246,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -6535,7 +6589,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 245,
+      "rank": 247,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -6558,7 +6612,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 246,
+      "rank": 248,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -6581,7 +6635,7 @@
       ],
       "groupId": "zandvoort",
       "groupLabel": "Circuit Park Zandvoort",
-      "rank": 247,
+      "rank": 249,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -6605,7 +6659,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 248,
+      "rank": 250,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -6615,6 +6669,28 @@
           "event:2006-3:83e582d8c59d",
           "event:2007-1:4f36ead3868a",
           "event:2013-1:02f42220367e"
+        ]
+      }
+    },
+    {
+      "entityId": "driver:max-verstappen:1f6847211200",
+      "entityName": "Max Verstappen",
+      "value": 320.663,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2018-15:71c758bcbb38",
+        "event:2026-17:7a9c2bcbb80e"
+      ],
+      "groupId": "marina_bay",
+      "groupLabel": "Marina Bay Street Circuit",
+      "rank": 251,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:max-verstappen:1f6847211200",
+        "sourcePath": "details/drivers/d.json",
+        "eventIds": [
+          "event:2018-15:71c758bcbb38",
+          "event:2026-17:7a9c2bcbb80e"
         ]
       }
     },
@@ -6630,7 +6706,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 249,
+      "rank": 252,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:damon-hill:3cf4df1bacf7",
@@ -6653,7 +6729,7 @@
       ],
       "groupId": "kyalami",
       "groupLabel": "Kyalami Racing Circuit",
-      "rank": 250,
+      "rank": 253,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -6675,7 +6751,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 251,
+      "rank": 254,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -6697,7 +6773,7 @@
       ],
       "groupId": "jerez",
       "groupLabel": "Circuito de Jerez",
-      "rank": 252,
+      "rank": 255,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -6720,7 +6796,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 253,
+      "rank": 256,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -6744,7 +6820,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 254,
+      "rank": 257,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -6767,7 +6843,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 255,
+      "rank": 258,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -6791,7 +6867,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 256,
+      "rank": 259,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -6815,7 +6891,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 257,
+      "rank": 260,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -6837,7 +6913,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 258,
+      "rank": 261,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -6859,7 +6935,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 259,
+      "rank": 262,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -6880,7 +6956,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 260,
+      "rank": 263,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -6904,7 +6980,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 261,
+      "rank": 264,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -6928,7 +7004,7 @@
       ],
       "groupId": "kyalami",
       "groupLabel": "Kyalami Racing Circuit",
-      "rank": 262,
+      "rank": 265,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -6948,7 +7024,7 @@
       ],
       "groupId": "losail",
       "groupLabel": "Lusail International Circuit",
-      "rank": 263,
+      "rank": 266,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -6968,7 +7044,7 @@
       ],
       "groupId": "galvez",
       "groupLabel": "Autódromo Juan y Oscar Gálvez",
-      "rank": 264,
+      "rank": 267,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:damon-hill:3cf4df1bacf7",
@@ -6988,33 +7064,13 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 265,
+      "rank": 268,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
         "sourcePath": "details/drivers/6.json",
         "eventIds": [
           "event:2014-10:ea416c13dd74"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:norris:5581145e4767",
-      "entityName": "Lando Norris",
-      "value": 306.298,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2024-24:f8050dd3423a"
-      ],
-      "groupId": "yas_marina",
-      "groupLabel": "Yas Marina Circuit",
-      "rank": 266,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:norris:5581145e4767",
-        "sourcePath": "details/drivers/f.json",
-        "eventIds": [
-          "event:2024-24:f8050dd3423a"
         ]
       }
     },
@@ -7028,7 +7084,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 267,
+      "rank": 269,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -7048,7 +7104,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 267,
+      "rank": 269,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -7068,7 +7124,7 @@
       ],
       "groupId": "baku",
       "groupLabel": "Baku City Circuit",
-      "rank": 269,
+      "rank": 271,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -7088,7 +7144,7 @@
       ],
       "groupId": "baku",
       "groupLabel": "Baku City Circuit",
-      "rank": 269,
+      "rank": 271,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -7108,7 +7164,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 271,
+      "rank": 273,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -7128,33 +7184,13 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 272,
+      "rank": 274,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:boutsen:956ebe879bfd",
         "sourcePath": "details/drivers/a.json",
         "eventIds": [
           "event:1990-10:fe1d33cbf821"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:max-verstappen:1f6847211200",
-      "entityName": "Max Verstappen",
-      "value": 305.474,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-17:7a9c2bcbb80e"
-      ],
-      "groupId": "marina-bay",
-      "groupLabel": "Marina Bay Street Circuit",
-      "rank": 273,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:max-verstappen:1f6847211200",
-        "sourcePath": "details/drivers/d.json",
-        "eventIds": [
-          "event:2026-17:7a9c2bcbb80e"
         ]
       }
     },
@@ -7168,7 +7204,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 274,
+      "rank": 275,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -7188,33 +7224,13 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 275,
+      "rank": 276,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
         "sourcePath": "details/drivers/4.json",
         "eventIds": [
           "event:2011-4:44948113e9e0"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:russell:0de59c03b0db",
-      "entityName": "George Russell",
-      "value": 303.849,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2024-22:364548393e81"
-      ],
-      "groupId": "vegas",
-      "groupLabel": "Las Vegas Street Circuit",
-      "rank": 276,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:russell:0de59c03b0db",
-        "sourcePath": "details/drivers/8.json",
-        "eventIds": [
-          "event:2024-22:364548393e81"
         ]
       }
     },
@@ -7835,26 +7851,6 @@
       }
     },
     {
-      "entityId": "driver:max-verstappen:1f6847211200",
-      "entityName": "Max Verstappen",
-      "value": 279.045,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-21:8661869f2ca8"
-      ],
-      "groupId": "las-vegas",
-      "groupLabel": "Las Vegas Street Circuit",
-      "rank": 306,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:max-verstappen:1f6847211200",
-        "sourcePath": "details/drivers/d.json",
-        "eventIds": [
-          "event:2026-21:8661869f2ca8"
-        ]
-      }
-    },
-    {
       "entityId": "driver:ricciardo:677e1f07679b",
       "entityName": "Daniel Ricciardo",
       "value": 278.064,
@@ -7864,7 +7860,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 307,
+      "rank": 306,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -7884,7 +7880,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 308,
+      "rank": 307,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -7907,7 +7903,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 309,
+      "rank": 308,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -7932,7 +7928,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 310,
+      "rank": 309,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -7954,7 +7950,7 @@
       ],
       "groupId": "indianapolis",
       "groupLabel": "Indianapolis Motor Speedway",
-      "rank": 311,
+      "rank": 310,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -7975,7 +7971,7 @@
       ],
       "groupId": "valencia",
       "groupLabel": "Valencia Street Circuit",
-      "rank": 312,
+      "rank": 311,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -7997,7 +7993,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 313,
+      "rank": 312,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -8021,7 +8017,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 314,
+      "rank": 313,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -8044,7 +8040,7 @@
       ],
       "groupId": "zolder",
       "groupLabel": "Circuit Zolder",
-      "rank": 315,
+      "rank": 314,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -8064,7 +8060,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 316,
+      "rank": 315,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -8082,9 +8078,9 @@
       "evidenceEventIds": [
         "event:2026-18:5dc2f335e310"
       ],
-      "groupId": "circuit-of-the-americas",
+      "groupId": "americas",
       "groupLabel": "Circuit of the Americas",
-      "rank": 317,
+      "rank": 316,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -8104,7 +8100,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 318,
+      "rank": 317,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -8125,7 +8121,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 319,
+      "rank": 318,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -8148,7 +8144,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 319,
+      "rank": 318,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -8175,7 +8171,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 321,
+      "rank": 320,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -8205,7 +8201,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 322,
+      "rank": 321,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -8230,7 +8226,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 323,
+      "rank": 322,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:villeneuve:5349509be1a5",
@@ -8251,7 +8247,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 324,
+      "rank": 323,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -8272,7 +8268,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 325,
+      "rank": 324,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -8292,7 +8288,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 326,
+      "rank": 325,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -8312,7 +8308,7 @@
       ],
       "groupId": "mugello",
       "groupLabel": "Autodromo Internazionale del Mugello",
-      "rank": 327,
+      "rank": 326,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -8332,7 +8328,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 328,
+      "rank": 327,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -8353,7 +8349,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 329,
+      "rank": 328,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -8374,7 +8370,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 330,
+      "rank": 329,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -8396,7 +8392,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 331,
+      "rank": 330,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -8419,7 +8415,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 332,
+      "rank": 331,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -8440,7 +8436,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 333,
+      "rank": 332,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -8461,7 +8457,7 @@
       ],
       "groupId": "miami",
       "groupLabel": "Miami International Autodrome",
-      "rank": 334,
+      "rank": 333,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -8483,7 +8479,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 335,
+      "rank": 334,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -8507,7 +8503,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 336,
+      "rank": 335,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -8535,7 +8531,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 337,
+      "rank": 336,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -8565,7 +8561,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 338,
+      "rank": 337,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -8591,7 +8587,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 339,
+      "rank": 338,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -8615,7 +8611,7 @@
       ],
       "groupId": "baku",
       "groupLabel": "Baku City Circuit",
-      "rank": 340,
+      "rank": 339,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -8642,7 +8638,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 341,
+      "rank": 340,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -8666,7 +8662,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 342,
+      "rank": 341,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -8686,7 +8682,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 343,
+      "rank": 342,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -8709,7 +8705,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 344,
+      "rank": 343,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -8719,6 +8715,30 @@
           "event:1995-12:41c5a4cd154e",
           "event:1997-13:a0d9a615c9aa",
           "event:1998-14:9ef287e9e05b"
+        ]
+      }
+    },
+    {
+      "entityId": "driver:leclerc:80a0e9f8790b",
+      "entityName": "Charles Leclerc",
+      "value": 253.936,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2019-18:0118a6abfbc9",
+        "event:2023-19:ffac227f14b1",
+        "event:2026-19:bf96116508a0"
+      ],
+      "groupId": "rodriguez",
+      "groupLabel": "Autódromo Hermanos Rodríguez",
+      "rank": 344,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:leclerc:80a0e9f8790b",
+        "sourcePath": "details/drivers/5.json",
+        "eventIds": [
+          "event:2019-18:0118a6abfbc9",
+          "event:2023-19:ffac227f14b1",
+          "event:2026-19:bf96116508a0"
         ]
       }
     },
@@ -9845,6 +9865,28 @@
       }
     },
     {
+      "entityId": "driver:piastri:45bbf3cf700f",
+      "entityName": "Oscar Piastri",
+      "value": 200.678,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2025-24:e391c058dffd",
+        "event:2026-23:574f4c5c5f9b"
+      ],
+      "groupId": "yas_marina",
+      "groupLabel": "Yas Marina Circuit",
+      "rank": 396,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:piastri:45bbf3cf700f",
+        "sourcePath": "details/drivers/a.json",
+        "eventIds": [
+          "event:2025-24:e391c058dffd",
+          "event:2026-23:574f4c5c5f9b"
+        ]
+      }
+    },
+    {
       "entityId": "driver:russell:0de59c03b0db",
       "entityName": "George Russell",
       "value": 200.564,
@@ -9855,7 +9897,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 396,
+      "rank": 397,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -9876,7 +9918,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 397,
+      "rank": 398,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -9897,7 +9939,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 398,
+      "rank": 399,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -9921,7 +9963,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 399,
+      "rank": 400,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -9945,7 +9987,7 @@
       ],
       "groupId": "sochi",
       "groupLabel": "Sochi Autodrom",
-      "rank": 400,
+      "rank": 401,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
@@ -9968,7 +10010,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 401,
+      "rank": 402,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -9990,7 +10032,7 @@
       ],
       "groupId": "baku",
       "groupLabel": "Baku City Circuit",
-      "rank": 402,
+      "rank": 403,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -10010,7 +10052,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 403,
+      "rank": 404,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -10031,7 +10073,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 404,
+      "rank": 405,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -10054,7 +10096,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 405,
+      "rank": 406,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -10077,7 +10119,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 406,
+      "rank": 407,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:tambay:da914d6b903c",
@@ -10099,7 +10141,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 407,
+      "rank": 408,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:damon-hill:3cf4df1bacf7",
@@ -10121,7 +10163,7 @@
       ],
       "groupId": "valencia",
       "groupLabel": "Valencia Street Circuit",
-      "rank": 408,
+      "rank": 409,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -10144,7 +10186,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 409,
+      "rank": 410,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -10167,7 +10209,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 410,
+      "rank": 411,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -10189,7 +10231,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 411,
+      "rank": 412,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
@@ -10213,7 +10255,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 412,
+      "rank": 413,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -10236,7 +10278,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 413,
+      "rank": 414,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -10256,7 +10298,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 414,
+      "rank": 415,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -10280,7 +10322,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 415,
+      "rank": 416,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -10304,7 +10346,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 416,
+      "rank": 417,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:michael-schumacher:6f4f07ba2368",
@@ -10324,7 +10366,7 @@
       ],
       "groupId": "okayama",
       "groupLabel": "Okayama International Circuit",
-      "rank": 417,
+      "rank": 418,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -10344,7 +10386,7 @@
       ],
       "groupId": "losail",
       "groupLabel": "Lusail International Circuit",
-      "rank": 418,
+      "rank": 419,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -10364,7 +10406,7 @@
       ],
       "groupId": "dijon",
       "groupLabel": "Dijon-Prenois",
-      "rank": 419,
+      "rank": 420,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:tambay:da914d6b903c",
@@ -10384,7 +10426,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 420,
+      "rank": 421,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:frentzen:e499a12f83f0",
@@ -10406,7 +10448,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 421,
+      "rank": 422,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -10429,7 +10471,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 422,
+      "rank": 423,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:berger:721f3dbb508a",
@@ -10450,7 +10492,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 422,
+      "rank": 423,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -10470,7 +10512,7 @@
       ],
       "groupId": "sochi",
       "groupLabel": "Sochi Autodrom",
-      "rank": 424,
+      "rank": 425,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -10491,7 +10533,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 425,
+      "rank": 426,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -10514,7 +10556,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 426,
+      "rank": 427,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -10538,7 +10580,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 427,
+      "rank": 428,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -10563,7 +10605,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 428,
+      "rank": 429,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:berger:721f3dbb508a",
@@ -10586,7 +10628,7 @@
       ],
       "groupId": "madring",
       "groupLabel": "Circuito de Madring",
-      "rank": 429,
+      "rank": 430,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -10606,7 +10648,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 430,
+      "rank": 431,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -10628,7 +10670,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 431,
+      "rank": 432,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -10650,7 +10692,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 432,
+      "rank": 433,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:maldonado:87cbc81409ca",
@@ -10670,7 +10712,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 433,
+      "rank": 434,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -10690,7 +10732,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 434,
+      "rank": 435,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:capelli:89a05e194274",
@@ -10710,7 +10752,7 @@
       ],
       "groupId": "americas",
       "groupLabel": "Circuit of the Americas",
-      "rank": 435,
+      "rank": 436,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -10730,7 +10772,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 436,
+      "rank": 437,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:stroll:ab76996efc92",
@@ -10748,9 +10790,9 @@
       "evidenceEventIds": [
         "event:2026-22:f369656347c4"
       ],
-      "groupId": "lusail",
+      "groupId": "losail",
       "groupLabel": "Lusail International Circuit",
-      "rank": 437,
+      "rank": 438,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -10772,7 +10814,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 438,
+      "rank": 439,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
@@ -10795,7 +10837,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 439,
+      "rank": 440,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -10816,7 +10858,7 @@
       ],
       "groupId": "kyalami",
       "groupLabel": "Kyalami Racing Circuit",
-      "rank": 440,
+      "rank": 441,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -10837,7 +10879,7 @@
       ],
       "groupId": "portimao",
       "groupLabel": "Algarve International Circuit",
-      "rank": 441,
+      "rank": 442,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -10858,7 +10900,7 @@
       ],
       "groupId": "miami",
       "groupLabel": "Miami International Autodrome",
-      "rank": 442,
+      "rank": 443,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -10879,7 +10921,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 443,
+      "rank": 444,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -10900,7 +10942,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 444,
+      "rank": 445,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -10920,7 +10962,7 @@
       ],
       "groupId": "phoenix",
       "groupLabel": "Phoenix Street Circuit",
-      "rank": 445,
+      "rank": 446,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -10941,7 +10983,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 446,
+      "rank": 447,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:frentzen:e499a12f83f0",
@@ -10962,7 +11004,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 447,
+      "rank": 448,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -10982,7 +11024,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 448,
+      "rank": 449,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -11002,7 +11044,7 @@
       ],
       "groupId": "zandvoort",
       "groupLabel": "Circuit Park Zandvoort",
-      "rank": 449,
+      "rank": 450,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:lauda:a96b8acf8741",
@@ -11023,7 +11065,7 @@
       ],
       "groupId": "detroit",
       "groupLabel": "Detroit Street Circuit",
-      "rank": 450,
+      "rank": 451,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:mansell:66de70fd9557",
@@ -11044,7 +11086,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 451,
+      "rank": 452,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:fisichella:5825d809a2e3",
@@ -11064,7 +11106,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 452,
+      "rank": 453,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:tambay:da914d6b903c",
@@ -11085,7 +11127,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 453,
+      "rank": 454,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:gasly:0fca70394caf",
@@ -11106,7 +11148,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 454,
+      "rank": 455,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -11127,7 +11169,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 455,
+      "rank": 456,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:lauda:a96b8acf8741",
@@ -11148,7 +11190,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 455,
+      "rank": 456,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -11168,7 +11210,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 457,
+      "rank": 458,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -11188,7 +11230,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 458,
+      "rank": 459,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:grosjean:47652bcecb94",
@@ -11209,7 +11251,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 459,
+      "rank": 460,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hulkenberg:2b1121e9241c",
@@ -11230,7 +11272,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 460,
+      "rank": 461,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -11251,7 +11293,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 461,
+      "rank": 462,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -11273,7 +11315,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 462,
+      "rank": 463,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -11294,7 +11336,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 463,
+      "rank": 464,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:berger:721f3dbb508a",
@@ -11314,7 +11356,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 464,
+      "rank": 465,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -11335,7 +11377,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 465,
+      "rank": 466,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:villeneuve:5349509be1a5",
@@ -11356,7 +11398,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 466,
+      "rank": 467,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -11376,7 +11418,7 @@
       ],
       "groupId": "jacarepagua",
       "groupLabel": "Autódromo Internacional Nelson Piquet",
-      "rank": 467,
+      "rank": 468,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:gilles-villeneuve:92aad873d6ed",
@@ -11396,7 +11438,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 468,
+      "rank": 469,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:frentzen:e499a12f83f0",
@@ -11417,7 +11459,7 @@
       ],
       "groupId": "americas",
       "groupLabel": "Circuit of the Americas",
-      "rank": 469,
+      "rank": 470,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -11438,7 +11480,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 470,
+      "rank": 471,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -11458,7 +11500,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 471,
+      "rank": 472,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -11478,7 +11520,7 @@
       ],
       "groupId": "sochi",
       "groupLabel": "Sochi Autodrom",
-      "rank": 472,
+      "rank": 473,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
@@ -11498,7 +11540,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 473,
+      "rank": 474,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -11518,7 +11560,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 474,
+      "rank": 475,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -11539,7 +11581,7 @@
       ],
       "groupId": "adelaide",
       "groupLabel": "Adelaide Street Circuit",
-      "rank": 475,
+      "rank": 476,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:michael-schumacher:6f4f07ba2368",
@@ -11560,7 +11602,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 476,
+      "rank": 477,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -11580,7 +11622,7 @@
       ],
       "groupId": "las_vegas",
       "groupLabel": "Caesars Palace",
-      "rank": 477,
+      "rank": 478,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -11600,7 +11642,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 478,
+      "rank": 479,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:irvine:3492559d3bf9",
@@ -11621,7 +11663,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 479,
+      "rank": 480,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -11629,28 +11671,6 @@
         "eventIds": [
           "event:2002-1:8a55395f9b3c",
           "event:2003-1:d3229e097d75"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:leclerc:80a0e9f8790b",
-      "entityName": "Charles Leclerc",
-      "value": 137.728,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2019-18:0118a6abfbc9",
-        "event:2023-19:ffac227f14b1"
-      ],
-      "groupId": "rodriguez",
-      "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 480,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:leclerc:80a0e9f8790b",
-        "sourcePath": "details/drivers/5.json",
-        "eventIds": [
-          "event:2019-18:0118a6abfbc9",
-          "event:2023-19:ffac227f14b1"
         ]
       }
     },
@@ -12161,26 +12181,6 @@
       }
     },
     {
-      "entityId": "driver:max-verstappen:1f6847211200",
-      "entityName": "Max Verstappen",
-      "value": 120.512,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-19:bf96116508a0"
-      ],
-      "groupId": "hermanos-rodriguez",
-      "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 506,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:max-verstappen:1f6847211200",
-        "sourcePath": "details/drivers/d.json",
-        "eventIds": [
-          "event:2026-19:bf96116508a0"
-        ]
-      }
-    },
-    {
       "entityId": "driver:antonelli:0ab4d82d3440",
       "entityName": "Kimi Antonelli",
       "value": 119.218,
@@ -12188,9 +12188,9 @@
       "evidenceEventIds": [
         "event:2026-22:f369656347c4"
       ],
-      "groupId": "lusail",
+      "groupId": "losail",
       "groupLabel": "Lusail International Circuit",
-      "rank": 507,
+      "rank": 506,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -12211,7 +12211,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 508,
+      "rank": 507,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -12234,7 +12234,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 509,
+      "rank": 508,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alesi:81d9c1b96672",
@@ -12257,7 +12257,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 510,
+      "rank": 509,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -12265,26 +12265,6 @@
         "eventIds": [
           "event:1991-15:5e6a81e52ba6",
           "event:1992-15:1ba205094f84"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:leclerc:80a0e9f8790b",
-      "entityName": "Charles Leclerc",
-      "value": 116.208,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-19:bf96116508a0"
-      ],
-      "groupId": "hermanos-rodriguez",
-      "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 511,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:leclerc:80a0e9f8790b",
-        "sourcePath": "details/drivers/5.json",
-        "eventIds": [
-          "event:2026-19:bf96116508a0"
         ]
       }
     },
@@ -12300,7 +12280,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 512,
+      "rank": 510,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -12322,7 +12302,7 @@
       ],
       "groupId": "miami",
       "groupLabel": "Miami International Autodrome",
-      "rank": 513,
+      "rank": 511,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -12342,7 +12322,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 514,
+      "rank": 512,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -12362,7 +12342,7 @@
       ],
       "groupId": "jeddah",
       "groupLabel": "Jeddah Corniche Circuit",
-      "rank": 515,
+      "rank": 513,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -12384,7 +12364,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 516,
+      "rank": 514,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:berger:721f3dbb508a",
@@ -12393,26 +12373,6 @@
           "event:1988-8:1bec46524c01",
           "event:1990-8:2948d660733f",
           "event:1994-8:95e3dec37a51"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:piastri:45bbf3cf700f",
-      "entityName": "Oscar Piastri",
-      "value": 110.901,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-23:574f4c5c5f9b"
-      ],
-      "groupId": "yas-marina",
-      "groupLabel": "Yas Marina Circuit",
-      "rank": 517,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:piastri:45bbf3cf700f",
-        "sourcePath": "details/drivers/a.json",
-        "eventIds": [
-          "event:2026-23:574f4c5c5f9b"
         ]
       }
     },
@@ -12426,7 +12386,7 @@
       ],
       "groupId": "brands_hatch",
       "groupLabel": "Brands Hatch",
-      "rank": 518,
+      "rank": 515,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -12446,7 +12406,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 519,
+      "rank": 516,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:nannini:93cbec78c64b",
@@ -12466,7 +12426,7 @@
       ],
       "groupId": "baku",
       "groupLabel": "Baku City Circuit",
-      "rank": 520,
+      "rank": 517,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -12486,7 +12446,7 @@
       ],
       "groupId": "buddh",
       "groupLabel": "Buddh International Circuit",
-      "rank": 521,
+      "rank": 518,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -12506,7 +12466,7 @@
       ],
       "groupId": "jerez",
       "groupLabel": "Circuito de Jerez",
-      "rank": 522,
+      "rank": 519,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:villeneuve:5349509be1a5",
@@ -12527,7 +12487,7 @@
       ],
       "groupId": "adelaide",
       "groupLabel": "Adelaide Street Circuit",
-      "rank": 523,
+      "rank": 520,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -12549,7 +12509,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 524,
+      "rank": 521,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -12570,7 +12530,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 525,
+      "rank": 522,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -12591,7 +12551,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 526,
+      "rank": 523,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -12612,7 +12572,7 @@
       ],
       "groupId": "jeddah",
       "groupLabel": "Jeddah Corniche Circuit",
-      "rank": 527,
+      "rank": 524,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -12634,7 +12594,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 528,
+      "rank": 525,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -12656,7 +12616,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 529,
+      "rank": 526,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:villeneuve:5349509be1a5",
@@ -12677,7 +12637,7 @@
       ],
       "groupId": "detroit",
       "groupLabel": "Detroit Street Circuit",
-      "rank": 530,
+      "rank": 527,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -12698,7 +12658,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 531,
+      "rank": 528,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alboreto:2d39fb3c5621",
@@ -12718,7 +12678,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 532,
+      "rank": 529,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:berger:721f3dbb508a",
@@ -12739,7 +12699,7 @@
       ],
       "groupId": "miami",
       "groupLabel": "Miami International Autodrome",
-      "rank": 533,
+      "rank": 530,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -12760,7 +12720,7 @@
       ],
       "groupId": "long_beach",
       "groupLabel": "Long Beach",
-      "rank": 534,
+      "rank": 531,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:watson:fc3a45a5856b",
@@ -12784,7 +12744,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 535,
+      "rank": 532,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -12809,7 +12769,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 536,
+      "rank": 533,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -12832,7 +12792,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 537,
+      "rank": 534,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -12855,7 +12815,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 538,
+      "rank": 535,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -12876,7 +12836,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 539,
+      "rank": 536,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -12897,7 +12857,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 540,
+      "rank": 537,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -12920,7 +12880,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 541,
+      "rank": 538,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -12942,7 +12902,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 542,
+      "rank": 539,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:irvine:3492559d3bf9",
@@ -12963,7 +12923,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 543,
+      "rank": 540,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -12984,7 +12944,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 544,
+      "rank": 541,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -13005,7 +12965,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 545,
+      "rank": 542,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -13026,7 +12986,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 546,
+      "rank": 543,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -13048,7 +13008,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 547,
+      "rank": 544,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -13072,7 +13032,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 547,
+      "rank": 544,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -13094,7 +13054,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 549,
+      "rank": 546,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -13114,7 +13074,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 550,
+      "rank": 547,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -13134,7 +13094,7 @@
       ],
       "groupId": "kyalami",
       "groupLabel": "Kyalami Racing Circuit",
-      "rank": 551,
+      "rank": 548,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -13155,7 +13115,7 @@
       ],
       "groupId": "zandvoort",
       "groupLabel": "Circuit Park Zandvoort",
-      "rank": 552,
+      "rank": 549,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -13176,7 +13136,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 553,
+      "rank": 550,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -13196,7 +13156,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 554,
+      "rank": 551,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -13216,7 +13176,7 @@
       ],
       "groupId": "detroit",
       "groupLabel": "Detroit Street Circuit",
-      "rank": 555,
+      "rank": 552,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -13237,7 +13197,7 @@
       ],
       "groupId": "jacarepagua",
       "groupLabel": "Autódromo Internacional Nelson Piquet",
-      "rank": 556,
+      "rank": 553,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alboreto:2d39fb3c5621",
@@ -13258,7 +13218,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 557,
+      "rank": 554,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -13278,7 +13238,7 @@
       ],
       "groupId": "dallas",
       "groupLabel": "Fair Park",
-      "rank": 558,
+      "rank": 555,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -13298,33 +13258,13 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 559,
+      "rank": 556,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
         "sourcePath": "details/drivers/a.json",
         "eventIds": [
           "event:2026-3:310a66e8a147"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:piastri:45bbf3cf700f",
-      "entityName": "Oscar Piastri",
-      "value": 89.777,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2025-24:e391c058dffd"
-      ],
-      "groupId": "yas_marina",
-      "groupLabel": "Yas Marina Circuit",
-      "rank": 560,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:piastri:45bbf3cf700f",
-        "sourcePath": "details/drivers/a.json",
-        "eventIds": [
-          "event:2025-24:e391c058dffd"
         ]
       }
     },
@@ -13338,7 +13278,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 561,
+      "rank": 557,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:tambay:da914d6b903c",
@@ -13358,7 +13298,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 562,
+      "rank": 558,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -13379,7 +13319,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 562,
+      "rank": 558,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -13400,7 +13340,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 564,
+      "rank": 560,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -13420,7 +13360,7 @@
       ],
       "groupId": "las_vegas",
       "groupLabel": "Caesars Palace",
-      "rank": 565,
+      "rank": 561,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alboreto:2d39fb3c5621",
@@ -13440,7 +13380,7 @@
       ],
       "groupId": "detroit",
       "groupLabel": "Detroit Street Circuit",
-      "rank": 566,
+      "rank": 562,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:watson:fc3a45a5856b",
@@ -13460,7 +13400,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 567,
+      "rank": 563,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:matta:9a1970495e7a",
@@ -13481,7 +13421,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 568,
+      "rank": 564,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -13502,7 +13442,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 569,
+      "rank": 565,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -13522,33 +13462,13 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 570,
+      "rank": 566,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
         "sourcePath": "details/drivers/9.json",
         "eventIds": [
           "event:1992-8:60e55bff07a5"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:norris:5581145e4767",
-      "entityName": "Lando Norris",
-      "value": 84.496,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-23:574f4c5c5f9b"
-      ],
-      "groupId": "yas-marina",
-      "groupLabel": "Yas Marina Circuit",
-      "rank": 571,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:norris:5581145e4767",
-        "sourcePath": "details/drivers/f.json",
-        "eventIds": [
-          "event:2026-23:574f4c5c5f9b"
         ]
       }
     },
@@ -13562,7 +13482,7 @@
       ],
       "groupId": "jerez",
       "groupLabel": "Circuito de Jerez",
-      "rank": 572,
+      "rank": 567,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:damon-hill:3cf4df1bacf7",
@@ -13582,7 +13502,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 573,
+      "rank": 568,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -13602,7 +13522,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 574,
+      "rank": 569,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kubica:54803f2070f9",
@@ -13622,7 +13542,7 @@
       ],
       "groupId": "long_beach",
       "groupLabel": "Long Beach",
-      "rank": 575,
+      "rank": 570,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:tambay:da914d6b903c",
@@ -13642,7 +13562,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 576,
+      "rank": 571,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:michael-schumacher:6f4f07ba2368",
@@ -13663,7 +13583,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 577,
+      "rank": 572,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -13684,7 +13604,7 @@
       ],
       "groupId": "madring",
       "groupLabel": "Circuito de Madring",
-      "rank": 578,
+      "rank": 573,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -13704,7 +13624,7 @@
       ],
       "groupId": "zandvoort",
       "groupLabel": "Circuit Park Zandvoort",
-      "rank": 579,
+      "rank": 574,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -13724,7 +13644,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 580,
+      "rank": 575,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:berger:721f3dbb508a",
@@ -13744,7 +13664,7 @@
       ],
       "groupId": "vegas",
       "groupLabel": "Las Vegas Street Circuit",
-      "rank": 581,
+      "rank": 576,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -13762,9 +13682,9 @@
       "evidenceEventIds": [
         "event:2026-23:574f4c5c5f9b"
       ],
-      "groupId": "yas-marina",
+      "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 582,
+      "rank": 577,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -13784,7 +13704,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 583,
+      "rank": 578,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -13808,7 +13728,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 584,
+      "rank": 579,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -13832,7 +13752,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 585,
+      "rank": 580,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:herbert:c13dde1e1e00",
@@ -13853,7 +13773,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 586,
+      "rank": 581,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -13875,7 +13795,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 587,
+      "rank": 582,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alesi:81d9c1b96672",
@@ -13897,7 +13817,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 588,
+      "rank": 583,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -13919,7 +13839,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 589,
+      "rank": 584,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -13941,7 +13861,7 @@
       ],
       "groupId": "jacarepagua",
       "groupLabel": "Autódromo Internacional Nelson Piquet",
-      "rank": 590,
+      "rank": 585,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -13962,7 +13882,7 @@
       ],
       "groupId": "indianapolis",
       "groupLabel": "Indianapolis Motor Speedway",
-      "rank": 591,
+      "rank": 586,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -13982,7 +13902,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 592,
+      "rank": 587,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -14002,7 +13922,7 @@
       ],
       "groupId": "kyalami",
       "groupLabel": "Kyalami Racing Circuit",
-      "rank": 593,
+      "rank": 588,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -14023,7 +13943,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 594,
+      "rank": 589,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alesi:81d9c1b96672",
@@ -14044,7 +13964,7 @@
       ],
       "groupId": "adelaide",
       "groupLabel": "Adelaide Street Circuit",
-      "rank": 595,
+      "rank": 590,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -14064,7 +13984,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 596,
+      "rank": 591,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:fisichella:5825d809a2e3",
@@ -14084,7 +14004,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 597,
+      "rank": 592,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:herbert:c13dde1e1e00",
@@ -14104,7 +14024,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 598,
+      "rank": 593,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:boutsen:956ebe879bfd",
@@ -14124,7 +14044,7 @@
       ],
       "groupId": "sochi",
       "groupLabel": "Sochi Autodrom",
-      "rank": 599,
+      "rank": 594,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -14145,7 +14065,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 600,
+      "rank": 595,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -14164,9 +14084,9 @@
       "evidenceEventIds": [
         "event:2026-19:bf96116508a0"
       ],
-      "groupId": "hermanos-rodriguez",
+      "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 601,
+      "rank": 596,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -14186,7 +14106,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 602,
+      "rank": 597,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -14207,7 +14127,7 @@
       ],
       "groupId": "yeongam",
       "groupLabel": "Korea International Circuit",
-      "rank": 603,
+      "rank": 598,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -14228,7 +14148,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 604,
+      "rank": 599,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -14248,7 +14168,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 605,
+      "rank": 600,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:angelis:e8033183b98b",
@@ -14271,7 +14191,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 606,
+      "rank": 601,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -14295,7 +14215,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 607,
+      "rank": 602,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -14316,7 +14236,7 @@
       ],
       "groupId": "indianapolis",
       "groupLabel": "Indianapolis Motor Speedway",
-      "rank": 608,
+      "rank": 603,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -14336,7 +14256,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 609,
+      "rank": 604,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -14356,7 +14276,7 @@
       ],
       "groupId": "long_beach",
       "groupLabel": "Long Beach",
-      "rank": 610,
+      "rank": 605,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:laffite:36bfb487a39b",
@@ -14376,7 +14296,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 611,
+      "rank": 606,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -14396,7 +14316,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 612,
+      "rank": 607,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -14416,7 +14336,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 613,
+      "rank": 608,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -14436,7 +14356,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 614,
+      "rank": 609,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -14456,7 +14376,7 @@
       ],
       "groupId": "portimao",
       "groupLabel": "Algarve International Circuit",
-      "rank": 615,
+      "rank": 610,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -14476,7 +14396,7 @@
       ],
       "groupId": "jacarepagua",
       "groupLabel": "Autódromo Internacional Nelson Piquet",
-      "rank": 616,
+      "rank": 611,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:warwick:6b539e5f2748",
@@ -14496,7 +14416,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 617,
+      "rank": 612,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ocon:27db7f9b9070",
@@ -14516,7 +14436,7 @@
       ],
       "groupId": "galvez",
       "groupLabel": "Autódromo Juan y Oscar Gálvez",
-      "rank": 618,
+      "rank": 613,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -14537,7 +14457,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 619,
+      "rank": 614,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -14558,7 +14478,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 620,
+      "rank": 615,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -14578,7 +14498,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 621,
+      "rank": 616,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sutil:46c5d0e2becf",
@@ -14598,7 +14518,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 622,
+      "rank": 617,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -14619,7 +14539,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 623,
+      "rank": 618,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -14640,7 +14560,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 624,
+      "rank": 619,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:herbert:c13dde1e1e00",
@@ -14660,7 +14580,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 625,
+      "rank": 620,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:boutsen:956ebe879bfd",
@@ -14681,7 +14601,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 626,
+      "rank": 621,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:rosberg:f41469d63d30",
@@ -14703,7 +14623,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 627,
+      "rank": 622,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -14725,7 +14645,7 @@
       ],
       "groupId": "jeddah",
       "groupLabel": "Jeddah Corniche Circuit",
-      "rank": 628,
+      "rank": 623,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -14746,7 +14666,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 629,
+      "rank": 624,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:gilles-villeneuve:92aad873d6ed",
@@ -14768,7 +14688,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 630,
+      "rank": 625,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -14790,7 +14710,7 @@
       ],
       "groupId": "madring",
       "groupLabel": "Circuito de Madring",
-      "rank": 631,
+      "rank": 626,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -14810,7 +14730,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 632,
+      "rank": 627,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:glock:55cf369e2b70",
@@ -14830,7 +14750,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 633,
+      "rank": 628,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:panis:b03d10e03261",
@@ -14850,7 +14770,7 @@
       ],
       "groupId": "detroit",
       "groupLabel": "Detroit Street Circuit",
-      "rank": 634,
+      "rank": 629,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:laffite:36bfb487a39b",
@@ -14870,7 +14790,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 635,
+      "rank": 630,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:lauda:a96b8acf8741",
@@ -14890,7 +14810,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 636,
+      "rank": 631,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -14910,7 +14830,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 637,
+      "rank": 632,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -14930,7 +14850,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 638,
+      "rank": 633,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:pironi:e419fd33c039",
@@ -14950,7 +14870,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 639,
+      "rank": 634,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -14970,7 +14890,7 @@
       ],
       "groupId": "vegas",
       "groupLabel": "Las Vegas Street Circuit",
-      "rank": 640,
+      "rank": 635,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -14991,7 +14911,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 641,
+      "rank": 636,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -15013,7 +14933,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 642,
+      "rank": 637,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -15034,7 +14954,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 643,
+      "rank": 638,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -15054,7 +14974,7 @@
       ],
       "groupId": "long_beach",
       "groupLabel": "Long Beach",
-      "rank": 644,
+      "rank": 639,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:cesaris:50c29699dea6",
@@ -15075,7 +14995,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 645,
+      "rank": 640,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -15096,7 +15016,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 646,
+      "rank": 641,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:fisichella:5825d809a2e3",
@@ -15116,7 +15036,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 647,
+      "rank": 642,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:angelis:e8033183b98b",
@@ -15136,7 +15056,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 648,
+      "rank": 643,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -15156,7 +15076,7 @@
       ],
       "groupId": "las_vegas",
       "groupLabel": "Caesars Palace",
-      "rank": 649,
+      "rank": 644,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -15176,7 +15096,7 @@
       ],
       "groupId": "mugello",
       "groupLabel": "Autodromo Internazionale del Mugello",
-      "rank": 650,
+      "rank": 645,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -15196,7 +15116,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 651,
+      "rank": 646,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:capelli:89a05e194274",
@@ -15216,7 +15136,7 @@
       ],
       "groupId": "sochi",
       "groupLabel": "Sochi Autodrom",
-      "rank": 652,
+      "rank": 647,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -15236,7 +15156,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 653,
+      "rank": 648,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -15257,7 +15177,7 @@
       ],
       "groupId": "jacarepagua",
       "groupLabel": "Autódromo Internacional Nelson Piquet",
-      "rank": 654,
+      "rank": 649,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -15278,7 +15198,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 655,
+      "rank": 650,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kubica:54803f2070f9",
@@ -15299,7 +15219,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 656,
+      "rank": 651,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -15320,7 +15240,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 656,
+      "rank": 651,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -15340,7 +15260,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 656,
+      "rank": 651,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -15360,7 +15280,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 659,
+      "rank": 654,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:heidfeld:93c047ca98eb",
@@ -15380,7 +15300,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 660,
+      "rank": 655,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hulkenberg:2b1121e9241c",
@@ -15402,7 +15322,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 661,
+      "rank": 656,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -15424,7 +15344,7 @@
       ],
       "groupId": "zandvoort",
       "groupLabel": "Circuit Park Zandvoort",
-      "rank": 662,
+      "rank": 657,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -15444,7 +15364,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 663,
+      "rank": 658,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:damon-hill:3cf4df1bacf7",
@@ -15464,7 +15384,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 663,
+      "rank": 658,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -15484,7 +15404,7 @@
       ],
       "groupId": "brands_hatch",
       "groupLabel": "Brands Hatch",
-      "rank": 665,
+      "rank": 660,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -15504,7 +15424,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 666,
+      "rank": 661,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -15525,7 +15445,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 667,
+      "rank": 662,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -15548,7 +15468,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 668,
+      "rank": 663,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -15570,7 +15490,7 @@
       ],
       "groupId": "detroit",
       "groupLabel": "Detroit Street Circuit",
-      "rank": 669,
+      "rank": 664,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alboreto:2d39fb3c5621",
@@ -15590,7 +15510,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 670,
+      "rank": 665,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alboreto:2d39fb3c5621",
@@ -15610,33 +15530,13 @@
       ],
       "groupId": "americas",
       "groupLabel": "Circuit of the Americas",
-      "rank": 671,
+      "rank": 666,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
         "sourcePath": "details/drivers/f.json",
         "eventIds": [
           "event:2015-16:c41989ddc906"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:max-verstappen:1f6847211200",
-      "entityName": "Max Verstappen",
-      "value": 38.591,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-18:5dc2f335e310"
-      ],
-      "groupId": "circuit-of-the-americas",
-      "groupLabel": "Circuit of the Americas",
-      "rank": 671,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:max-verstappen:1f6847211200",
-        "sourcePath": "details/drivers/d.json",
-        "eventIds": [
-          "event:2026-18:5dc2f335e310"
         ]
       }
     },
@@ -15651,7 +15551,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 673,
+      "rank": 667,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:frentzen:e499a12f83f0",
@@ -15673,7 +15573,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 674,
+      "rank": 668,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -15694,7 +15594,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 675,
+      "rank": 669,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -15714,7 +15614,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 676,
+      "rank": 670,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alesi:81d9c1b96672",
@@ -15734,7 +15634,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 677,
+      "rank": 671,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:villeneuve:5349509be1a5",
@@ -15754,7 +15654,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 678,
+      "rank": 672,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:villeneuve:5349509be1a5",
@@ -15774,7 +15674,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 679,
+      "rank": 673,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -15795,7 +15695,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 680,
+      "rank": 674,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -15816,7 +15716,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 681,
+      "rank": 675,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -15836,7 +15736,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 682,
+      "rank": 676,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -15857,7 +15757,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 683,
+      "rank": 677,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -15878,7 +15778,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 684,
+      "rank": 678,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -15898,7 +15798,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 685,
+      "rank": 679,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -15918,7 +15818,7 @@
       ],
       "groupId": "zandvoort",
       "groupLabel": "Circuit Park Zandvoort",
-      "rank": 686,
+      "rank": 680,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -15938,7 +15838,7 @@
       ],
       "groupId": "brands_hatch",
       "groupLabel": "Brands Hatch",
-      "rank": 687,
+      "rank": 681,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -15958,7 +15858,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 688,
+      "rank": 682,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kubica:54803f2070f9",
@@ -15979,7 +15879,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 689,
+      "rank": 683,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -16000,7 +15900,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 690,
+      "rank": 684,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -16020,7 +15920,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 691,
+      "rank": 685,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet-jr:6a7023ce2da9",
@@ -16040,7 +15940,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 692,
+      "rank": 686,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -16060,7 +15960,7 @@
       ],
       "groupId": "dallas",
       "groupLabel": "Fair Park",
-      "rank": 693,
+      "rank": 687,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -16080,7 +15980,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 694,
+      "rank": 688,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:markus-winkelhock:4101db08ec6e",
@@ -16100,7 +16000,7 @@
       ],
       "groupId": "buddh",
       "groupLabel": "Buddh International Circuit",
-      "rank": 695,
+      "rank": 689,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -16121,7 +16021,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 696,
+      "rank": 690,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -16142,7 +16042,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 697,
+      "rank": 691,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:angelis:e8033183b98b",
@@ -16163,7 +16063,7 @@
       ],
       "groupId": "indianapolis",
       "groupLabel": "Indianapolis Motor Speedway",
-      "rank": 698,
+      "rank": 692,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -16184,7 +16084,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 699,
+      "rank": 693,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:frentzen:e499a12f83f0",
@@ -16204,7 +16104,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 700,
+      "rank": 694,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -16224,7 +16124,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 701,
+      "rank": 695,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kubica:54803f2070f9",
@@ -16245,7 +16145,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 702,
+      "rank": 696,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -16266,7 +16166,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 703,
+      "rank": 697,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:fisichella:5825d809a2e3",
@@ -16286,7 +16186,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 704,
+      "rank": 698,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet-jr:6a7023ce2da9",
@@ -16306,7 +16206,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 705,
+      "rank": 699,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:tsunoda:d77287c8b9c8",
@@ -16328,7 +16228,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 706,
+      "rank": 700,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -16350,7 +16250,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 707,
+      "rank": 701,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -16370,7 +16270,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 708,
+      "rank": 702,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:grosjean:47652bcecb94",
@@ -16391,7 +16291,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 709,
+      "rank": 703,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:frentzen:e499a12f83f0",
@@ -16412,7 +16312,7 @@
       ],
       "groupId": "galvez",
       "groupLabel": "Autódromo Juan y Oscar Gálvez",
-      "rank": 710,
+      "rank": 704,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:irvine:3492559d3bf9",
@@ -16432,7 +16332,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 711,
+      "rank": 705,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -16452,7 +16352,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 712,
+      "rank": 706,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -16473,7 +16373,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 713,
+      "rank": 707,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -16481,26 +16381,6 @@
         "eventIds": [
           "event:2016-15:79dbb13a1723",
           "event:2018-15:71c758bcbb38"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:russell:0de59c03b0db",
-      "entityName": "George Russell",
-      "value": 24.804,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-21:8661869f2ca8"
-      ],
-      "groupId": "las-vegas",
-      "groupLabel": "Las Vegas Street Circuit",
-      "rank": 714,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:russell:0de59c03b0db",
-        "sourcePath": "details/drivers/8.json",
-        "eventIds": [
-          "event:2026-21:8661869f2ca8"
         ]
       }
     },
@@ -16514,7 +16394,7 @@
       ],
       "groupId": "sochi",
       "groupLabel": "Sochi Autodrom",
-      "rank": 715,
+      "rank": 708,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -16535,7 +16415,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 716,
+      "rank": 709,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:heidfeld:93c047ca98eb",
@@ -16556,7 +16436,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 717,
+      "rank": 710,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -16577,7 +16457,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 717,
+      "rank": 710,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -16598,7 +16478,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 717,
+      "rank": 710,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -16618,7 +16498,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 720,
+      "rank": 713,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -16638,7 +16518,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 721,
+      "rank": 714,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -16660,7 +16540,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 722,
+      "rank": 715,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -16682,7 +16562,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 722,
+      "rank": 715,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -16702,7 +16582,7 @@
       ],
       "groupId": "jerez",
       "groupLabel": "Circuito de Jerez",
-      "rank": 724,
+      "rank": 717,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:frentzen:e499a12f83f0",
@@ -16722,7 +16602,7 @@
       ],
       "groupId": "americas",
       "groupLabel": "Circuit of the Americas",
-      "rank": 725,
+      "rank": 718,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -16742,7 +16622,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 726,
+      "rank": 719,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -16763,7 +16643,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 727,
+      "rank": 720,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:grosjean:47652bcecb94",
@@ -16784,7 +16664,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 728,
+      "rank": 721,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -16805,7 +16685,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 729,
+      "rank": 722,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -16813,6 +16693,28 @@
         "eventIds": [
           "event:2011-3:febe8db36c9d",
           "event:2013-3:ba89b1d3bae5"
+        ]
+      }
+    },
+    {
+      "entityId": "driver:norris:5581145e4767",
+      "entityName": "Lando Norris",
+      "value": 21.676,
+      "series": [],
+      "evidenceEventIds": [
+        "event:2025-23:465c7b16bc45",
+        "event:2026-22:f369656347c4"
+      ],
+      "groupId": "losail",
+      "groupLabel": "Lusail International Circuit",
+      "rank": 723,
+      "detail": {
+        "type": "occurrence",
+        "entityId": "driver:norris:5581145e4767",
+        "sourcePath": "details/drivers/f.json",
+        "eventIds": [
+          "event:2025-23:465c7b16bc45",
+          "event:2026-22:f369656347c4"
         ]
       }
     },
@@ -16827,7 +16729,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 730,
+      "rank": 724,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -16848,7 +16750,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 730,
+      "rank": 724,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -16868,7 +16770,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 730,
+      "rank": 724,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:heidfeld:93c047ca98eb",
@@ -16889,7 +16791,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 730,
+      "rank": 724,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:resta:1da1e2d80d70",
@@ -16910,7 +16812,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 734,
+      "rank": 728,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -16931,7 +16833,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 734,
+      "rank": 728,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
@@ -16952,7 +16854,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 736,
+      "rank": 730,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -16973,7 +16875,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 737,
+      "rank": 731,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:berger:721f3dbb508a",
@@ -16994,7 +16896,7 @@
       ],
       "groupId": "rodriguez",
       "groupLabel": "Autódromo Hermanos Rodríguez",
-      "rank": 738,
+      "rank": 732,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -17014,7 +16916,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 739,
+      "rank": 733,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:michael-schumacher:6f4f07ba2368",
@@ -17035,7 +16937,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 740,
+      "rank": 734,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -17056,7 +16958,7 @@
       ],
       "groupId": "indianapolis",
       "groupLabel": "Indianapolis Motor Speedway",
-      "rank": 741,
+      "rank": 735,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -17076,7 +16978,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 742,
+      "rank": 736,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:herbert:c13dde1e1e00",
@@ -17096,7 +16998,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 743,
+      "rank": 737,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -17116,7 +17018,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 744,
+      "rank": 738,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -17136,7 +17038,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 745,
+      "rank": 739,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:giovinazzi:1f6a3b48d31c",
@@ -17156,7 +17058,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 746,
+      "rank": 740,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -17176,7 +17078,7 @@
       ],
       "groupId": "donington",
       "groupLabel": "Donington Park",
-      "rank": 747,
+      "rank": 741,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:prost:70f24972bd43",
@@ -17197,7 +17099,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 748,
+      "rank": 742,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -17218,7 +17120,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 749,
+      "rank": 743,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -17238,7 +17140,7 @@
       ],
       "groupId": "portimao",
       "groupLabel": "Algarve International Circuit",
-      "rank": 750,
+      "rank": 744,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -17258,7 +17160,7 @@
       ],
       "groupId": "jeddah",
       "groupLabel": "Jeddah Corniche Circuit",
-      "rank": 751,
+      "rank": 745,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -17278,7 +17180,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 752,
+      "rank": 746,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -17298,7 +17200,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 753,
+      "rank": 747,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -17318,7 +17220,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 754,
+      "rank": 748,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:fisichella:5825d809a2e3",
@@ -17338,7 +17240,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 755,
+      "rank": 749,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:warwick:6b539e5f2748",
@@ -17360,7 +17262,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 756,
+      "rank": 750,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -17382,7 +17284,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 757,
+      "rank": 751,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -17402,7 +17304,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 758,
+      "rank": 752,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -17422,7 +17324,7 @@
       ],
       "groupId": "zolder",
       "groupLabel": "Circuit Zolder",
-      "rank": 759,
+      "rank": 753,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -17442,7 +17344,7 @@
       ],
       "groupId": "galvez",
       "groupLabel": "Autódromo Juan y Oscar Gálvez",
-      "rank": 760,
+      "rank": 754,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:coulthard:935d583f6514",
@@ -17462,7 +17364,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 761,
+      "rank": 755,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -17482,7 +17384,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 762,
+      "rank": 756,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -17502,7 +17404,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 763,
+      "rank": 757,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -17522,7 +17424,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 764,
+      "rank": 758,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -17542,7 +17444,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 764,
+      "rank": 758,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -17563,7 +17465,7 @@
       ],
       "groupId": "valencia",
       "groupLabel": "Valencia Street Circuit",
-      "rank": 766,
+      "rank": 760,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -17584,7 +17486,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 767,
+      "rank": 761,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -17604,7 +17506,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 768,
+      "rank": 762,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:frentzen:e499a12f83f0",
@@ -17622,9 +17524,9 @@
       "evidenceEventIds": [
         "event:2026-23:574f4c5c5f9b"
       ],
-      "groupId": "yas-marina",
+      "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 769,
+      "rank": 763,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:russell:0de59c03b0db",
@@ -17645,7 +17547,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 770,
+      "rank": 764,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:fisichella:5825d809a2e3",
@@ -17666,33 +17568,13 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 771,
+      "rank": 765,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
         "sourcePath": "details/drivers/7.json",
         "eventIds": [
           "event:2012-14:011854462daa"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:max-verstappen:1f6847211200",
-      "entityName": "Max Verstappen",
-      "value": 15.189,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2018-15:71c758bcbb38"
-      ],
-      "groupId": "marina_bay",
-      "groupLabel": "Marina Bay Street Circuit",
-      "rank": 772,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:max-verstappen:1f6847211200",
-        "sourcePath": "details/drivers/d.json",
-        "eventIds": [
-          "event:2018-15:71c758bcbb38"
         ]
       }
     },
@@ -17706,7 +17588,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 773,
+      "rank": 766,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alboreto:2d39fb3c5621",
@@ -17727,7 +17609,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 774,
+      "rank": 767,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -17748,7 +17630,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 775,
+      "rank": 768,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -17768,7 +17650,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 776,
+      "rank": 769,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -17788,7 +17670,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 777,
+      "rank": 770,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:johansson:036b6578adb4",
@@ -17808,7 +17690,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 778,
+      "rank": 771,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:heidfeld:93c047ca98eb",
@@ -17828,7 +17710,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 779,
+      "rank": 772,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -17848,7 +17730,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 779,
+      "rank": 772,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -17868,7 +17750,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 779,
+      "rank": 772,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:vettel:c74415af2cc1",
@@ -17888,7 +17770,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 779,
+      "rank": 772,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bourdais:b80876a32b7b",
@@ -17908,7 +17790,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 783,
+      "rank": 776,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alesi:81d9c1b96672",
@@ -17928,7 +17810,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 784,
+      "rank": 777,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:nannini:93cbec78c64b",
@@ -17948,7 +17830,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 784,
+      "rank": 777,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:boutsen:956ebe879bfd",
@@ -17968,7 +17850,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 786,
+      "rank": 779,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ricciardo:677e1f07679b",
@@ -17988,7 +17870,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 786,
+      "rank": 779,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:glock:55cf369e2b70",
@@ -18008,7 +17890,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 788,
+      "rank": 781,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -18028,7 +17910,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 789,
+      "rank": 782,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alesi:81d9c1b96672",
@@ -18048,7 +17930,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 790,
+      "rank": 783,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -18068,7 +17950,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 791,
+      "rank": 784,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:villeneuve:5349509be1a5",
@@ -18088,7 +17970,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 792,
+      "rank": 785,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:nannini:93cbec78c64b",
@@ -18109,7 +17991,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 793,
+      "rank": 786,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -18130,7 +18012,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 794,
+      "rank": 787,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:massa:86ab3cfe923d",
@@ -18150,7 +18032,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 795,
+      "rank": 788,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -18170,7 +18052,7 @@
       ],
       "groupId": "americas",
       "groupLabel": "Circuit of the Americas",
-      "rank": 796,
+      "rank": 789,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:grosjean:47652bcecb94",
@@ -18190,7 +18072,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 797,
+      "rank": 790,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -18208,53 +18090,13 @@
       "evidenceEventIds": [
         "event:2026-22:f369656347c4"
       ],
-      "groupId": "lusail",
+      "groupId": "losail",
       "groupLabel": "Lusail International Circuit",
-      "rank": 798,
+      "rank": 791,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
         "sourcePath": "details/drivers/5.json",
-        "eventIds": [
-          "event:2026-22:f369656347c4"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:norris:5581145e4767",
-      "entityName": "Lando Norris",
-      "value": 10.838,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2025-23:465c7b16bc45"
-      ],
-      "groupId": "losail",
-      "groupLabel": "Lusail International Circuit",
-      "rank": 798,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:norris:5581145e4767",
-        "sourcePath": "details/drivers/f.json",
-        "eventIds": [
-          "event:2025-23:465c7b16bc45"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:norris:5581145e4767",
-      "entityName": "Lando Norris",
-      "value": 10.838,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-22:f369656347c4"
-      ],
-      "groupId": "lusail",
-      "groupLabel": "Lusail International Circuit",
-      "rank": 798,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:norris:5581145e4767",
-        "sourcePath": "details/drivers/f.json",
         "eventIds": [
           "event:2026-22:f369656347c4"
         ]
@@ -18270,7 +18112,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 801,
+      "rank": 792,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -18290,7 +18132,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 801,
+      "rank": 792,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kubica:54803f2070f9",
@@ -18310,7 +18152,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 803,
+      "rank": 794,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:perez:03c631191055",
@@ -18331,7 +18173,7 @@
       ],
       "groupId": "albert_park",
       "groupLabel": "Melbourne Grand Prix Circuit",
-      "rank": 804,
+      "rank": 795,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -18353,7 +18195,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 805,
+      "rank": 796,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:leclerc:80a0e9f8790b",
@@ -18361,26 +18203,6 @@
         "eventIds": [
           "event:2022-22:33970cdef478",
           "event:2023-22:4408473167ab"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:max-verstappen:1f6847211200",
-      "entityName": "Max Verstappen",
-      "value": 10.562,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-23:574f4c5c5f9b"
-      ],
-      "groupId": "yas-marina",
-      "groupLabel": "Yas Marina Circuit",
-      "rank": 805,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:max-verstappen:1f6847211200",
-        "sourcePath": "details/drivers/d.json",
-        "eventIds": [
-          "event:2026-23:574f4c5c5f9b"
         ]
       }
     },
@@ -18394,7 +18216,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 807,
+      "rank": 797,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sato:1e3f20b0ae9f",
@@ -18414,7 +18236,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 808,
+      "rank": 798,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:irvine:3492559d3bf9",
@@ -18434,7 +18256,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 809,
+      "rank": 799,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -18454,7 +18276,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 810,
+      "rank": 800,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -18474,7 +18296,7 @@
       ],
       "groupId": "marina_bay",
       "groupLabel": "Marina Bay Street Circuit",
-      "rank": 811,
+      "rank": 801,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -18494,7 +18316,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 812,
+      "rank": 802,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:gutierrez:8297f3d8d107",
@@ -18514,7 +18336,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 813,
+      "rank": 803,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -18534,7 +18356,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 814,
+      "rank": 804,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -18554,7 +18376,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 815,
+      "rank": 805,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alboreto:2d39fb3c5621",
@@ -18574,7 +18396,7 @@
       ],
       "groupId": "red_bull_ring",
       "groupLabel": "Red Bull Ring",
-      "rank": 816,
+      "rank": 806,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -18594,7 +18416,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 817,
+      "rank": 807,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:trulli:26a562aa7942",
@@ -18614,7 +18436,7 @@
       ],
       "groupId": "zolder",
       "groupLabel": "Circuit Zolder",
-      "rank": 818,
+      "rank": 808,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:watson:fc3a45a5856b",
@@ -18634,7 +18456,7 @@
       ],
       "groupId": "jerez",
       "groupLabel": "Circuito de Jerez",
-      "rank": 819,
+      "rank": 809,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piquet:009ec3fd7514",
@@ -18655,7 +18477,7 @@
       ],
       "groupId": "indianapolis",
       "groupLabel": "Indianapolis Motor Speedway",
-      "rank": 820,
+      "rank": 810,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -18676,7 +18498,7 @@
       ],
       "groupId": "indianapolis",
       "groupLabel": "Indianapolis Motor Speedway",
-      "rank": 820,
+      "rank": 810,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -18696,7 +18518,7 @@
       ],
       "groupId": "indianapolis",
       "groupLabel": "Indianapolis Motor Speedway",
-      "rank": 820,
+      "rank": 810,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -18716,7 +18538,7 @@
       ],
       "groupId": "dijon",
       "groupLabel": "Dijon-Prenois",
-      "rank": 823,
+      "rank": 813,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -18736,7 +18558,7 @@
       ],
       "groupId": "adelaide",
       "groupLabel": "Adelaide Street Circuit",
-      "rank": 824,
+      "rank": 814,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:lauda:a96b8acf8741",
@@ -18756,7 +18578,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 825,
+      "rank": 815,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:bottas:cf1711492eee",
@@ -18776,7 +18598,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 826,
+      "rank": 816,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:pizzonia:12e6382a7d42",
@@ -18796,7 +18618,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 827,
+      "rank": 817,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:barrichello:ff6039716ac0",
@@ -18816,7 +18638,7 @@
       ],
       "groupId": "spa",
       "groupLabel": "Circuit de Spa-Francorchamps",
-      "rank": 828,
+      "rank": 818,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:angelis:e8033183b98b",
@@ -18836,7 +18658,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 829,
+      "rank": 819,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:salo:781a02b584f4",
@@ -18856,7 +18678,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 830,
+      "rank": 820,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -18874,9 +18696,9 @@
       "evidenceEventIds": [
         "event:2026-21:8661869f2ca8"
       ],
-      "groupId": "las-vegas",
+      "groupId": "vegas",
       "groupLabel": "Las Vegas Street Circuit",
-      "rank": 831,
+      "rank": 821,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:antonelli:0ab4d82d3440",
@@ -18896,7 +18718,7 @@
       ],
       "groupId": "vegas",
       "groupLabel": "Las Vegas Street Circuit",
-      "rank": 831,
+      "rank": 821,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hamilton:528ad2ac33fa",
@@ -18916,7 +18738,7 @@
       ],
       "groupId": "jeddah",
       "groupLabel": "Jeddah Corniche Circuit",
-      "rank": 833,
+      "rank": 823,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ocon:27db7f9b9070",
@@ -18936,7 +18758,7 @@
       ],
       "groupId": "baku",
       "groupLabel": "Baku City Circuit",
-      "rank": 834,
+      "rank": 824,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -18956,7 +18778,7 @@
       ],
       "groupId": "ricard",
       "groupLabel": "Circuit Paul Ricard",
-      "rank": 835,
+      "rank": 825,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:raikkonen:650e2e18533e",
@@ -18976,7 +18798,7 @@
       ],
       "groupId": "suzuka",
       "groupLabel": "Suzuka Circuit",
-      "rank": 836,
+      "rank": 826,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:norris:5581145e4767",
@@ -18996,7 +18818,7 @@
       ],
       "groupId": "monza",
       "groupLabel": "Autodromo Nazionale Monza",
-      "rank": 837,
+      "rank": 827,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:salo:781a02b584f4",
@@ -19016,7 +18838,7 @@
       ],
       "groupId": "yas_marina",
       "groupLabel": "Yas Marina Circuit",
-      "rank": 838,
+      "rank": 828,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:webber:6ffd0bea1a2a",
@@ -19036,7 +18858,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 839,
+      "rank": 829,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:heidfeld:93c047ca98eb",
@@ -19056,7 +18878,7 @@
       ],
       "groupId": "sepang",
       "groupLabel": "Sepang International Circuit",
-      "rank": 839,
+      "rank": 829,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:piastri:45bbf3cf700f",
@@ -19076,7 +18898,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 841,
+      "rank": 831,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:albon:20ec6817f0c4",
@@ -19096,7 +18918,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 841,
+      "rank": 831,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -19116,7 +18938,7 @@
       ],
       "groupId": "shanghai",
       "groupLabel": "Shanghai International Circuit",
-      "rank": 841,
+      "rank": 831,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kubica:54803f2070f9",
@@ -19136,7 +18958,7 @@
       ],
       "groupId": "valencia",
       "groupLabel": "Valencia Street Circuit",
-      "rank": 844,
+      "rank": 834,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kubica:54803f2070f9",
@@ -19156,7 +18978,7 @@
       ],
       "groupId": "miami",
       "groupLabel": "Miami International Autodrome",
-      "rank": 845,
+      "rank": 835,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:sainz:f4f0414a0a12",
@@ -19176,7 +18998,7 @@
       ],
       "groupId": "bahrain",
       "groupLabel": "Bahrain International Circuit",
-      "rank": 845,
+      "rank": 835,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:grosjean:47652bcecb94",
@@ -19196,7 +19018,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 847,
+      "rank": 837,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:albon:20ec6817f0c4",
@@ -19216,7 +19038,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 847,
+      "rank": 837,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alonso:04d69c1d187a",
@@ -19236,7 +19058,7 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 847,
+      "rank": 837,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -19256,33 +19078,13 @@
       ],
       "groupId": "istanbul",
       "groupLabel": "Istanbul Park",
-      "rank": 847,
+      "rank": 837,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:max-verstappen:1f6847211200",
         "sourcePath": "details/drivers/d.json",
         "eventIds": [
           "event:2020-14:25feaca11eb8"
-        ]
-      }
-    },
-    {
-      "entityId": "driver:hamilton:528ad2ac33fa",
-      "entityName": "Lewis Hamilton",
-      "value": 5.281,
-      "series": [],
-      "evidenceEventIds": [
-        "event:2026-23:574f4c5c5f9b"
-      ],
-      "groupId": "yas-marina",
-      "groupLabel": "Yas Marina Circuit",
-      "rank": 851,
-      "detail": {
-        "type": "occurrence",
-        "entityId": "driver:hamilton:528ad2ac33fa",
-        "sourcePath": "details/drivers/8.json",
-        "eventIds": [
-          "event:2026-23:574f4c5c5f9b"
         ]
       }
     },
@@ -19296,7 +19098,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 852,
+      "rank": 841,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:heidfeld:93c047ca98eb",
@@ -19316,7 +19118,7 @@
       ],
       "groupId": "silverstone",
       "groupLabel": "Silverstone Circuit",
-      "rank": 853,
+      "rank": 842,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:heidfeld:93c047ca98eb",
@@ -19336,7 +19138,7 @@
       ],
       "groupId": "imola",
       "groupLabel": "Autodromo Internazionale Enzo e Dino Ferrari",
-      "rank": 854,
+      "rank": 843,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:johansson:036b6578adb4",
@@ -19356,7 +19158,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 855,
+      "rank": 844,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:senna:97c74c7d172e",
@@ -19376,7 +19178,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 855,
+      "rank": 844,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:patrese:57b51e8b4bbf",
@@ -19396,7 +19198,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 857,
+      "rank": 846,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:alesi:81d9c1b96672",
@@ -19416,7 +19218,7 @@
       ],
       "groupId": "catalunya",
       "groupLabel": "Circuit de Barcelona-Catalunya",
-      "rank": 858,
+      "rank": 847,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:fisichella:5825d809a2e3",
@@ -19436,7 +19238,7 @@
       ],
       "groupId": "hockenheimring",
       "groupLabel": "Hockenheimring",
-      "rank": 859,
+      "rank": 848,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:kovalainen:dc8d8c106e70",
@@ -19456,7 +19258,7 @@
       ],
       "groupId": "fuji",
       "groupLabel": "Fuji Speedway",
-      "rank": 860,
+      "rank": 849,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:fisichella:5825d809a2e3",
@@ -19476,7 +19278,7 @@
       ],
       "groupId": "nurburgring",
       "groupLabel": "Nürburgring",
-      "rank": 861,
+      "rank": 850,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:montoya:68737b86fe17",
@@ -19496,7 +19298,7 @@
       ],
       "groupId": "jerez",
       "groupLabel": "Circuito de Jerez",
-      "rank": 862,
+      "rank": 851,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:hakkinen:cb6375fb4ba8",
@@ -19516,7 +19318,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 863,
+      "rank": 852,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:tambay:da914d6b903c",
@@ -19536,7 +19338,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 864,
+      "rank": 853,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:button:d29c67aa2fda",
@@ -19556,7 +19358,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 864,
+      "rank": 853,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:grosjean:47652bcecb94",
@@ -19576,7 +19378,7 @@
       ],
       "groupId": "villeneuve",
       "groupLabel": "Circuit Gilles Villeneuve",
-      "rank": 864,
+      "rank": 853,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:buemi:d1230df074dd",
@@ -19596,7 +19398,7 @@
       ],
       "groupId": "estoril",
       "groupLabel": "Autódromo do Estoril",
-      "rank": 867,
+      "rank": 856,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:martini:208a122d480a",
@@ -19616,7 +19418,7 @@
       ],
       "groupId": "interlagos",
       "groupLabel": "Autódromo José Carlos Pace",
-      "rank": 868,
+      "rank": 857,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:fisichella:5825d809a2e3",
@@ -19636,7 +19438,7 @@
       ],
       "groupId": "magny_cours",
       "groupLabel": "Circuit de Nevers Magny-Cours",
-      "rank": 869,
+      "rank": 858,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:irvine:3492559d3bf9",
@@ -19656,7 +19458,7 @@
       ],
       "groupId": "indianapolis",
       "groupLabel": "Indianapolis Motor Speedway",
-      "rank": 870,
+      "rank": 859,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:frentzen:e499a12f83f0",
@@ -19676,7 +19478,7 @@
       ],
       "groupId": "kyalami",
       "groupLabel": "Kyalami Racing Circuit",
-      "rank": 871,
+      "rank": 860,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:keke-rosberg:c149e9225f45",
@@ -19696,7 +19498,7 @@
       ],
       "groupId": "hungaroring",
       "groupLabel": "Hungaroring",
-      "rank": 872,
+      "rank": 861,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:ralf-schumacher:c4bff3218fa9",
@@ -19716,7 +19518,7 @@
       ],
       "groupId": "dijon",
       "groupLabel": "Dijon-Prenois",
-      "rank": 873,
+      "rank": 862,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:arnoux:3628c7479aa0",
@@ -19736,7 +19538,7 @@
       ],
       "groupId": "monaco",
       "groupLabel": "Circuit de Monaco",
-      "rank": 874,
+      "rank": 863,
       "detail": {
         "type": "occurrence",
         "entityId": "driver:pironi:e419fd33c039",
@@ -19757,7 +19559,7 @@
     "provisionalSeasonCount": 0,
     "historicalStandingsStatus": "provisional_identity_reconciliation_required",
     "asOfRaceDate": "2026-12-06",
-    "resultsArchiveManifestSha256": "32e2b74d48634469c0254c59d51f05ea12282a8511531ff3732bc8a186980f68",
+    "resultsArchiveManifestSha256": "4c4aaa0b8b2ca0ac70b481bcfc93dcba3f23c99794eb7429bef85cbb3f5e9058",
     "evidenceAssessment": null,
     "note": "Bounded complete Grand Prix leader charts from the published CC0 evidence package; missing events are excluded, never treated as zero. Leadership means position at a completed lap boundary.",
     "knownExclusions": [
