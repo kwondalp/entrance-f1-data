@@ -3,8 +3,8 @@
   "entity": "drivers",
   "statisticId": "driver_sprint_laps_led",
   "metricId": "driverSprintLapsLed",
-  "status": "complete_through_cutoff",
-  "cutoff": "2026-10-11",
+  "status": "partial",
+  "cutoff": "2026-08-23",
   "completeness": {
     "current": {
       "resultRowCount": 10,
@@ -17,8 +17,8 @@
         2026
       ],
       "excludedSeasons": [],
-      "completeEventCount": 30,
-      "incompleteEventCount": 0,
+      "completeEventCount": 29,
+      "incompleteEventCount": 1,
       "earliestCoveredEvent": {
         "eventId": "event:2021-10:d711fd4c5fa9",
         "eventIndex": 1044,
@@ -29,21 +29,23 @@
         "circuitId": "silverstone"
       },
       "latestCoveredEvent": {
-        "eventId": "event:2026-17:7a9c2bcbb80e",
-        "eventIndex": 1165,
+        "eventId": "event:2026-12:2e33e12944a2",
+        "eventIndex": 1160,
         "season": 2026,
-        "round": 17,
-        "grandPrixName": "Singapore Grand Prix",
-        "circuitId": "marina_bay",
-        "date": "2026-10-11"
+        "round": 12,
+        "date": "2026-08-23",
+        "grandPrixName": "Dutch Grand Prix",
+        "circuitId": "zandvoort"
       },
-      "valueScope": "Complete Sprint leader observations through 2026-10-11",
-      "pendingCurrentEventIds": []
+      "valueScope": "Bounded verified observations; pending current events are unknown, not zero.",
+      "pendingCurrentEventIds": [
+        "event:2026-17:7a9c2bcbb80e"
+      ]
     },
     "target": {
       "cutoff": "2026-08-23",
       "publicationStatus": "complete_through_cutoff",
-      "valueScope": "Complete Sprint leader observations through 2026-10-11"
+      "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
     }
   },
   "rowCount": 10,
@@ -51,22 +53,22 @@
     {
       "entityId": "driver:max-verstappen:1f6847211200",
       "entityName": "Max Verstappen",
-      "value": 253,
+      "value": 234,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 1
     },
     {
       "entityId": "driver:russell:0de59c03b0db",
       "entityName": "George Russell",
-      "value": 83,
+      "value": 82,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 2
     },
@@ -75,9 +77,9 @@
       "entityName": "Lando Norris",
       "value": 70,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 3
     },
@@ -86,9 +88,9 @@
       "entityName": "Oscar Piastri",
       "value": 66,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 4
     },
@@ -97,9 +99,9 @@
       "entityName": "Valtteri Bottas",
       "value": 42,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 5
     },
@@ -108,9 +110,9 @@
       "entityName": "Lewis Hamilton",
       "value": 36,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 6
     },
@@ -119,9 +121,9 @@
       "entityName": "Charles Leclerc",
       "value": 26,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 7
     },
@@ -130,9 +132,9 @@
       "entityName": "Kimi Antonelli",
       "value": 12,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 8
     },
@@ -141,9 +143,9 @@
       "entityName": "Sergio Pérez",
       "value": 10,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 9
     },
@@ -152,9 +154,9 @@
       "entityName": "Kevin Magnussen",
       "value": 2,
       "record": {
-        "coveredSprintEvents": 30,
-        "coveredCompletedLaps": 600,
-        "valueScope": "Complete Sprint leader observations through 2026-10-11"
+        "coveredSprintEvents": 29,
+        "coveredCompletedLaps": 580,
+        "valueScope": "Bounded partial Sprint leader observations through 2026-08-23"
       },
       "rank": 10
     }

@@ -8,8 +8,8 @@
   "completeness": {
     "current": {
       "resultRowCount": 790,
-      "knownClassificationRowCount": 26315,
-      "unknownGridRowCount": 92,
+      "knownClassificationRowCount": 26378,
+      "unknownGridRowCount": 29,
       "ambiguousSharedDriveGridGroupCount": 63
     },
     "target": {
@@ -111,9 +111,9 @@
     {
       "entityId": "driver:hamilton:528ad2ac33fa",
       "entityName": "Lewis Hamilton",
-      "value": 4.72,
-      "denominator": 400,
-      "unknownGridCount": 3,
+      "value": 4.712159,
+      "denominator": 403,
+      "unknownGridCount": 0,
       "rank": 12
     },
     {
@@ -143,9 +143,9 @@
     {
       "entityId": "driver:max-verstappen:1f6847211200",
       "entityName": "Max Verstappen",
-      "value": 4.936508,
-      "denominator": 252,
-      "unknownGridCount": 4,
+      "value": 4.933333,
+      "denominator": 255,
+      "unknownGridCount": 1,
       "rank": 16
     },
     {
@@ -199,9 +199,9 @@
     {
       "entityId": "driver:piastri:45bbf3cf700f",
       "entityName": "Oscar Piastri",
-      "value": 6.045455,
-      "denominator": 88,
-      "unknownGridCount": 5,
+      "value": 6.076923,
+      "denominator": 91,
+      "unknownGridCount": 2,
       "rank": 23
     },
     {
@@ -231,9 +231,9 @@
     {
       "entityId": "driver:leclerc:80a0e9f8790b",
       "entityName": "Charles Leclerc",
-      "value": 6.26178,
-      "denominator": 191,
-      "unknownGridCount": 5,
+      "value": 6.206186,
+      "denominator": 194,
+      "unknownGridCount": 2,
       "rank": 27
     },
     {
@@ -253,11 +253,11 @@
       "rank": 29
     },
     {
-      "entityId": "driver:norris:5581145e4767",
-      "entityName": "Lando Norris",
-      "value": 6.339181,
-      "denominator": 171,
-      "unknownGridCount": 4,
+      "entityId": "driver:antonelli:0ab4d82d3440",
+      "entityName": "Kimi Antonelli",
+      "value": 6.340426,
+      "denominator": 47,
+      "unknownGridCount": 0,
       "rank": 30
     },
     {
@@ -269,10 +269,10 @@
       "rank": 31
     },
     {
-      "entityId": "driver:antonelli:0ab4d82d3440",
-      "entityName": "Kimi Antonelli",
-      "value": 6.391304,
-      "denominator": 46,
+      "entityId": "driver:norris:5581145e4767",
+      "entityName": "Lando Norris",
+      "value": 6.373563,
+      "denominator": 174,
       "unknownGridCount": 1,
       "rank": 32
     },
@@ -557,12 +557,20 @@
       "rank": 67
     },
     {
+      "entityId": "driver:russell:0de59c03b0db",
+      "entityName": "George Russell",
+      "value": 8.511628,
+      "denominator": 172,
+      "unknownGridCount": 3,
+      "rank": 68
+    },
+    {
       "entityId": "driver:regazzoni:8dabb0375829",
       "entityName": "Clay Regazzoni",
       "value": 8.549618,
       "denominator": 131,
       "unknownGridCount": 1,
-      "rank": 68
+      "rank": 69
     },
     {
       "entityId": "driver:mario-andretti:9665dc04541a",
@@ -570,14 +578,6 @@
       "value": 8.5625,
       "denominator": 128,
       "unknownGridCount": 0,
-      "rank": 69
-    },
-    {
-      "entityId": "driver:russell:0de59c03b0db",
-      "entityName": "George Russell",
-      "value": 8.570588,
-      "denominator": 170,
-      "unknownGridCount": 5,
       "rank": 70
     },
     {
@@ -597,20 +597,12 @@
       "rank": 72
     },
     {
-      "entityId": "driver:hadjar:1f8ff5eef91d",
-      "entityName": "Isack Hadjar",
-      "value": 8.775,
-      "denominator": 40,
-      "unknownGridCount": 4,
-      "rank": 73
-    },
-    {
       "entityId": "driver:collins:98c51dae7baf",
       "entityName": "Peter Collins",
       "value": 8.78125,
       "denominator": 32,
       "unknownGridCount": 1,
-      "rank": 74
+      "rank": 73
     },
     {
       "entityId": "driver:frentzen:e499a12f83f0",
@@ -618,7 +610,7 @@
       "value": 8.858974,
       "denominator": 156,
       "unknownGridCount": 2,
-      "rank": 75
+      "rank": 74
     },
     {
       "entityId": "driver:amon:a418aa49b3fe",
@@ -626,15 +618,7 @@
       "value": 8.864583,
       "denominator": 96,
       "unknownGridCount": 6,
-      "rank": 76
-    },
-    {
-      "entityId": "driver:bottas:cf1711492eee",
-      "entityName": "Valtteri Bottas",
-      "value": 8.909091,
-      "denominator": 264,
-      "unknownGridCount": 6,
-      "rank": 77
+      "rank": 75
     },
     {
       "entityId": "driver:barrichello:ff6039716ac0",
@@ -642,7 +626,7 @@
       "value": 8.929012,
       "denominator": 324,
       "unknownGridCount": 2,
-      "rank": 78
+      "rank": 76
     },
     {
       "entityId": "driver:cevert:fc3ec9f33655",
@@ -650,7 +634,15 @@
       "value": 8.934783,
       "denominator": 46,
       "unknownGridCount": 2,
-      "rank": 79
+      "rank": 77
+    },
+    {
+      "entityId": "driver:hadjar:1f8ff5eef91d",
+      "entityName": "Isack Hadjar",
+      "value": 8.953488,
+      "denominator": 43,
+      "unknownGridCount": 1,
+      "rank": 78
     },
     {
       "entityId": "driver:thiele:a5492b2316e7",
@@ -658,7 +650,7 @@
       "value": 9.0,
       "denominator": 1,
       "unknownGridCount": 1,
-      "rank": 80
+      "rank": 79
     },
     {
       "entityId": "driver:bristow:c629988c7c48",
@@ -666,7 +658,7 @@
       "value": 9.0,
       "denominator": 4,
       "unknownGridCount": 0,
-      "rank": 80
+      "rank": 79
     },
     {
       "entityId": "driver:branson:15e8ebec0028",
@@ -674,7 +666,7 @@
       "value": 9.0,
       "denominator": 2,
       "unknownGridCount": 0,
-      "rank": 80
+      "rank": 79
     },
     {
       "entityId": "driver:george:c3a1c359a383",
@@ -682,7 +674,7 @@
       "value": 9.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 80
+      "rank": 79
     },
     {
       "entityId": "driver:thompson:2cd6aeb30095",
@@ -690,7 +682,7 @@
       "value": 9.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 80
+      "rank": 79
     },
     {
       "entityId": "driver:chitwood:b626f9ec9f82",
@@ -698,7 +690,7 @@
       "value": 9.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 80
+      "rank": 79
     },
     {
       "entityId": "driver:downing:9765cbc897e7",
@@ -706,7 +698,7 @@
       "value": 9.0,
       "denominator": 2,
       "unknownGridCount": 0,
-      "rank": 80
+      "rank": 79
     },
     {
       "entityId": "driver:galvez:500d0877eca9",
@@ -714,7 +706,15 @@
       "value": 9.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 80
+      "rank": 79
+    },
+    {
+      "entityId": "driver:bottas:cf1711492eee",
+      "entityName": "Valtteri Bottas",
+      "value": 9.014981,
+      "denominator": 267,
+      "unknownGridCount": 3,
+      "rank": 87
     },
     {
       "entityId": "driver:alesi:81d9c1b96672",
@@ -733,19 +733,19 @@
       "rank": 89
     },
     {
-      "entityId": "driver:alonso:04d69c1d187a",
-      "entityName": "Fernando Alonso",
-      "value": 9.076233,
-      "denominator": 446,
-      "unknownGridCount": 5,
-      "rank": 90
-    },
-    {
       "entityId": "driver:villeneuve:5349509be1a5",
       "entityName": "Jacques Villeneuve",
       "value": 9.139394,
       "denominator": 165,
       "unknownGridCount": 0,
+      "rank": 90
+    },
+    {
+      "entityId": "driver:alonso:04d69c1d187a",
+      "entityName": "Fernando Alonso",
+      "value": 9.158129,
+      "denominator": 449,
+      "unknownGridCount": 2,
       "rank": 91
     },
     {
@@ -781,19 +781,19 @@
       "rank": 95
     },
     {
-      "entityId": "driver:sainz:f4f0414a0a12",
-      "entityName": "Carlos Sainz",
-      "value": 9.46371,
-      "denominator": 248,
-      "unknownGridCount": 7,
-      "rank": 96
-    },
-    {
       "entityId": "driver:jabouille:1481bda9b6cd",
       "entityName": "Jean-Pierre Jabouille",
       "value": 9.489796,
       "denominator": 49,
       "unknownGridCount": 1,
+      "rank": 96
+    },
+    {
+      "entityId": "driver:sainz:f4f0414a0a12",
+      "entityName": "Carlos Sainz",
+      "value": 9.549801,
+      "denominator": 251,
+      "unknownGridCount": 4,
       "rank": 97
     },
     {
@@ -999,9 +999,9 @@
     {
       "entityId": "driver:perez:03c631191055",
       "entityName": "Sergio Pérez",
-      "value": 10.503378,
-      "denominator": 296,
-      "unknownGridCount": 10,
+      "value": 10.588629,
+      "denominator": 299,
+      "unknownGridCount": 7,
       "rank": 123
     },
     {
@@ -1151,18 +1151,26 @@
     {
       "entityId": "driver:hulkenberg:2b1121e9241c",
       "entityName": "Nico Hülkenberg",
-      "value": 11.186567,
-      "denominator": 268,
-      "unknownGridCount": 9,
+      "value": 11.202952,
+      "denominator": 271,
+      "unknownGridCount": 6,
       "rank": 142
     },
     {
       "entityId": "driver:gasly:0fca70394caf",
       "entityName": "Pierre Gasly",
-      "value": 11.243523,
-      "denominator": 193,
-      "unknownGridCount": 8,
+      "value": 11.255102,
+      "denominator": 196,
+      "unknownGridCount": 5,
       "rank": 143
+    },
+    {
+      "entityId": "driver:arvid-lindblad:0994b6f3b22f",
+      "entityName": "Arvid Lindblad",
+      "value": 11.272727,
+      "denominator": 22,
+      "unknownGridCount": 1,
+      "rank": 144
     },
     {
       "entityId": "driver:manzon:d6fb01b246ff",
@@ -1170,7 +1178,7 @@
       "value": 11.321429,
       "denominator": 28,
       "unknownGridCount": 1,
-      "rank": 144
+      "rank": 145
     },
     {
       "entityId": "driver:rolt:8a90d058b478",
@@ -1178,7 +1186,7 @@
       "value": 11.333333,
       "denominator": 3,
       "unknownGridCount": 0,
-      "rank": 145
+      "rank": 146
     },
     {
       "entityId": "driver:heidfeld:93c047ca98eb",
@@ -1186,7 +1194,7 @@
       "value": 11.336957,
       "denominator": 184,
       "unknownGridCount": 0,
-      "rank": 146
+      "rank": 147
     },
     {
       "entityId": "driver:fisichella:5825d809a2e3",
@@ -1194,7 +1202,7 @@
       "value": 11.378261,
       "denominator": 230,
       "unknownGridCount": 1,
-      "rank": 147
+      "rank": 148
     },
     {
       "entityId": "driver:jones:83ac4230619a",
@@ -1202,7 +1210,7 @@
       "value": 11.382609,
       "denominator": 115,
       "unknownGridCount": 2,
-      "rank": 148
+      "rank": 149
     },
     {
       "entityId": "driver:laffite:36bfb487a39b",
@@ -1210,7 +1218,7 @@
       "value": 11.420455,
       "denominator": 176,
       "unknownGridCount": 1,
-      "rank": 149
+      "rank": 150
     },
     {
       "entityId": "driver:matta:9a1970495e7a",
@@ -1218,7 +1226,7 @@
       "value": 11.428571,
       "denominator": 28,
       "unknownGridCount": 0,
-      "rank": 150
+      "rank": 151
     },
     {
       "entityId": "driver:birger:e3a8cf39225e",
@@ -1226,7 +1234,7 @@
       "value": 11.5,
       "denominator": 2,
       "unknownGridCount": 0,
-      "rank": 151
+      "rank": 152
     },
     {
       "entityId": "driver:trintignant:aaf24838e239",
@@ -1234,7 +1242,7 @@
       "value": 11.585366,
       "denominator": 82,
       "unknownGridCount": 2,
-      "rank": 152
+      "rank": 153
     },
     {
       "entityId": "driver:beltoise:a412ddeec9b0",
@@ -1242,7 +1250,7 @@
       "value": 11.611765,
       "denominator": 85,
       "unknownGridCount": 1,
-      "rank": 153
+      "rank": 154
     },
     {
       "entityId": "driver:pryce:39ca1ccd66f2",
@@ -1250,7 +1258,7 @@
       "value": 11.619048,
       "denominator": 42,
       "unknownGridCount": 0,
-      "rank": 154
+      "rank": 155
     },
     {
       "entityId": "driver:solana:df134133d4df",
@@ -1258,7 +1266,7 @@
       "value": 11.625,
       "denominator": 8,
       "unknownGridCount": 0,
-      "rank": 155
+      "rank": 156
     },
     {
       "entityId": "driver:hanks:32313f8014e4",
@@ -1266,7 +1274,7 @@
       "value": 11.625,
       "denominator": 8,
       "unknownGridCount": 0,
-      "rank": 155
+      "rank": 156
     },
     {
       "entityId": "driver:courage:8b390088e81a",
@@ -1274,14 +1282,6 @@
       "value": 11.666667,
       "denominator": 27,
       "unknownGridCount": 3,
-      "rank": 157
-    },
-    {
-      "entityId": "driver:arvid-lindblad:0994b6f3b22f",
-      "entityName": "Arvid Lindblad",
-      "value": 11.684211,
-      "denominator": 19,
-      "unknownGridCount": 4,
       "rank": 158
     },
     {
@@ -1325,12 +1325,20 @@
       "rank": 163
     },
     {
+      "entityId": "driver:lawson:a9641b5ad41f",
+      "entityName": "Liam Lawson",
+      "value": 11.87931,
+      "denominator": 58,
+      "unknownGridCount": 0,
+      "rank": 164
+    },
+    {
       "entityId": "driver:watson:fc3a45a5856b",
       "entityName": "John Watson",
       "value": 11.921053,
       "denominator": 152,
       "unknownGridCount": 0,
-      "rank": 164
+      "rank": 165
     },
     {
       "entityId": "driver:herrmann:441ce8901e7a",
@@ -1338,7 +1346,7 @@
       "value": 11.941176,
       "denominator": 17,
       "unknownGridCount": 1,
-      "rank": 165
+      "rank": 166
     },
     {
       "entityId": "driver:kvyat:65939d80c4ba",
@@ -1346,7 +1354,7 @@
       "value": 11.972477,
       "denominator": 109,
       "unknownGridCount": 3,
-      "rank": 166
+      "rank": 167
     },
     {
       "entityId": "driver:stevenson:88281a28a51a",
@@ -1354,7 +1362,7 @@
       "value": 12.0,
       "denominator": 5,
       "unknownGridCount": 0,
-      "rank": 167
+      "rank": 168
     },
     {
       "entityId": "driver:riess:e4abe003da64",
@@ -1362,7 +1370,7 @@
       "value": 12.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 167
+      "rank": 168
     },
     {
       "entityId": "driver:graham-whitehead:11778f79be7b",
@@ -1370,7 +1378,7 @@
       "value": 12.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 167
+      "rank": 168
     },
     {
       "entityId": "driver:mackay-fraser:25a63c1e0e4f",
@@ -1378,7 +1386,7 @@
       "value": 12.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 167
+      "rank": 168
     },
     {
       "entityId": "driver:lang:f6d49854e100",
@@ -1386,7 +1394,7 @@
       "value": 12.0,
       "denominator": 2,
       "unknownGridCount": 0,
-      "rank": 167
+      "rank": 168
     },
     {
       "entityId": "driver:bonnier:5fc11359a468",
@@ -1394,7 +1402,7 @@
       "value": 12.0,
       "denominator": 104,
       "unknownGridCount": 2,
-      "rank": 167
+      "rank": 168
     },
     {
       "entityId": "driver:leslie-johnson:1b63093f83bd",
@@ -1402,7 +1410,7 @@
       "value": 12.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 167
+      "rank": 168
     },
     {
       "entityId": "driver:scotti:ad979ddaf9b6",
@@ -1410,7 +1418,7 @@
       "value": 12.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 167
+      "rank": 168
     },
     {
       "entityId": "driver:mayer:f4efa825e74b",
@@ -1418,7 +1426,7 @@
       "value": 12.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 167
+      "rank": 168
     },
     {
       "entityId": "driver:cabantous:1a7ae103507a",
@@ -1426,15 +1434,7 @@
       "value": 12.0,
       "denominator": 13,
       "unknownGridCount": 0,
-      "rank": 167
-    },
-    {
-      "entityId": "driver:lawson:a9641b5ad41f",
-      "entityName": "Liam Lawson",
-      "value": 12.018182,
-      "denominator": 55,
-      "unknownGridCount": 3,
-      "rank": 177
+      "rank": 168
     },
     {
       "entityId": "driver:resta:1da1e2d80d70",
@@ -1477,20 +1477,12 @@
       "rank": 182
     },
     {
-      "entityId": "driver:ocon:27db7f9b9070",
-      "entityName": "Esteban Ocon",
-      "value": 12.248705,
-      "denominator": 193,
-      "unknownGridCount": 5,
-      "rank": 183
-    },
-    {
       "entityId": "driver:nannini:93cbec78c64b",
       "entityName": "Alessandro Nannini",
       "value": 12.28,
       "denominator": 75,
       "unknownGridCount": 2,
-      "rank": 184
+      "rank": 183
     },
     {
       "entityId": "driver:maglioli:eccaeffcc7b8",
@@ -1498,6 +1490,14 @@
       "value": 12.3,
       "denominator": 10,
       "unknownGridCount": 0,
+      "rank": 184
+    },
+    {
+      "entityId": "driver:ocon:27db7f9b9070",
+      "entityName": "Esteban Ocon",
+      "value": 12.306122,
+      "denominator": 196,
+      "unknownGridCount": 2,
       "rank": 185
     },
     {
@@ -1575,9 +1575,9 @@
     {
       "entityId": "driver:albon:20ec6817f0c4",
       "entityName": "Alexander Albon",
-      "value": 12.534722,
-      "denominator": 144,
-      "unknownGridCount": 8,
+      "value": 12.612245,
+      "denominator": 147,
+      "unknownGridCount": 5,
       "rank": 195
     },
     {
@@ -1965,12 +1965,20 @@
       "rank": 243
     },
     {
+      "entityId": "driver:bortoleto:4d5babd4495f",
+      "entityName": "Gabriel Bortoleto",
+      "value": 13.782609,
+      "denominator": 46,
+      "unknownGridCount": 1,
+      "rank": 244
+    },
+    {
       "entityId": "driver:duncan-hamilton:456278d5e01d",
       "entityName": "Duncan Hamilton",
       "value": 13.8,
       "denominator": 5,
       "unknownGridCount": 0,
-      "rank": 244
+      "rank": 245
     },
     {
       "entityId": "driver:nakajima:93aa20648b71",
@@ -1978,7 +1986,7 @@
       "value": 13.805556,
       "denominator": 36,
       "unknownGridCount": 0,
-      "rank": 245
+      "rank": 246
     },
     {
       "entityId": "driver:mcalpine:55332cecc122",
@@ -1986,7 +1994,7 @@
       "value": 13.857143,
       "denominator": 7,
       "unknownGridCount": 0,
-      "rank": 246
+      "rank": 247
     },
     {
       "entityId": "driver:oliver:92571f0c676e",
@@ -1994,7 +2002,7 @@
       "value": 13.98,
       "denominator": 50,
       "unknownGridCount": 1,
-      "rank": 247
+      "rank": 248
     },
     {
       "entityId": "driver:lof:a0a68ad770a7",
@@ -2002,7 +2010,7 @@
       "value": 14.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 248
+      "rank": 249
     },
     {
       "entityId": "driver:gamble:adea5e5438a4",
@@ -2010,7 +2018,7 @@
       "value": 14.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 248
+      "rank": 249
     },
     {
       "entityId": "driver:walter:d08ad741c6fc",
@@ -2018,7 +2026,7 @@
       "value": 14.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 248
+      "rank": 249
     },
     {
       "entityId": "driver:mantz:9a5bd06924c6",
@@ -2026,7 +2034,7 @@
       "value": 14.0,
       "denominator": 1,
       "unknownGridCount": 0,
-      "rank": 248
+      "rank": 249
     },
     {
       "entityId": "driver:attwood:0f240a6317e8",
@@ -2034,15 +2042,7 @@
       "value": 14.0,
       "denominator": 16,
       "unknownGridCount": 2,
-      "rank": 248
-    },
-    {
-      "entityId": "driver:bortoleto:4d5babd4495f",
-      "entityName": "Gabriel Bortoleto",
-      "value": 14.023256,
-      "denominator": 43,
-      "unknownGridCount": 4,
-      "rank": 253
+      "rank": 249
     },
     {
       "entityId": "driver:vergne:bfd4b15ffadc",
@@ -2053,19 +2053,19 @@
       "rank": 254
     },
     {
+      "entityId": "driver:bearman:77f13409c49b",
+      "entityName": "Oliver Bearman",
+      "value": 14.12,
+      "denominator": 50,
+      "unknownGridCount": 0,
+      "rank": 255
+    },
+    {
       "entityId": "driver:maldonado:87cbc81409ca",
       "entityName": "Pastor Maldonado",
       "value": 14.157895,
       "denominator": 95,
       "unknownGridCount": 1,
-      "rank": 255
-    },
-    {
-      "entityId": "driver:bearman:77f13409c49b",
-      "entityName": "Oliver Bearman",
-      "value": 14.170213,
-      "denominator": 47,
-      "unknownGridCount": 3,
       "rank": 256
     },
     {
@@ -2109,20 +2109,12 @@
       "rank": 261
     },
     {
-      "entityId": "driver:stroll:ab76996efc92",
-      "entityName": "Lance Stroll",
-      "value": 14.396135,
-      "denominator": 207,
-      "unknownGridCount": 7,
-      "rank": 262
-    },
-    {
       "entityId": "driver:cesaris:50c29699dea6",
       "entityName": "Andrea de Cesaris",
       "value": 14.405797,
       "denominator": 207,
       "unknownGridCount": 2,
-      "rank": 263
+      "rank": 262
     },
     {
       "entityId": "driver:wendlinger:e8fbb909096c",
@@ -2130,7 +2122,7 @@
       "value": 14.439024,
       "denominator": 41,
       "unknownGridCount": 1,
-      "rank": 264
+      "rank": 263
     },
     {
       "entityId": "driver:stuck:1244ac2c6b68",
@@ -2138,6 +2130,14 @@
       "value": 14.445946,
       "denominator": 74,
       "unknownGridCount": 3,
+      "rank": 264
+    },
+    {
+      "entityId": "driver:stroll:ab76996efc92",
+      "entityName": "Lance Stroll",
+      "value": 14.495238,
+      "denominator": 210,
+      "unknownGridCount": 4,
       "rank": 265
     },
     {
@@ -2237,19 +2237,19 @@
       "rank": 277
     },
     {
-      "entityId": "driver:colapinto:b0daf67dc8e6",
-      "entityName": "Franco Colapinto",
-      "value": 14.695652,
-      "denominator": 46,
-      "unknownGridCount": 4,
-      "rank": 278
-    },
-    {
       "entityId": "driver:jarier:fbd7f044b94b",
       "entityName": "Jean-Pierre Jarier",
       "value": 14.703704,
       "denominator": 135,
       "unknownGridCount": 3,
+      "rank": 278
+    },
+    {
+      "entityId": "driver:colapinto:b0daf67dc8e6",
+      "entityName": "Franco Colapinto",
+      "value": 14.734694,
+      "denominator": 49,
+      "unknownGridCount": 1,
       "rank": 279
     },
     {

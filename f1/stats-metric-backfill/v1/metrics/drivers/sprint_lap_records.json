@@ -4,16 +4,16 @@
   "statisticId": "sprint_lap_records",
   "metricId": "driverSprintLapRecords",
   "status": "partial",
-  "cutoff": "2026-10-11",
+  "cutoff": "2026-08-23",
   "completeness": {
     "current": {
-      "resultRowCount": 6,
+      "resultRowCount": 5,
       "coveredSeasons": [
         2025,
         2026
       ],
       "excludedSeasons": "2021-2024: explicit rank-one fastest-lap evidence absent in the pinned source",
-      "completeEventCount": 12,
+      "completeEventCount": 11,
       "incompleteEventCount": 18,
       "earliestCoveredEvent": {
         "eventId": "event:2025-2:e05a33739015",
@@ -25,23 +25,23 @@
         "circuitId": "shanghai"
       },
       "latestCoveredEvent": {
-        "eventId": "event:2026-17:7a9c2bcbb80e",
-        "eventIndex": 1165,
+        "eventId": "event:2026-12:2e33e12944a2",
+        "eventIndex": 1160,
         "season": 2026,
-        "round": 17,
-        "grandPrixName": "Singapore Grand Prix",
-        "circuitId": "marina_bay",
-        "date": "2026-10-11"
+        "round": 12,
+        "date": "2026-08-23",
+        "grandPrixName": "Dutch Grand Prix",
+        "circuitId": "zandvoort"
       },
-      "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
+      "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
     },
     "target": {
       "cutoff": "2026-08-23",
       "publicationStatus": "partial",
-      "valueScope": "Bounded partial across 12 explicitly verified Sprint fastest-lap observations"
+      "valueScope": "Bounded partial across 11 explicitly verified Sprint fastest-lap observations"
     }
   },
-  "rowCount": 6,
+  "rowCount": 5,
   "rows": [
     {
       "entityId": "driver:norris:5581145e4767",
@@ -109,9 +109,9 @@
             "eventIndex": 1160,
             "season": 2026,
             "round": 12,
+            "date": "2026-08-23",
             "grandPrixName": "Dutch Grand Prix",
-            "circuitId": "zandvoort",
-            "date": "2026-08-23"
+            "circuitId": "zandvoort"
           },
           "lapTime": "1:14.881",
           "lapTimeMillis": 74881,
@@ -122,7 +122,7 @@
         }
       ],
       "record": {
-        "valueScope": "records within 12 explicit observed Sprint fastest laps; not an all-time claim"
+        "valueScope": "records within 11 explicit observed Sprint fastest laps; not an all-time claim"
       },
       "rank": 1
     },
@@ -169,7 +169,7 @@
         }
       ],
       "record": {
-        "valueScope": "records within 12 explicit observed Sprint fastest laps; not an all-time claim"
+        "valueScope": "records within 11 explicit observed Sprint fastest laps; not an all-time claim"
       },
       "rank": 2
     },
@@ -198,36 +198,7 @@
         }
       ],
       "record": {
-        "valueScope": "records within 12 explicit observed Sprint fastest laps; not an all-time claim"
-      },
-      "rank": 3
-    },
-    {
-      "entityId": "driver:hamilton:528ad2ac33fa",
-      "entityName": "Lewis Hamilton",
-      "value": 1,
-      "recordOwnerships": [
-        {
-          "circuitConfigurationId": "marina-bay-4",
-          "event": {
-            "eventId": "event:2026-17:7a9c2bcbb80e",
-            "eventIndex": 1165,
-            "season": 2026,
-            "round": 17,
-            "grandPrixName": "Singapore Grand Prix",
-            "circuitId": "marina_bay",
-            "date": "2026-10-11"
-          },
-          "lapTime": "1:45.457",
-          "lapTimeMillis": 105457,
-          "lapNumber": 20,
-          "driverId": "driver:hamilton:528ad2ac33fa",
-          "constructorId": "constructor:ferrari:d5aa0140c09c",
-          "sessionType": "sprint"
-        }
-      ],
-      "record": {
-        "valueScope": "records within 12 explicit observed Sprint fastest laps; not an all-time claim"
+        "valueScope": "records within 11 explicit observed Sprint fastest laps; not an all-time claim"
       },
       "rank": 3
     },
@@ -256,7 +227,7 @@
         }
       ],
       "record": {
-        "valueScope": "records within 12 explicit observed Sprint fastest laps; not an all-time claim"
+        "valueScope": "records within 11 explicit observed Sprint fastest laps; not an all-time claim"
       },
       "rank": 3
     },
@@ -285,7 +256,7 @@
         }
       ],
       "record": {
-        "valueScope": "records within 12 explicit observed Sprint fastest laps; not an all-time claim"
+        "valueScope": "records within 11 explicit observed Sprint fastest laps; not an all-time claim"
       },
       "rank": 3
     }

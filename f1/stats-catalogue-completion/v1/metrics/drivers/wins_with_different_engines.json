@@ -83,10 +83,6 @@
         "event:2025-22:5c5653c5c0f0",
         "event:2025-23:465c7b16bc45",
         "event:2025-24:e391c058dffd",
-        "event:2026-16:7b5791036ca8",
-        "event:2026-17:7a9c2bcbb80e",
-        "event:2026-19:bf96116508a0",
-        "event:2026-21:8661869f2ca8",
         "event:2026-23:574f4c5c5f9b"
       ],
       "rank": 1,
@@ -166,10 +162,6 @@
           "event:2025-22:5c5653c5c0f0",
           "event:2025-23:465c7b16bc45",
           "event:2025-24:e391c058dffd",
-          "event:2026-16:7b5791036ca8",
-          "event:2026-17:7a9c2bcbb80e",
-          "event:2026-19:bf96116508a0",
-          "event:2026-21:8661869f2ca8",
           "event:2026-23:574f4c5c5f9b"
         ]
       }
@@ -2940,8 +2932,7 @@
         "event:2025-10:35058df0f227",
         "event:2025-18:181706fc0e7c",
         "event:2026-1:4bf04bce2aa9",
-        "event:2026-8:1863bba66a42",
-        "event:2026-15:f1678fdfd3bd"
+        "event:2026-8:1863bba66a42"
       ],
       "rank": 50,
       "detail": {
@@ -2955,8 +2946,7 @@
           "event:2025-10:35058df0f227",
           "event:2025-18:181706fc0e7c",
           "event:2026-1:4bf04bce2aa9",
-          "event:2026-8:1863bba66a42",
-          "event:2026-15:f1678fdfd3bd"
+          "event:2026-8:1863bba66a42"
         ]
       }
     },
@@ -3383,11 +3373,7 @@
         "event:2026-4:0231d16acca3",
         "event:2026-5:5e7689ca0c0d",
         "event:2026-6:0b0abef937ae",
-        "event:2026-10:962ab94f681f",
-        "event:2026-13:24e3e42cf8a5",
-        "event:2026-14:c5436ea4a949",
-        "event:2026-18:5dc2f335e310",
-        "event:2026-22:f369656347c4"
+        "event:2026-10:962ab94f681f"
       ],
       "rank": 50,
       "detail": {
@@ -3400,11 +3386,7 @@
           "event:2026-4:0231d16acca3",
           "event:2026-5:5e7689ca0c0d",
           "event:2026-6:0b0abef937ae",
-          "event:2026-10:962ab94f681f",
-          "event:2026-13:24e3e42cf8a5",
-          "event:2026-14:c5436ea4a949",
-          "event:2026-18:5dc2f335e310",
-          "event:2026-22:f369656347c4"
+          "event:2026-10:962ab94f681f"
         ]
       }
     },
@@ -3425,9 +3407,7 @@
         "event:2025-14:62425562d11c",
         "event:2025-20:ffc344e70099",
         "event:2025-21:7c4f80900903",
-        "event:2026-11:e63cf3e76869",
-        "event:2026-12:2e33e12944a2",
-        "event:2026-20:83da7601870a"
+        "event:2026-11:e63cf3e76869"
       ],
       "rank": 50,
       "detail": {
@@ -3446,9 +3426,7 @@
           "event:2025-14:62425562d11c",
           "event:2025-20:ffc344e70099",
           "event:2025-21:7c4f80900903",
-          "event:2026-11:e63cf3e76869",
-          "event:2026-12:2e33e12944a2",
-          "event:2026-20:83da7601870a"
+          "event:2026-11:e63cf3e76869"
         ]
       }
     },
@@ -4223,12 +4201,37 @@
     "provisionalSeasonCount": 0,
     "historicalStandingsStatus": "provisional_identity_reconciliation_required",
     "asOfRaceDate": "2026-12-06",
-    "resultsArchiveManifestSha256": "f9bb9562864f7e854f6091207e66a0e3add3e06e9ec5200628857601293a0359",
+    "resultsArchiveManifestSha256": "ffb0a7c9d1301b376a76059301bec1c609d88a4ed38a65696bc596002b6a3535",
     "evidenceAssessment": null,
     "note": "Completed Grand Prix classifications; canonical constructor identities remain distinct.",
-    "knownExclusions": [],
-    "excludedEntityCount": 0,
+    "knownExclusions": [
+      "Unbound source rows excluded from distinct values.",
+      "Unbound source rows excluded from distinct values.",
+      "Unbound source rows excluded from distinct values."
+    ],
+    "excludedEntityCount": 4,
     "excludedEventCount": 0
   },
-  "exclusions": []
+  "exclusions": [
+    {
+      "entityId": "driver:max-verstappen:1f6847211200",
+      "field": "engine",
+      "reason": "Unbound source rows excluded from distinct values."
+    },
+    {
+      "entityId": "driver:norris:5581145e4767",
+      "field": "engine",
+      "reason": "Unbound source rows excluded from distinct values."
+    },
+    {
+      "entityId": "driver:russell:0de59c03b0db",
+      "field": "engine",
+      "reason": "Unbound source rows excluded from distinct values."
+    },
+    {
+      "entityId": "driver:antonelli:0ab4d82d3440",
+      "field": "engine",
+      "reason": "Unbound source rows excluded from distinct values."
+    }
+  ]
 }

@@ -7,7 +7,7 @@
   "archiveAsOfDate": "2026-12-06",
   "sourceCoverage": {
     "checkpointType": "formula1_and_fia_final_classification",
-    "sourceChecksumSha256": "1f75a6dbb6771a89fc71a891c1606da08d693aebbe6c8fa7fcdd90ddc8a6a70d",
+    "sourceChecksumSha256": "d438164cfa582acee9a964d5af8460ec681049ca552a8eaba7c751eff7ed1205",
     "statusExplanation": "Rounds 1-22 retain prior verified evidence; Round 23 reconciles to Formula1.com official classification, grid, fastest lap and standings."
   },
   "coverage": {
@@ -588,7 +588,7 @@
           "entrant": null,
           "carNumber": null,
           "gridPosition": 1,
-          "officialPole": false,
+          "officialPole": true,
           "fastestLap": false,
           "entered": true,
           "started": true,
@@ -1407,7 +1407,9 @@
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-1-race-result"
+          "source:formula1-2026-1-race-result",
+          "source:formula1-2026-1-qualifying",
+          "source:formula1-2026-1-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -1466,7 +1468,7 @@
           "entrant": null,
           "carNumber": null,
           "gridPosition": 1,
-          "officialPole": false,
+          "officialPole": true,
           "fastestLap": true,
           "entered": true,
           "started": true,
@@ -2279,13 +2281,22 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "alexander-albon",
+            "qualifyingPosition": 18,
+            "gridPosition": 22,
+            "places": null,
+            "reason": "Starts from the pit lane"
+          }
         }
       ],
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-2-race-result"
+          "source:formula1-2026-2-race-result",
+          "source:formula1-2026-2-qualifying",
+          "source:formula1-2026-2-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -2344,7 +2355,7 @@
           "entrant": null,
           "carNumber": null,
           "gridPosition": 1,
-          "officialPole": false,
+          "officialPole": true,
           "fastestLap": true,
           "entered": true,
           "started": true,
@@ -3163,7 +3174,9 @@
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-3-race-result"
+          "source:formula1-2026-3-race-result",
+          "source:formula1-2026-3-qualifying",
+          "source:formula1-2026-3-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -3222,7 +3235,7 @@
           "entrant": null,
           "carNumber": null,
           "gridPosition": 1,
-          "officialPole": false,
+          "officialPole": true,
           "fastestLap": false,
           "entered": true,
           "started": true,
@@ -4035,13 +4048,22 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "isack-hadjar",
+            "qualifyingPosition": null,
+            "gridPosition": 22,
+            "places": null,
+            "reason": "Required to start from the pit lane - Car modified whilst under Parc Fermé conditions - Stewards' document no. 75"
+          }
         }
       ],
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-4-race-result"
+          "source:formula1-2026-4-race-result",
+          "source:formula1-2026-4-qualifying",
+          "source:formula1-2026-4-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -4647,7 +4669,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "lance-stroll",
+            "qualifyingPosition": 21,
+            "gridPosition": 22,
+            "places": null,
+            "reason": "Starts from the pit lane"
+          }
         },
         {
           "rowId": "result-v2:2026:5:16:driver:bottas:cf1711492eee",
@@ -4784,7 +4813,7 @@
           "entrant": null,
           "carNumber": null,
           "gridPosition": 1,
-          "officialPole": false,
+          "officialPole": true,
           "fastestLap": false,
           "entered": true,
           "started": true,
@@ -4919,7 +4948,9 @@
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-5-race-result"
+          "source:formula1-2026-5-race-result",
+          "source:formula1-2026-5-qualifying",
+          "source:formula1-2026-5-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -4978,7 +5009,7 @@
           "entrant": null,
           "carNumber": null,
           "gridPosition": 1,
-          "officialPole": false,
+          "officialPole": true,
           "fastestLap": true,
           "entered": true,
           "started": true,
@@ -5797,7 +5828,9 @@
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-6-race-result"
+          "source:formula1-2026-6-race-result",
+          "source:formula1-2026-6-qualifying",
+          "source:formula1-2026-6-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -5894,7 +5927,7 @@
           "entrant": null,
           "carNumber": null,
           "gridPosition": 1,
-          "officialPole": false,
+          "officialPole": true,
           "fastestLap": false,
           "entered": true,
           "started": true,
@@ -6555,7 +6588,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "fernando-alonso",
+            "qualifyingPosition": 22,
+            "gridPosition": 22,
+            "places": null,
+            "reason": "Starts from the pit lane"
+          }
         },
         {
           "rowId": "result-v2:2026:7:20:driver:hulkenberg:2b1121e9241c",
@@ -6675,7 +6715,9 @@
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-7-race-result"
+          "source:formula1-2026-7-race-result",
+          "source:formula1-2026-7-qualifying",
+          "source:formula1-2026-7-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -6771,7 +6813,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 5,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -6809,7 +6851,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 4,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -6847,7 +6889,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 7,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -6885,7 +6927,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 3,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -6923,7 +6965,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 8,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -6961,7 +7003,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 6,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -6999,7 +7041,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 2,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7037,7 +7079,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 9,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7075,7 +7117,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 10,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7113,7 +7155,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 12,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7151,7 +7193,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 14,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7189,7 +7231,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 11,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7227,7 +7269,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 13,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7265,7 +7307,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 16,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7303,7 +7345,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 15,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7341,7 +7383,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 18,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7379,7 +7421,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 21,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7417,7 +7459,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 22,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7455,7 +7497,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 17,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7493,7 +7535,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 19,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7531,7 +7573,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 20,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7553,7 +7595,9 @@
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-8-race-result"
+          "source:formula1-2026-8-race-result",
+          "source:formula1-2026-8-qualifying",
+          "source:formula1-2026-8-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -7611,7 +7655,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 2,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7649,7 +7693,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 4,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7687,7 +7731,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 3,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7725,7 +7769,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 6,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7763,7 +7807,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 5,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7801,7 +7845,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 10,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7839,7 +7883,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 9,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7877,7 +7921,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 11,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7915,7 +7959,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 19,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7953,7 +7997,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 15,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -7969,7 +8013,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "pierre-gasly",
+            "qualifyingPosition": 12,
+            "gridPosition": 15,
+            "places": 3,
+            "reason": "3 place grid penalty - Impeding another driver - Stewards' document no. 60"
+          }
         },
         {
           "rowId": "result-v2:2026:9:11:driver:piastri:45bbf3cf700f",
@@ -7991,7 +8042,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 8,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8029,7 +8080,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 13,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8067,7 +8118,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 17,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8105,7 +8156,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 20,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8181,7 +8232,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 18,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8219,7 +8270,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 14,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8257,7 +8308,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 21,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8295,7 +8346,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 22,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8311,7 +8362,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "lance-stroll",
+            "qualifyingPosition": 21,
+            "gridPosition": 22,
+            "places": 10,
+            "reason": "10 place grid penalty - Additional power unit elements have been used - Stewards' document no. 68"
+          }
         },
         {
           "rowId": "result-v2:2026:9:20:driver:max-verstappen:1f6847211200",
@@ -8333,7 +8391,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 7,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8371,7 +8429,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 16,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8409,7 +8467,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 12,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8431,7 +8489,9 @@
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-9-race-result"
+          "source:formula1-2026-9-race-result",
+          "source:formula1-2026-9-qualifying",
+          "source:formula1-2026-9-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -8527,7 +8587,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 4,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8565,7 +8625,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 2,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8603,7 +8663,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 5,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8641,7 +8701,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 6,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8679,7 +8739,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 21,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8695,7 +8755,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "isack-hadjar",
+            "qualifyingPosition": 10,
+            "gridPosition": 21,
+            "places": 30,
+            "reason": "30 place grid penalty - Additional power unit elements have been used - Stewards' document no. 44"
+          }
         },
         {
           "rowId": "result-v2:2026:10:7:driver:norris:5581145e4767",
@@ -8717,7 +8784,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 13,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8733,7 +8800,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "lando-norris",
+            "qualifyingPosition": 3,
+            "gridPosition": 13,
+            "places": 10,
+            "reason": "10 place grid penalties - Additional power unit element has been used - Stewards' document nos. 22, 23 & 54"
+          }
         },
         {
           "rowId": "result-v2:2026:10:8:driver:bortoleto:4d5babd4495f",
@@ -8755,7 +8829,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 8,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8793,7 +8867,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 7,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8831,7 +8905,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 11,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8869,7 +8943,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 10,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8907,7 +8981,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 9,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8945,7 +9019,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 12,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -8983,7 +9057,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 14,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -9021,7 +9095,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 15,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -9059,7 +9133,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 19,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -9075,7 +9149,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "carlos-sainz",
+            "qualifyingPosition": 15,
+            "gridPosition": 19,
+            "places": 10,
+            "reason": "10 place grid penalties - Additional power unit element has been used - Stewards' document nos. 22, 23 & 54"
+          }
         },
         {
           "rowId": "result-v2:2026:10:17:driver:ocon:27db7f9b9070",
@@ -9097,7 +9178,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 16,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -9135,7 +9216,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 17,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -9173,7 +9254,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 22,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -9189,7 +9270,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "fernando-alonso",
+            "qualifyingPosition": 21,
+            "gridPosition": 22,
+            "places": 20,
+            "reason": "20 place grid penalty - Additional power unit elements have been used - Stewards' document no. 45"
+          }
         },
         {
           "rowId": "result-v2:2026:10:20:driver:stroll:ab76996efc92",
@@ -9211,7 +9299,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 20,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -9227,7 +9315,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "lance-stroll",
+            "qualifyingPosition": 22,
+            "gridPosition": 20,
+            "places": 10,
+            "reason": "10 place grid penalties - Additional power unit element has been used - Stewards' document nos. 22, 23 & 54"
+          }
         },
         {
           "rowId": "result-v2:2026:10:21:driver:perez:03c631191055",
@@ -9249,7 +9344,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 18,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -9287,7 +9382,7 @@
           },
           "entrant": null,
           "carNumber": null,
-          "gridPosition": null,
+          "gridPosition": 3,
           "officialPole": false,
           "fastestLap": null,
           "entered": true,
@@ -9309,7 +9404,9 @@
       "officialEvidence": {
         "coverage": "complete_event",
         "sourceIds": [
-          "source:formula1-2026-10-race-result"
+          "source:formula1-2026-10-race-result",
+          "source:formula1-2026-10-qualifying",
+          "source:formula1-2026-10-starting-grid"
         ],
         "stableResultsV1SeasonSha256": "be7b3493e5bfc02f2599e584203f47872b8a384a3f8056af89f0783350ea895a"
       }
@@ -9465,7 +9562,7 @@
             "qualifyingPosition": 4,
             "gridPosition": 7,
             "places": 3,
-            "reason": "failing to slow for yellow flags in Qualifying"
+            "reason": "3 place grid penalty - Failing to slow for yellow flags - Stewards' document no. 41"
           }
         },
         {
@@ -9548,7 +9645,7 @@
             "qualifyingPosition": 2,
             "gridPosition": 5,
             "places": 3,
-            "reason": "impeding another driver in Qualifying"
+            "reason": "3 place grid penalty - Impeding another driver - Stewards' document no. 36"
           }
         },
         {
@@ -10163,7 +10260,7 @@
             "qualifyingPosition": 22,
             "gridPosition": 22,
             "places": null,
-            "reason": "required to start from the pit lane after a Parc Ferme modification"
+            "reason": "Required to start from the pit lane - Car modified whilst under Parc Fermé conditions - Stewards' document no. 50"
           }
         },
         {
@@ -10823,7 +10920,7 @@
             "qualifyingPosition": 22,
             "gridPosition": 22,
             "places": null,
-            "reason": "required to start from the pit lane"
+            "reason": "Starts from the pit lane"
           }
         },
         {
@@ -11178,8 +11275,8 @@
             "driverId": "kimi-antonelli",
             "qualifyingPosition": 7,
             "gridPosition": 19,
-            "places": 12,
-            "reason": null
+            "places": 30,
+            "reason": "30 place grid penalty - Additional power unit elements have been used - Stewards' document no. 19"
           }
         },
         {
@@ -11338,7 +11435,7 @@
             "qualifyingPosition": 3,
             "gridPosition": 6,
             "places": 3,
-            "reason": null
+            "reason": "3 place grid penalty - Impeding another driver - Stewards' document no. 47"
           }
         },
         {
@@ -11686,8 +11783,8 @@
             "driverId": "liam-lawson",
             "qualifyingPosition": 14,
             "gridPosition": 22,
-            "places": 8,
-            "reason": null
+            "places": null,
+            "reason": "35 place grid penalty - Additional power unit elements have been used - Stewards' document no. 41; Required to start from the pit lane - Car modified whilst under Parc Fermé conditions - Stewards' document no. 57"
           }
         },
         {
@@ -11807,8 +11904,8 @@
             "driverId": "alexander-albon",
             "qualifyingPosition": 18,
             "gridPosition": 20,
-            "places": 2,
-            "reason": null
+            "places": 20,
+            "reason": "20 place grid penalty - Additional power unit elements have been used - Stewards' document no. 20"
           }
         },
         {
@@ -11961,7 +12058,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "fernando-alonso",
+            "qualifyingPosition": 21,
+            "gridPosition": 21,
+            "places": null,
+            "reason": "Required to start from the pit lane - Car modified whilst under Parc Fermé conditions and additional power unit elements have been used - Stewards' document no. 56"
+          }
         },
         {
           "rowId": "result-v2:2026:13:22:driver:leclerc:80a0e9f8790b",
@@ -12652,7 +12756,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "oliver-bearman",
+            "qualifyingPosition": null,
+            "gridPosition": 22,
+            "places": null,
+            "reason": "Starts from the pit lane"
+          }
         },
         {
           "rowId": "result-v2:2026:14:17:driver:alonso:04d69c1d187a",
@@ -12772,7 +12883,7 @@
             "qualifyingPosition": 17,
             "gridPosition": 20,
             "places": 3,
-            "reason": null
+            "reason": "3 place grid penalty - Impeding another driver - Stewards' document no. 46"
           }
         },
         {
@@ -12849,7 +12960,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "lance-stroll",
+            "qualifyingPosition": null,
+            "gridPosition": 21,
+            "places": 40,
+            "reason": "40 place grid penalty - Additional power unit elements have been used - Stewards' document no. 41"
+          }
         },
         {
           "rowId": "result-v2:2026:14:22:driver:hamilton:528ad2ac33fa",
@@ -13318,7 +13436,7 @@
             "qualifyingPosition": 9,
             "gridPosition": 14,
             "places": 5,
-            "reason": null
+            "reason": "5 place grid penalty - Failing to slow for yellow flags - Stewards' document no. 49"
           }
         },
         {
@@ -13471,7 +13589,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "sergio-perez",
+            "qualifyingPosition": 20,
+            "gridPosition": 20,
+            "places": 3,
+            "reason": "3 place grid penalty - Impeding another driver - Stewards' document no. 48"
+          }
         },
         {
           "rowId": "result-v2:2026:15:15:driver:bortoleto:4d5babd4495f",
@@ -13742,8 +13867,8 @@
             "driverId": "fernando-alonso",
             "qualifyingPosition": 19,
             "gridPosition": 21,
-            "places": 2,
-            "reason": null
+            "places": 30,
+            "reason": "30 place grid penalty - Additional power unit elements have been used - Stewards' document nos. 20 & 34"
           }
         },
         {
@@ -13787,8 +13912,8 @@
             "driverId": "lance-stroll",
             "qualifyingPosition": 21,
             "gridPosition": 22,
-            "places": 1,
-            "reason": null
+            "places": 20,
+            "reason": "20 place grid penalty - Additional power unit elements have been used - Stewards' document no. 21"
           }
         }
       ],
@@ -14030,7 +14155,7 @@
             "qualifyingPosition": 3,
             "gridPosition": 8,
             "places": 5,
-            "reason": null
+            "reason": "5 place grid penalty - Additional power unit element has been used - Stewards' document no. 17"
           }
         },
         {
@@ -14226,8 +14351,8 @@
             "driverId": "arvid-lindblad",
             "qualifyingPosition": 16,
             "gridPosition": 22,
-            "places": 6,
-            "reason": null
+            "places": 30,
+            "reason": "30 place grid penalty - Additional power unit elements have been used - Stewards' document no. 19"
           }
         },
         {
@@ -14347,8 +14472,8 @@
             "driverId": "franco-colapinto",
             "qualifyingPosition": 15,
             "gridPosition": 21,
-            "places": 6,
-            "reason": null
+            "places": 15,
+            "reason": "5 place grid penalty - Causing a collision - Stewards' document no. 66 (2026 Azerbaijan Grand Prix); 10 place grid penalty - Additional power unit element has been used - Stewards' document no. 18"
           }
         },
         {
@@ -15083,8 +15208,8 @@
             "driverId": "george-russell",
             "qualifyingPosition": 6,
             "gridPosition": 19,
-            "places": 13,
-            "reason": null
+            "places": 60,
+            "reason": "60 place grid penalty - Additional power unit elements have been used - Stewards' document nos. 20 & 79"
           }
         },
         {
@@ -15123,7 +15248,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "isack-hadjar",
+            "qualifyingPosition": null,
+            "gridPosition": 22,
+            "places": null,
+            "reason": "Required to start from the pit lane - Car modified whilst under Parc Fermé conditions and additional power unit elements have been used - Stewards' document no. 83"
+          }
         },
         {
           "rowId": "result-v2:2026:17:11:driver:gasly:0fca70394caf",
@@ -15356,8 +15488,8 @@
             "driverId": "fernando-alonso",
             "qualifyingPosition": 17,
             "gridPosition": 20,
-            "places": 3,
-            "reason": null
+            "places": null,
+            "reason": "Required to start from the pit lane - Car modified whilst under Parc Fermé conditions and additional power unit element has been used - Stewards' document no. 80"
           }
         },
         {
@@ -15515,8 +15647,8 @@
             "driverId": "lance-stroll",
             "qualifyingPosition": 19,
             "gridPosition": 21,
-            "places": 2,
-            "reason": null
+            "places": null,
+            "reason": "Required to start from the pit lane - Car modified whilst under Parc Fermé conditions - Stewards' document no. 81"
           }
         },
         {
@@ -16100,7 +16232,7 @@
             "qualifyingPosition": 9,
             "gridPosition": 14,
             "places": 5,
-            "reason": null
+            "reason": "5 place grid penalty - Additional power unit element has been used - Stewards' document no. 19"
           }
         },
         {
@@ -16144,8 +16276,8 @@
             "driverId": "gabriel-bortoleto",
             "qualifyingPosition": 13,
             "gridPosition": 21,
-            "places": 8,
-            "reason": null
+            "places": 80,
+            "reason": "80 place grid penalty - Additional power unit elements have been used - Stewards' document nos. 15 & 35"
           }
         },
         {
@@ -16227,8 +16359,8 @@
             "driverId": "lance-stroll",
             "qualifyingPosition": 18,
             "gridPosition": 22,
-            "places": 4,
-            "reason": null
+            "places": null,
+            "reason": "Starts from the pit lane"
           }
         },
         {
@@ -16462,8 +16594,8 @@
             "driverId": "franco-colapinto",
             "qualifyingPosition": 14,
             "gridPosition": 20,
-            "places": 6,
-            "reason": null
+            "places": 10,
+            "reason": "10 place grid penalty - Additional power unit element has been used - Stewards' document no. 14"
           }
         },
         {
@@ -16591,7 +16723,7 @@
             "qualifyingPosition": 4,
             "gridPosition": 5,
             "places": 1,
-            "reason": null
+            "reason": "1 place grid penalty - Causing a collision - Stewards' document no. 33"
           }
         },
         {
@@ -16820,7 +16952,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "liam-lawson",
+            "qualifyingPosition": null,
+            "gridPosition": 22,
+            "places": null,
+            "reason": "1 place grid penalty - Driving erratically - Stewards' document no. 34; Required to start from the pit lane - Car modified whilst under Parc Fermé conditions and additional power unit elements have been used - Stewards' document no. 65"
+          }
         },
         {
           "rowId": "result-v2:2026:19:8:driver:bortoleto:4d5babd4495f",
@@ -17314,7 +17453,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "valtteri-bottas",
+            "qualifyingPosition": 21,
+            "gridPosition": 21,
+            "places": 50,
+            "reason": "50 place grid penalty - Additional power unit elements have been used - Stewards' document no. 17"
+          }
         },
         {
           "rowId": "result-v2:2026:19:21:driver:stroll:ab76996efc92",
@@ -17516,8 +17662,8 @@
             "driverId": "max-verstappen",
             "qualifyingPosition": 16,
             "gridPosition": 21,
-            "places": 5,
-            "reason": null
+            "places": 30,
+            "reason": "30 place grid penalties - Additional power unit elements have been used - Stewards' document nos. 33 & 39"
           }
         },
         {
@@ -17600,7 +17746,7 @@
             "qualifyingPosition": 2,
             "gridPosition": 7,
             "places": 5,
-            "reason": null
+            "reason": "5 place grid penalty - Additional power unit element has been used - Stewards' document no. 15"
           }
         },
         {
@@ -17759,7 +17905,7 @@
             "qualifyingPosition": 4,
             "gridPosition": 14,
             "places": 10,
-            "reason": null
+            "reason": "10 place grid penalty - Additional power unit element has been used - Stewards' document no. 35"
           }
         },
         {
@@ -17803,8 +17949,8 @@
             "driverId": "lewis-hamilton",
             "qualifyingPosition": 11,
             "gridPosition": 20,
-            "places": 9,
-            "reason": null
+            "places": 75,
+            "reason": "75 place grid penalty - Additional power unit elements have been used - Stewards' document nos. 37 & 43"
           }
         },
         {
@@ -17886,8 +18032,8 @@
             "driverId": "arvid-lindblad",
             "qualifyingPosition": 14,
             "gridPosition": 18,
-            "places": 4,
-            "reason": null
+            "places": 10,
+            "reason": "10 place grid penalties - Additional power unit elements have been used - Stewards' document nos. 56 & 57"
           }
         },
         {
@@ -18078,7 +18224,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "gabriel-bortoleto",
+            "qualifyingPosition": 22,
+            "gridPosition": 19,
+            "places": 10,
+            "reason": "10 place grid penalties - Additional power unit elements have been used - Stewards' document nos. 56 & 57"
+          }
         },
         {
           "rowId": "result-v2:2026:20:17:driver:bearman:77f13409c49b",
@@ -18159,8 +18312,8 @@
             "driverId": "sergio-perez",
             "qualifyingPosition": 21,
             "gridPosition": 22,
-            "places": 1,
-            "reason": null
+            "places": 30,
+            "reason": "30 place grid penalties - Additional power unit elements have been used - Stewards' document nos. 33 & 39"
           }
         },
         {
@@ -18381,7 +18534,7 @@
           "entrant": null,
           "carNumber": "3",
           "gridPosition": 1,
-          "officialPole": false,
+          "officialPole": true,
           "fastestLap": false,
           "entered": true,
           "started": true,
@@ -18478,7 +18631,7 @@
             "qualifyingPosition": 7,
             "gridPosition": 17,
             "places": 10,
-            "reason": null
+            "reason": "10 place grid penalties - Additional power unit element has been used - Stewards' document nos. 16 & 18"
           }
         },
         {
@@ -18502,7 +18655,7 @@
           "entrant": null,
           "carNumber": "12",
           "gridPosition": 6,
-          "officialPole": true,
+          "officialPole": false,
           "fastestLap": false,
           "entered": true,
           "started": true,
@@ -18523,7 +18676,7 @@
             "qualifyingPosition": 1,
             "gridPosition": 6,
             "places": 5,
-            "reason": null
+            "reason": "5 place grid penalty - Additional power unit element has been used - Stewards' document no. 17"
           }
         },
         {
@@ -18681,8 +18834,8 @@
             "driverId": "carlos-sainz",
             "qualifyingPosition": 14,
             "gridPosition": 20,
-            "places": 6,
-            "reason": null
+            "places": 10,
+            "reason": "10 place grid penalties - Additional power unit element has been used - Stewards' document nos. 16 & 18"
           }
         },
         {
@@ -18873,7 +19026,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "oliver-bearman",
+            "qualifyingPosition": null,
+            "gridPosition": 22,
+            "places": 35,
+            "reason": "35 place grid penalty - Additional power unit elements have been used - Stewards' document no. 20"
+          }
         },
         {
           "rowId": "result-v2:2026:21:14:driver:lawson:a9641b5ad41f",
@@ -19030,8 +19190,8 @@
             "driverId": "lance-stroll",
             "qualifyingPosition": 20,
             "gridPosition": 21,
-            "places": 1,
-            "reason": null
+            "places": 10,
+            "reason": "10 place grid penalty - Additional power unit elements have been used - Stewards' document no. 19"
           }
         },
         {
@@ -19881,7 +20041,7 @@
             "qualifyingPosition": 15,
             "gridPosition": 18,
             "places": 3,
-            "reason": null
+            "reason": "3 place grid penalty - Impeding another driver - Stewards' document no. 36"
           }
         },
         {
@@ -19958,7 +20118,14 @@
           "deadHeatGroupId": null,
           "creditedWin": false,
           "creditedPodium": false,
-          "dataStatus": "verified"
+          "dataStatus": "verified",
+          "gridPenalty": {
+            "driverId": "sergio-perez",
+            "qualifyingPosition": 22,
+            "gridPosition": 22,
+            "places": 5,
+            "reason": "5 place grid penalty - Causing a collision - Stewards' document no. 61 (2026 Las Vegas Grand Prix)"
+          }
         },
         {
           "rowId": "result-v2:2026:22:19:driver:bottas:cf1711492eee",
