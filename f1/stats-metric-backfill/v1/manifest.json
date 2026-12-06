@@ -3,12 +3,12 @@
   "apiVersion": "1.0.0",
   "releaseChannel": "production",
   "dataStatus": "evidence_scoped",
-  "asOfRaceDate": "2026-11-29",
+  "asOfRaceDate": "2026-12-06",
   "generatedFrom": {
     "producerId": "entrance-f1-data-tools/stats-metric-backfill-v1",
     "producerVersion": "1.0.7",
     "producerSourceChecksumSha256": "9123dd5e03b5effcd3e58b2f550607fb61d38cdf106a9ee4dcc836e7ae8c7798",
-    "resultsArchiveManifestSha256": "8866f4e100a19ef20c1f8549ef8e4cccdd965e05180e14bffe1abde9c49299b8",
+    "resultsArchiveManifestSha256": "679fb1c678b0c54b70d82796435c4bbe4135fb051224a7aac7a9b0c793c0212b",
     "officialCurrentSessionInputs": [
       {
         "repository": "entrance-f1-data",
@@ -124,6 +124,16 @@
         "repository": "entrance-f1-data-tools",
         "relativePath": "fixtures/post-session-ledgers/2026/round-22-race.v1.json",
         "contentSha256": "381cb0055e8f8551c4c8e9927df6c33ae56f6acb917377f03126a46c03202427"
+      },
+      {
+        "repository": "entrance-f1-data-tools",
+        "relativePath": "fixtures/post-session-ledgers/2026/round-23-qualifying.v1.json",
+        "contentSha256": "207e63d40b8502ad300f760adf6944a93514a3c69ba82c2aac76a7dff0ac2c0e"
+      },
+      {
+        "repository": "entrance-f1-data-tools",
+        "relativePath": "fixtures/post-session-ledgers/2026/round-23-race.v1.json",
+        "contentSha256": "b14b18747730872ee65184e417b33eec76e3f2799475c9f7aca2e93f398af4f6"
       },
       {
         "repository": "entrance-f1-data",
@@ -827,6 +837,34 @@
       },
       {
         "repository": "entrance-f1-data",
+        "namespace": "f1/session-results/v1",
+        "season": 2026,
+        "round": 23,
+        "session": "qualifying",
+        "raceSlug": "abu-dhabi",
+        "scheduledStartUtc": "2026-12-05T14:00:00Z",
+        "inputFingerprint": "0c4e02e52dc365c939bc227f55da6a3f4a9722db778a4b2c3aa7a0463d4c891e",
+        "path": "sessions/454c30f74258176e462ea10e2843bcc7906c045b313f5e379c2e87e6357ef3fd.json",
+        "sha256": "454c30f74258176e462ea10e2843bcc7906c045b313f5e379c2e87e6357ef3fd",
+        "byteSize": 9175,
+        "publicationState": "complete"
+      },
+      {
+        "repository": "entrance-f1-data",
+        "namespace": "f1/session-results/v1",
+        "season": 2026,
+        "round": 23,
+        "session": "race",
+        "raceSlug": "abu-dhabi",
+        "scheduledStartUtc": "2026-12-06T13:00:00Z",
+        "inputFingerprint": "fa0880a40a16a03aafff70bf3f8588338b1fbb0c255ad8ec7a1ac0a7c52d09ce",
+        "path": "sessions/51d07199c5ad718583738601c8edbd614298e91706797ab0cec1ab4c2e9d8fd0.json",
+        "sha256": "51d07199c5ad718583738601c8edbd614298e91706797ab0cec1ab4c2e9d8fd0",
+        "byteSize": 19055,
+        "publicationState": "complete"
+      },
+      {
+        "repository": "entrance-f1-data",
         "namespace": "f1/session-statistics/v1",
         "season": 2026,
         "round": 1,
@@ -1224,13 +1262,13 @@
     "statsCatalogueBoundariesSha256": "950b19996c47072bd8897a8b52a1c212b74dc8c78b31389fbd52179d08c471ef",
     "statsRepairQualifyingSha256": "8449ad0dee3f4c3fc3d411ce12b244c68182200596e707a76fa7ae2c5aa83709",
     "statsRepairGridLayoutsSha256": "8dcc31d1425be4bb1bf972410aaf6ab5335b925b60bf26311a7f8df88d546bfd",
-    "registrySha256": "6c7db75fadb08594895d68f77f1de1bdba989ec75b69e439710cec7405b9b64e",
+    "registrySha256": "f9fa8113e311455b6aa6e2ee0c01d86cad54523b7b07ca944e2d6651812855ff",
     "officialPoleFixtureSha256": "d78c3611c0573970bc2d9c53249663da00a1c635092b5afe899450632c5a8931",
     "constructorIdentityPolicySha256": "60e6ee94ea5752cd0f3556904b2af6c258a523c912b0ea925a5065a492c479ed",
     "driverIdentityPolicySha256": "878d33d0908506268fdc51c5f97b4296fa137a3950c2d42fd817ddd0bdcdf741",
     "officialFinalStandingsFixtureSha256": "fc119e399d20e7f80a36bb48b02d314e2a1c0337254a9f90cb4233e03a01449b",
     "officialSprintFixtureSha256": "b7c46758dd32c435f99d11a625ad82c5cd72582a0f76cb880bcbbb0530398abf",
-    "currentOfficialResultsFixtureSha256": "98bbb109828bb3d724fafe6f4a2339854a2d89278565774f252a03341339be17",
+    "currentOfficialResultsFixtureSha256": "a56c0ca42882e8fa4eb58eb34f3961a2e85503cc3297de7ade1c9d44f42647a4",
     "nonLapEvidencePolicySha256": "1a2fffc05de94ba8c0b10ac71c664ab32fae164a73c823324cfdf32cef4ed154",
     "final17EvidenceAssessmentSha256": "87ef9648801e52aa507521e2f0eeef7e9071a7c97fe5225d5751273b7ca37bb3",
     "final17EvidenceAssessmentSchemaSha256": "5a2eeb4588064f86c4a156416196f6311fcfdf172ab8bc082951510565404b39",
@@ -1305,20 +1343,20 @@
     {
       "path": "catalogue.json",
       "artifactType": "catalogue",
-      "byteSize": 410213,
-      "sha256": "09a29158140a547fb8257e8f63f2584c7b6c960647693d62353d31fa3b6927a8"
+      "byteSize": 410666,
+      "sha256": "823690304b1023ec164fa71966e06324481db47801177a5445a20f9b498c183d"
     },
     {
       "path": "inventory.json",
       "artifactType": "inventory",
-      "byteSize": 465899,
-      "sha256": "652f9774f692f3da81f827515fff8036ad42eebba53c9bf8d47d0e937097e160"
+      "byteSize": 466276,
+      "sha256": "c479623389e5f96d40a1669b5fc0b033f7be672039c1ade4d408cc18bbc417a3"
     },
     {
       "path": "coverage.json",
       "artifactType": "coverage-report",
-      "byteSize": 62691,
-      "sha256": "71d66bc5cc2241d3497f330cf84b7ae4e7ef1ef3c29acc976db008686851fee2"
+      "byteSize": 64478,
+      "sha256": "69aaa3ec0c100e23ec69a7e2abb797798408138969c4a09e898f18cc0f1e0306"
     },
     {
       "path": "schema.json",
@@ -1330,109 +1368,109 @@
       "path": "metrics/constructors/constructor_championship_podiums.json",
       "artifactType": "metric",
       "byteSize": 3091,
-      "sha256": "42569386041ff14b83b225d632970d48c848351da8834ee86d9f9309499b7d7f"
+      "sha256": "f5e41770811dfc94f11bf00569bec532c188db1cca79501a5bab51764d3ddf53"
     },
     {
       "path": "metrics/constructors/constructor_driver_titles.json",
       "artifactType": "metric",
       "byteSize": 2419,
-      "sha256": "7ad3e355d85aa4ea21b64121225396735d5977f359372b812e0fd091ef61bbde"
+      "sha256": "01b643037b9ec4630844c24a725bdbe4834503790fe543457138f0c9d6d007ad"
     },
     {
       "path": "metrics/constructors/constructor_title_gap.json",
       "artifactType": "metric",
       "byteSize": 9476,
-      "sha256": "63240c976304ad85350ede4419d6012384e5c20e22a2af6b71c6f4983d2f3db5"
+      "sha256": "0edc912284ec95bd569038520eeb7d30ce5f028504caff9be18d23d33bdd5ec9"
     },
     {
       "path": "metrics/constructors/runner_up_constructor_championships.json",
       "artifactType": "metric",
       "byteSize": 2174,
-      "sha256": "fdc6ec184f1c89f2552f5bd874123719dc8248176ef6da3f65b27a7b0f2b8476"
+      "sha256": "bc39d1c049043d6f5d0e17a34004ccc197f68766b7598d4a07a42effa0777164"
     },
     {
       "path": "metrics/constructors/consecutive_constructor_fastest_lap_seasons.json",
       "artifactType": "metric",
       "byteSize": 4096,
-      "sha256": "f9446cc5a0286647873de10f5fb0e1dbb950aa90464cb2d35e7b4ea55a073bf2"
+      "sha256": "273f555f8ff3a6c468f3d21bc74b170fc14d9862438b3c4b6199fa83efa16b2f"
     },
     {
       "path": "metrics/constructors/consecutive_constructor_fastest_laps.json",
       "artifactType": "metric",
       "byteSize": 12975,
-      "sha256": "e931f17232f88cff8a9b13d363510502c97c296222772881d1d6e4c9668b47d2"
+      "sha256": "d95a93845dfdb7f2dcf2676b639bf54db407cb28f12d41318ddc4cfdc22f322e"
     },
     {
       "path": "metrics/constructors/constructor_fastest_lap_chronology.json",
       "artifactType": "metric",
-      "byteSize": 178806,
-      "sha256": "dae2299ff38e250b221fad2e0419dd8c628b83664d420baef0f1f4ae9a4c0ccd"
+      "byteSize": 179205,
+      "sha256": "454f11e4cce108d84ad9d7fe0d89cf995e66df5652ae80d53b45b9af2568f46d"
     },
     {
       "path": "metrics/constructors/constructor_fastest_lap_interval.json",
       "artifactType": "metric",
-      "byteSize": 13074,
-      "sha256": "59ea09bd5f74fb44516411f3439fe1e917f7423962369268bf3a7f6ce0f87c16"
+      "byteSize": 13068,
+      "sha256": "0d473441a3b8b0f201e7765cd4654ae0438daf335b753b92f66c6b482191f83a"
     },
     {
       "path": "metrics/constructors/constructor_fastest_lap_record_chronology.json",
       "artifactType": "metric",
       "byteSize": 297798,
-      "sha256": "73d5e5b8dd1e700c7360dd401115e4071ac506f48b6f741f4f6804259936393d"
+      "sha256": "0dfb17caa9420093094a3f52319b076672464272ded9773cb54a675915f398be"
     },
     {
       "path": "metrics/constructors/constructor_fastest_lap_seasons.json",
       "artifactType": "metric",
       "byteSize": 5075,
-      "sha256": "9d2f3412c82d27b8a7cf827b5c6d4123c26efa526e1f8c5a3e9171d8caa31959"
+      "sha256": "5e799d125908e47fea30f2385c77874c8b0d3339f088922a8eb3bed928d0337d"
     },
     {
       "path": "metrics/constructors/constructor_fastest_laps_by_circuit.json",
       "artifactType": "metric",
-      "byteSize": 36304,
-      "sha256": "f7ae8bbffe35e5cd14e2930371d67bf6bd163c7e24926678103a2b8585442dc7"
+      "byteSize": 36504,
+      "sha256": "98f53eab1c8bb48b1468546720babecb156ccad3dc21cac5d3df011d28f2093e"
     },
     {
       "path": "metrics/constructors/constructor_fastest_laps_by_grand_prix.json",
       "artifactType": "metric",
       "byteSize": 40977,
-      "sha256": "1de906c08f5ac93dbe5b19955fd0e59739e95c451d4f4028f7f326d5743b5569"
+      "sha256": "7ba374757be6a71da5519e86736a664fa79e86f5c9d051ed879d1f984b10ea50"
     },
     {
       "path": "metrics/constructors/constructor_season_fastest_laps.json",
       "artifactType": "metric",
       "byteSize": 17258,
-      "sha256": "5a169ddfc350df4e3d917fb6160c756b4e34009404f9b7ebe5a74444334caf13"
+      "sha256": "71b44f66539dac843dd62885fa03622b92a3fce725202d514597a83cdc126cd3"
     },
     {
       "path": "metrics/constructors/fastest_ever_lap.json",
       "artifactType": "metric",
       "byteSize": 1575,
-      "sha256": "8937e3946d7bf34e66e3315944be17d87f9225dd3d39012cca9884abaa6f708e"
+      "sha256": "155a7d5b09e4c37ab52688de1a53e12ac1cd6cd8364e0f2a08249b532acb02c1"
     },
     {
       "path": "metrics/constructors/fastest_laps_total.json",
       "artifactType": "metric",
       "byteSize": 23141,
-      "sha256": "e97671cbb1a647158e419f40318129cabb7219c94eeb2092b0d5234dba4be45c"
+      "sha256": "a7343ddcdb678fac8c7ef9e4fb85327a1f852187a366167c6ff83bbdd2d0646b"
     },
     {
       "path": "metrics/constructors/gps_before_first_constructor_fastest_lap.json",
       "artifactType": "metric",
       "byteSize": 8043,
-      "sha256": "8da6f47aa64e40bf1d5770f82cc63f42704cdeefdf29a35f1a9f58845691f499"
+      "sha256": "31ceae1758c1e053b8006c94aaf637a698692eafbaf4bb5327e37be4a36b3aa1"
     },
     {
       "path": "metrics/constructors/qualifying_lap_records.json",
       "artifactType": "metric",
       "byteSize": 108058,
-      "sha256": "2f8c32bf83105ef0540bfda94d88f29cb746a5b43198a5c5a509ab7353768564"
+      "sha256": "e25e4bd9757bf0161efc12981d5b592ee1d98398ec31af004967b53cb49e91b9"
     },
     {
       "path": "metrics/constructors/race_lap_records.json",
       "artifactType": "metric",
       "byteSize": 111474,
-      "sha256": "be790832bab9f30c405195da6b983f05da0d1514cb12bf2c32316bdea5a6212e"
+      "sha256": "856375ac2a884333dd2bb613f98bd49d81ce23c2bee8f0896d986a818389a3e4"
     },
     {
       "path": "metrics/constructors/sprint_lap_records.json",
@@ -1444,121 +1482,121 @@
       "path": "metrics/constructors/track_records.json",
       "artifactType": "metric",
       "byteSize": 108996,
-      "sha256": "5e46e4a499e6e433c22ac10c700e6c04725c5df2516ab6bd6d9dce984f368f62"
+      "sha256": "7eec622f5a1ce483be808da0727f8b10818633c47f9c319bf792e46c762c994f"
     },
     {
       "path": "metrics/constructors/consecutive_constructor_championship_lead.json",
       "artifactType": "metric",
       "byteSize": 12203,
-      "sha256": "76b387eaedd24898ce088eb1e5679dcff9da03ba2ee9b21bbe5d9a9ae525ff23"
+      "sha256": "ff1faf283d92aa811b944291815adb49f4dee06debb16204784da1065c8126f9"
     },
     {
       "path": "metrics/constructors/constructor_championship_lead_grand_prix.json",
       "artifactType": "metric",
       "byteSize": 2856,
-      "sha256": "d35177f9ebd3c4920b70784a4c91d01763b7ee19c339e41dd81901cac791ac9f"
+      "sha256": "b10f604717f54508458cde452df9d4d25714516b628588d13c1ada3f6a86c90f"
     },
     {
       "path": "metrics/constructors/constructor_start_chronology.json",
       "artifactType": "metric",
-      "byteSize": 10198638,
-      "sha256": "363f76ed580f39669f2c7ef6efa7c9eb1a5e742b77013e3f08ea1f5b0525f726"
+      "byteSize": 10207470,
+      "sha256": "a5c52821ede3c209a2e266a3348ed00b7254f72ec42e71c4fe4c3f9234a5b19e"
     },
     {
       "path": "metrics/constructors/constructor_start_interval.json",
       "artifactType": "metric",
-      "byteSize": 108707,
-      "sha256": "557bf2327a6fb9b0e08071f6bb7442a335a0113b149bfed41f10ca2dcbf6a6ab"
+      "byteSize": 108795,
+      "sha256": "b5d7d05a404ea3f03b48d084d7e0d17a535b0c08e459ed4cbf867b0ce897866c"
     },
     {
       "path": "metrics/constructors/constructor_starts_with_same_driver.json",
       "artifactType": "metric",
       "byteSize": 411287,
-      "sha256": "53ab625a8579c04cd6229cbdd4a736dc70a9d832d6ab1e48535b8f04990dab7b"
+      "sha256": "91392524c535de5c24231a4ac250f7eae41283a522e9a38b6a16aeaad2b6d592"
     },
     {
       "path": "metrics/constructors/constructor_starts_with_same_engine.json",
       "artifactType": "metric",
       "byteSize": 57897,
-      "sha256": "c88a394b8626403434e4ed39f44b64897bb04cfbb0aaed2ccf8aed8ea8312234"
+      "sha256": "55b6cd96e22d65d1a87a6b28de8245af70781825a7814df1c5a839470119a598"
     },
     {
       "path": "metrics/constructors/constructor_starts_without_fastest_lap.json",
       "artifactType": "metric",
       "byteSize": 25187,
-      "sha256": "b5bb85f105ec192d9ca9ec1964f45ef4795fe9846f2a06f2cb72182154e7da79"
+      "sha256": "dca29ebf6c709d08b5d9d5b6494921b73d7e0a903759f91ff8436f0d4e7efe3a"
     },
     {
       "path": "metrics/constructors/constructor_starts_without_podium.json",
       "artifactType": "metric",
       "byteSize": 18095,
-      "sha256": "b35f63f9ec802d78fc81bdf468ef139b05b82eba85db22d1136fbc0b2f4539c3"
+      "sha256": "67b54b0250c34b8d07a05584ff712035beab35bed65b239b3ab2bf23778d93db"
     },
     {
       "path": "metrics/constructors/constructor_starts_without_points.json",
       "artifactType": "metric",
       "byteSize": 13998,
-      "sha256": "0a96b982001145cd7edcb98ea4fb5baf4492076d5b838a9472b85f5e4aeb25bc"
+      "sha256": "e1403f4c98f1e456b563e9e3c2f4d747b1203f9b3474e21313e10f7e606cc106"
     },
     {
       "path": "metrics/constructors/constructor_starts_without_pole.json",
       "artifactType": "metric",
       "byteSize": 27699,
-      "sha256": "dcb7bdb2e25ae8f05c77bdfc3aaed23e9f5e80adaa2f3a4f4356ff425f62f61d"
+      "sha256": "6316793a863884b032fd56b9531187c9b96ae33541c5355a9b651a3c877a39ac"
     },
     {
       "path": "metrics/constructors/constructor_starts_without_win.json",
       "artifactType": "metric",
       "byteSize": 22231,
-      "sha256": "fd0abfec84ab58478c48ca69cbefc56fbf9d7d0472dd1fb510092fdbfb1d058a"
+      "sha256": "8183608796962921bc6eb85e3f98f1a3bf14f73fd2de537c4d908e248caf9001"
     },
     {
       "path": "metrics/constructors/grands_prix_starts.json",
       "artifactType": "metric",
       "byteSize": 28515,
-      "sha256": "f9c1c94c20217e70be91cce460ef843a22fd6ad107abbad61d99983fef6d00c1"
+      "sha256": "944222dcf7943240aab0bbd1c46f9bc4adfbed782c9242e5366b53a885e120c0"
     },
     {
       "path": "metrics/constructors/constructor_one_two_poles.json",
       "artifactType": "metric",
       "byteSize": 23509,
-      "sha256": "a20a2c590831e041c08b7e1d7e7170bc205e214947f0b1e0270478d511a6279b"
+      "sha256": "ce06ea087a93a844f1d991e1719cce7899c92a32833da6d69ee064ff01f0d2ea"
     },
     {
       "path": "metrics/constructors/constructor_never_qualified.json",
       "artifactType": "metric",
       "byteSize": 10200,
-      "sha256": "93c61f96faa38032e019fcb60c8c774c803a62598f24e2de81e15ede920f2dbf"
+      "sha256": "a56f9ea248dded0e9a508acaceb274128fb7114352ad5f7a5a1d28ff12f3b90b"
     },
     {
       "path": "metrics/constructors/consecutive_constructor_front_row_lockouts.json",
       "artifactType": "metric",
       "byteSize": 13275,
-      "sha256": "90096b436e7e01bab402e05b9449fb9476f73296893631d2f8abbf701cb10347"
+      "sha256": "23b611dde48883b3fcf9d9e036cb1e25da851bfb11155b8ef1091dd1ad90e35e"
     },
     {
       "path": "metrics/constructors/consecutive_constructor_front_rows.json",
       "artifactType": "metric",
       "byteSize": 36822,
-      "sha256": "f75a067edfd1777c6842347ca32be1290b6f336483b186d0a0a824c65dbeec40"
+      "sha256": "55950cdb25a50d83a3e5acceecdefa941335219e8ccea83bd961d74e9ea42a21"
     },
     {
       "path": "metrics/constructors/consecutive_constructor_grand_prix_led.json",
       "artifactType": "metric",
-      "byteSize": 28814,
-      "sha256": "6ec182965698c73970663c4cdb89356bce09d54bfca5d31d0e72429450c2c8c9"
+      "byteSize": 28829,
+      "sha256": "a73b2eae85ff454249639f22dd50d7fa3d0f4eda888c15d79259111989e76be4"
     },
     {
       "path": "metrics/constructors/consecutive_constructor_kilometres_led.json",
       "artifactType": "metric",
-      "byteSize": 32129,
-      "sha256": "109b3ddb8ee40f2a388498d82627a87261d170a945fc725a71dcf2edaf152ad9"
+      "byteSize": 32144,
+      "sha256": "10324832a08247ace3d657d34ddb468bce272afb3b131d7482d3122b9f532fda"
     },
     {
       "path": "metrics/constructors/consecutive_constructor_laps_led.json",
       "artifactType": "metric",
-      "byteSize": 31966,
-      "sha256": "9a7914fa876f54d3c3207fb2935d39520eb23bd2b6177a8bc604f42fb764f222"
+      "byteSize": 31981,
+      "sha256": "49a2ae92a270b4324f0e643cd66d0500055d53623bd97c976faf4f8c33d8aa8e"
     },
     {
       "path": "metrics/constructors/consecutive_constructor_lead_seasons.json",
@@ -1570,85 +1608,85 @@
       "path": "metrics/constructors/constructor_different_engines.json",
       "artifactType": "metric",
       "byteSize": 20950,
-      "sha256": "ada2677f82981fd76d3cd35680ed505a29efddf0e93ce0217a95c309a77e56b4"
+      "sha256": "8e7870806b0cd0a442edc40ba928d59848a5b65801d2b4556b7c71c086a412b0"
     },
     {
       "path": "metrics/constructors/constructor_different_models.json",
       "artifactType": "metric",
       "byteSize": 20439,
-      "sha256": "8c3da86c7f6f31da76a64fef2d5df44bf8a5716c6d473d11f1005fcb637b76c7"
+      "sha256": "8c2d80815856780652fbc9807b5a6601474fe74f4498c30dbacfcc2e29b3e122"
     },
     {
       "path": "metrics/constructors/constructor_front_row_lockouts.json",
       "artifactType": "metric",
       "byteSize": 23519,
-      "sha256": "209f8b1d4fff0cd94c1d9883a31130bef6d3c7126b84d2c85db7b010379f80bf"
+      "sha256": "76c2a55700c46418703d41d9d06f52738f3d8301f20385477dc7765d3d948f85"
     },
     {
       "path": "metrics/constructors/constructor_front_row_starts.json",
       "artifactType": "metric",
       "byteSize": 23537,
-      "sha256": "40b8ac37819ae4f13f87a51bee5f981f5b6ef2b73c35f4294dfce0d1d8746db3"
+      "sha256": "c42c75e58411b9b5d69cc1aa1da27a5e1c5b293c6c38522878eb3e0e0d1e30df"
     },
     {
       "path": "metrics/constructors/constructor_front_rows_by_circuit.json",
       "artifactType": "metric",
-      "byteSize": 111965,
-      "sha256": "306d6fa638d7a2621452e29fd35121ac5de1246f77fb405590bb75250b7eb249"
+      "byteSize": 112367,
+      "sha256": "fd165f3cc81994b1ee11ae6f6e7c922de1849319156d6fa6c33cea33463f083c"
     },
     {
       "path": "metrics/constructors/constructor_front_rows_by_grand_prix.json",
       "artifactType": "metric",
       "byteSize": 104040,
-      "sha256": "fd93ef77d8181b75aa3a9f757f11a8337e6ebe1070442f39c361856b78a6dd17"
+      "sha256": "309ad654819cb335da94e6c0e3061de129f457f47d7efc8b6f87c230d0977649"
     },
     {
       "path": "metrics/constructors/constructor_grand_prix_led.json",
       "artifactType": "metric",
-      "byteSize": 10227,
-      "sha256": "0b5fb02fba63f9d948f84f896f34dc88c5f159f77752fc4d5072e61aeb461f88"
+      "byteSize": 10242,
+      "sha256": "9133e5ecd39ec47382d29ec0344a9c25b2f9ace4dba7645e8f1d2de7930580ef"
     },
     {
       "path": "metrics/constructors/constructor_grand_slams.json",
       "artifactType": "metric",
-      "byteSize": 71343,
-      "sha256": "ebc32edf9d95c4a34245b2662cde2043de4625888304b7b3694eba6055afbae6"
+      "byteSize": 71351,
+      "sha256": "9a2a5a696fb5a15b719b3d17d8b7fa0e6d68e8b350f63244dcc7ce41075aa911"
     },
     {
       "path": "metrics/constructors/constructor_hat_tricks.json",
       "artifactType": "metric",
       "byteSize": 22984,
-      "sha256": "ddeafbd5f5b0b3a4a0c7f9b19c000e2e9b53a32f947d68e793f77b7d56372bbf"
+      "sha256": "ee41638c30a7aff83a245fdeb1d5df145da4d20866763d1d04ebe38179293ba8"
     },
     {
       "path": "metrics/constructors/constructor_kilometres_led.json",
       "artifactType": "metric",
-      "byteSize": 10415,
-      "sha256": "f8e1d62675b7d2ee68ccd00879b6655b6737d850e2b44e5db5eb281479ab5ead"
+      "byteSize": 10430,
+      "sha256": "3cd0a20854ddbff4b59e6a369a135e5f91f038c7dbcd3357d62f699eb6a03a07"
     },
     {
       "path": "metrics/constructors/constructor_laps_led.json",
       "artifactType": "metric",
-      "byteSize": 10246,
-      "sha256": "88ddd736e5427213b054413e9cd4b8cf223d30ee699a0dd03db104e55cddc5db"
+      "byteSize": 10261,
+      "sha256": "f3b887679a45ff3c411ba3b9c3d4cddc2c4df184421c57cec71bc59852625271"
     },
     {
       "path": "metrics/constructors/constructor_lead_chronology.json",
       "artifactType": "metric",
-      "byteSize": 1767760,
-      "sha256": "1f2cf6256eca1a0ee1c7fa09132462f717a258e615c1d84d08fcaf36f27ea5b2"
+      "byteSize": 1767775,
+      "sha256": "201163688116ba2060eb0c487c0336826a7774eec388f64099f51c81522badca"
     },
     {
       "path": "metrics/constructors/constructor_lead_seasons.json",
       "artifactType": "metric",
-      "byteSize": 14720,
-      "sha256": "94d4db5e78a42776c62606c968918043aef53b5d1970b87d84fc8e92146253b1"
+      "byteSize": 14735,
+      "sha256": "93f59a79f3a62a5cc759cb649e8aa8432bb54f40f8c25d71c6f8821a06b46485"
     },
     {
       "path": "metrics/constructors/constructor_season_front_rows.json",
       "artifactType": "metric",
       "byteSize": 60210,
-      "sha256": "1504dee7f809a12eb299140c7fb11ca54e00bc668affe845f73d8a5f30353744"
+      "sha256": "53279659b83f5dc4e55be81cd5589ef206b51c463c707f98ad427c2631d32a56"
     },
     {
       "path": "metrics/constructors/constructor_season_grand_prix_led.json",
@@ -1672,13 +1710,13 @@
       "path": "metrics/constructors/constructor_winner_lap_finishes.json",
       "artifactType": "metric",
       "byteSize": 23293,
-      "sha256": "56c77599366b6b44dfdd39ad62933219495550d0723170050890b81cc4e19cc9"
+      "sha256": "786137dadee8db0e7e5bde4e2563d31957e658dfbd986caba1c8e2324097f83f"
     },
     {
       "path": "metrics/constructors/gps_before_first_constructor_lead.json",
       "artifactType": "metric",
-      "byteSize": 15410,
-      "sha256": "d416d67947e4c1d2cd246fa0234584c8819c28e836fbb4870bff11a984427ed8"
+      "byteSize": 15425,
+      "sha256": "117381b265588fff1a4447085e738dd48f09fabc738e8b99cb2c0a2f09de01f0"
     },
     {
       "path": "metrics/constructors/constructor_sprint_fastest_laps.json",
@@ -1702,145 +1740,145 @@
       "path": "metrics/constructors/constructor_sprint_podiums.json",
       "artifactType": "metric",
       "byteSize": 2404,
-      "sha256": "ed3aef8f2093afd8b0dadf8c472a231f03ceed6dd4f70dae103ed835a987870f"
+      "sha256": "9595dbc25b90a5df7c2e9260f8ea2985276b463351522f01ea3452c27f7f8804"
     },
     {
       "path": "metrics/constructors/constructor_sprint_points.json",
       "artifactType": "metric",
       "byteSize": 2416,
-      "sha256": "aebd69382897e19569ec7ad0331fff17f68f1f7db63557b171c9b35295ba29e4"
+      "sha256": "70f3b8a820191d2b01eff050fbf4bf8346e388c5e690b83d978cc12a8ae1ddfa"
     },
     {
       "path": "metrics/constructors/constructor_sprint_poles.json",
       "artifactType": "metric",
       "byteSize": 2433,
-      "sha256": "be85739dc51e27ec2bb0a8c17176212247703cf8cb8acd567b19ac9ca928f21b"
+      "sha256": "72a152fdb876427625e053a2347eb760f001606cb1f3712c06dd5f8bd7285af5"
     },
     {
       "path": "metrics/constructors/constructor_sprint_wins.json",
       "artifactType": "metric",
       "byteSize": 2395,
-      "sha256": "2a7d2be4b658c61ca2caf3c4ccf29ddba0564502f514025cc8b0326b3b7b0a6c"
+      "sha256": "00bce3d5bb9aa0290ecbd7b60ee124c1464d3586342b13da41dbffcdf56cfb74"
     },
     {
       "path": "metrics/constructors/constructor_wins_by_model.json",
       "artifactType": "metric",
       "byteSize": 35016,
-      "sha256": "716bb8fef6c6b314374e89e787c994452114f1fb5cc96d9542e94f05a38ea70b"
+      "sha256": "79d8f3515acf962020f41871f8a9c0324005f56ba4ae6138775f1b885936af25"
     },
     {
       "path": "metrics/constructors/wins_by_engine.json",
       "artifactType": "metric",
       "byteSize": 11339,
-      "sha256": "eaa499ca5728547fc18ef72caef1bf45df6f3584fd2dd90a7b394dcc4f1dff59"
+      "sha256": "f5cff9395f1d89c166f6ab9e9643f8e3fc527183951250559bb5a734243899e3"
     },
     {
       "path": "metrics/drivers/driver_championship_podiums.json",
       "artifactType": "metric",
       "byteSize": 10279,
-      "sha256": "787fab8dbda4d22af39717473ea02df7f0db8bb406579290ed5839226b379ccf"
+      "sha256": "da686d6b53304950a6c2469bf963105ed08e5805e42058802f6b87be3c2f2cee"
     },
     {
       "path": "metrics/drivers/gps_before_first_championship.json",
       "artifactType": "metric",
       "byteSize": 5198,
-      "sha256": "85d127dd0075a008cee1982d6a09b64b16516dee18f6a61d998b9294de855929"
+      "sha256": "f8b88042e385b5e1cc90cebbe976fb67197f14658ba3a3cd3732b84f7f6cf380"
     },
     {
       "path": "metrics/drivers/runner_up_driver_championships.json",
       "artifactType": "metric",
       "byteSize": 7323,
-      "sha256": "870f2a6f4735656fd3d99e7f3e1ac0abf384e99de3a07455b88908ab3bcbdbd7"
+      "sha256": "3687cbedab56ef6654948b4e3e60c59752275aad1104a2dc839935ff24eb66f0"
     },
     {
       "path": "metrics/drivers/consecutive_driver_fastest_laps.json",
       "artifactType": "metric",
       "byteSize": 29437,
-      "sha256": "4e3c7ac03086ddaca52fbdd1cd33f8d21fca20b6d136fbbea46ba0beaec395cb"
+      "sha256": "7323bfd4cd1a6e642e1210e4077eb7f48f5ba4780e241c79b3fe7e92f233f1f2"
     },
     {
       "path": "metrics/drivers/driver_fastest_lap_chronology.json",
       "artifactType": "metric",
-      "byteSize": 179744,
-      "sha256": "f754ea15fa000c5fd50628ebf67d458f4c4fbd22d7bb35a5558303634b2b3d4b"
+      "byteSize": 180149,
+      "sha256": "5ce0635206da2c955884ba8c2a74587c6f57bb4168af030d7e25f0bd3429a2bf"
     },
     {
       "path": "metrics/drivers/driver_fastest_lap_interval.json",
       "artifactType": "metric",
-      "byteSize": 29536,
-      "sha256": "d9bad3b2c1328854a028dc28aef76fab5fcb361d91a04a0f17b4ad51a78ea82e"
+      "byteSize": 29530,
+      "sha256": "9b2bb86365021f335f5990acb1d88fe2ecbf2653b4519c694544bf7b2cab0e05"
     },
     {
       "path": "metrics/drivers/driver_fastest_lap_record_chronology.json",
       "artifactType": "metric",
       "byteSize": 298589,
-      "sha256": "745b5e9f38fd2d3d96da263fdb8067670e2e38712d94118ab2c2f1900f5b3a25"
+      "sha256": "6f385b2313d693942b141f80473f2fae16bdcfcf868e0b0cdafbd88a1bc85e05"
     },
     {
       "path": "metrics/drivers/driver_fastest_lap_seasons.json",
       "artifactType": "metric",
       "byteSize": 10008,
-      "sha256": "ce2916ef7f6f4b7afdd708b6b25dfb6c7f6bee103c84d394d181decc5978c73b"
+      "sha256": "7db8ee68c1f8928b7c3e4e839a27304bbdc00acb11f0785f5ae363b833e9917b"
     },
     {
       "path": "metrics/drivers/driver_fastest_laps_by_circuit.json",
       "artifactType": "metric",
-      "byteSize": 61210,
-      "sha256": "d281e9abc64dadc563adfe32d139d9f80de042e48b4269bfbfcc4753da00413f"
+      "byteSize": 61417,
+      "sha256": "0e666af016cddd437fc0d48e9dfb29d132f7b667133759916e13c5258e1ed5d0"
     },
     {
       "path": "metrics/drivers/driver_fastest_laps_by_grand_prix.json",
       "artifactType": "metric",
       "byteSize": 68113,
-      "sha256": "4b515e9174d9c331b3d5175b6067a7e7fbad2deae661d092c5cbe22e9c0cd7d0"
+      "sha256": "260b7c16e2ef4dcd345b3f2c7f016931484e65b9b85c97b94b986ad7e60233f9"
     },
     {
       "path": "metrics/drivers/driver_season_fastest_laps.json",
       "artifactType": "metric",
       "byteSize": 27258,
-      "sha256": "8047fb02b3075a8e90ebd450fba24b2b6b05917a4028cd5a5e42f7e03ed49e75"
+      "sha256": "745652f9634fc6a662430522d0caf5cf862acf5f8d723b0ac418aa28efa8447d"
     },
     {
       "path": "metrics/drivers/fastest_ever_lap.json",
       "artifactType": "metric",
       "byteSize": 1572,
-      "sha256": "7281bd29d4b9f237676f4b706dd068acdf2deef68eda4400b4dfaf59d21598ae"
+      "sha256": "dd486b1d37719ab0f4e04acf639a15ae389491052728663759ef8f1c86f521c2"
     },
     {
       "path": "metrics/drivers/fastest_laps_total.json",
       "artifactType": "metric",
       "byteSize": 111439,
-      "sha256": "5be7130a4d6f843d354dee3a2a17ccb643b683e8f2572bbf41afdad875da6bca"
+      "sha256": "b3631757ac4961f2e54ac8bff487d9fbf92f73947c12cb6d180ca9902f22c607"
     },
     {
       "path": "metrics/drivers/first_fastest_lap.json",
       "artifactType": "metric",
       "byteSize": 18035,
-      "sha256": "0d26ae4c8a3abd97e171fa24acec45f884e1525713f2f7b332142c109ddf9457"
+      "sha256": "7b73b6557afbc689052fa98f28a3379216c8be22e137babeb7c0a025f562b2b1"
     },
     {
       "path": "metrics/drivers/gps_before_first_fastest_lap.json",
       "artifactType": "metric",
       "byteSize": 17919,
-      "sha256": "d5178845f9a4035e0deea8fba7af5241698b96c693e83dd346ed5286b307aa03"
+      "sha256": "d1069925955f76a373aa1fd816a5853fe1c43c62eb00b0be09a7febf36d7ee90"
     },
     {
       "path": "metrics/drivers/last_fastest_lap.json",
       "artifactType": "metric",
-      "byteSize": 18092,
-      "sha256": "8cee250650520a18000bf9cee20b5afb3aaf7cd6d2626497fd2171bf5d595406"
+      "byteSize": 18086,
+      "sha256": "f047ff58182e2e238285ec3c0aac0cde13991f0b12844b783496fb59c6476ed5"
     },
     {
       "path": "metrics/drivers/qualifying_lap_records.json",
       "artifactType": "metric",
       "byteSize": 113161,
-      "sha256": "76212ebe996ed7c795368cd61395c3c0c959613cd24c8c296034d85a1cae4a3a"
+      "sha256": "a23d61b127363d3b3726f9993c0b6b3135c124fafeb2d49a9d59dab8591e5436"
     },
     {
       "path": "metrics/drivers/race_lap_records.json",
       "artifactType": "metric",
       "byteSize": 118200,
-      "sha256": "e5ee8b373603a6cc88b740adf09794f2d4bf406fa5049af6a6741013268e67b9"
+      "sha256": "2a89651ecfd8bc466ada462efc826bd6a929711a3000d295f3b1c314d8c02f20"
     },
     {
       "path": "metrics/drivers/sprint_lap_records.json",
@@ -1852,139 +1890,139 @@
       "path": "metrics/drivers/track_records.json",
       "artifactType": "metric",
       "byteSize": 113938,
-      "sha256": "77437a0144e16f157f650966940616a53e5ace33ffe95267625cf970dd7494e4"
+      "sha256": "c6705e0b500180d4f0d70346326bfdb8cdd9cea92d7a9b34d797f8f2094661dd"
     },
     {
       "path": "metrics/drivers/consecutive_driver_starts.json",
       "artifactType": "metric",
-      "byteSize": 524182,
-      "sha256": "3852828e935fb112262e4fd624107830f39bc2bf2bbc91ef81b9c81d340ba22f"
+      "byteSize": 524278,
+      "sha256": "8b7f460720e44f10da67cb1075682aa4830a78c6db1e96b910a103cace41af63"
     },
     {
       "path": "metrics/drivers/driver_kilometres_raced.json",
       "artifactType": "metric",
       "byteSize": 109767,
-      "sha256": "813cd15ddf8f3a0ff8d528fc9ad32a5ba7d95b7f58c004ef00c68c9252f94494"
+      "sha256": "4e206f0de55666ea597e370b8538cc9c5add53ab99800f7819f675079d687a48"
     },
     {
       "path": "metrics/drivers/driver_laps_raced.json",
       "artifactType": "metric",
       "byteSize": 138141,
-      "sha256": "e095ca00a148290f2d76a0ec6fb1810cf64dc1290bd39fa821c951e9a580b207"
+      "sha256": "21d8770e7e13d2f7e9fecdd01a4e5aeaf86ef842eb1706ea8f543bb5434c916f"
     },
     {
       "path": "metrics/drivers/driver_start_chronology.json",
       "artifactType": "metric",
-      "byteSize": 10245295,
-      "sha256": "4bddb7271d54c94b18d03dafc4184599669dbcd4e43fa0a6b072dced5a7a3e9d"
+      "byteSize": 10254119,
+      "sha256": "b6cb32af17473021d1690b837e98702f451b4c230d4309435d926ff369e3600e"
     },
     {
       "path": "metrics/drivers/driver_start_interval.json",
       "artifactType": "metric",
-      "byteSize": 525421,
-      "sha256": "4a0123690f30dfbec310f8539809d4a7d65dbc7d055ad107ccffc29a01e50f6d"
+      "byteSize": 525598,
+      "sha256": "b75f7acb7bfa63336df48459730981edd1523903986cf229e6dfbade92ce879f"
     },
     {
       "path": "metrics/drivers/driver_starts_with_same_constructor.json",
       "artifactType": "metric",
       "byteSize": 409738,
-      "sha256": "f1b4051b0a09fa546f5e15e88299b6ebdd5baa2c55cf63e54198e7adb0758c40"
+      "sha256": "3359fc4a2d2320e83e65572ea0639251dbda7fa6b583472d2444f9cbfd0f69d5"
     },
     {
       "path": "metrics/drivers/driver_starts_without_podium.json",
       "artifactType": "metric",
       "byteSize": 100776,
-      "sha256": "429561bce20597ea9c97bdf8c913bf808b3fd523f6c17191d6876267ee46c636"
+      "sha256": "8f8fc632de2a524bf2b49e340f4cd8beeea98a2b4e0b38d733d53ce555a836db"
     },
     {
       "path": "metrics/drivers/driver_starts_without_points.json",
       "artifactType": "metric",
       "byteSize": 77689,
-      "sha256": "2c639860d54a4816db3e4a0df0a3e9acab2f0a375862acfc75c17f9483dc2701"
+      "sha256": "2265cbe879b0e23520cbbfbb38bc580db98098d631c9c23c062d5d590f203b94"
     },
     {
       "path": "metrics/drivers/driver_starts_without_win.json",
       "artifactType": "metric",
       "byteSize": 117923,
-      "sha256": "9cb517377acccae9040a5cd84ebf3ed679e368ec850ff322e49d44853aa7e67a"
+      "sha256": "03533e7002c616ca1e2f180f04924a0db58c65fd1c9db2d03b63871d6c8371a6"
     },
     {
       "path": "metrics/drivers/grands_prix_starts.json",
       "artifactType": "metric",
       "byteSize": 137362,
-      "sha256": "3eadd6abbc12a79a29263c42ddf5d0d3e25aa8004bb4c13c10d41214bfdd1ac0"
+      "sha256": "417df67926ad1299cdddf47d5ddcc45440a9556663ef95de128a4548594a80d6"
     },
     {
       "path": "metrics/drivers/driver_average_points_per_start.json",
       "artifactType": "metric",
-      "byteSize": 173012,
-      "sha256": "85d561955e296a26b99a74dd17e6697a87a0c8d9ce6c0e1f5f74edd9c10376fd"
+      "byteSize": 173004,
+      "sha256": "793bfbd91203850258df433118bb94fdd577c7efd10b343c6138dd8243ffefe8"
     },
     {
       "path": "metrics/drivers/driver_fastest_qualifying.json",
       "artifactType": "metric",
-      "byteSize": 15354,
-      "sha256": "faad29d0b6becbbb2f149c40da54980725ff3308d2dd2d21df8dcfa1dcb461de"
+      "byteSize": 15486,
+      "sha256": "52c3cc3ed5ad09d90591eaac2e39483e420187014ab9fae476ab48661ffe9fd1"
     },
     {
       "path": "metrics/drivers/driver_never_qualified.json",
       "artifactType": "metric",
       "byteSize": 35010,
-      "sha256": "3e85b2cc1c69acb4a2acd7ff74300cfb8d98e046cc3e63ef0241c2538dd09f93"
+      "sha256": "3193080b553aeb8e7d9def7f237553ba788a38f0a104dc8fee62c323553d35c7"
     },
     {
       "path": "metrics/drivers/driver_q3_appearances.json",
       "artifactType": "metric",
       "byteSize": 10716,
-      "sha256": "0cc1a70f2526c75d863be2d4db9a0fb1951cac7b009cdb87a501f2a50389457a"
+      "sha256": "e0588cc8ec8a4f9ec94075061fcdebd00f84b6053c582d1faf72144a0678a52c"
     },
     {
       "path": "metrics/drivers/consecutive_driver_front_rows.json",
       "artifactType": "metric",
-      "byteSize": 104351,
-      "sha256": "8a70eda811a1af126ea1aaf07403eb7981fff3f0aacec3b6b02812c6bc894cce"
+      "byteSize": 105014,
+      "sha256": "69d721ee10835bc849335ced891d3024329a0a9877e0ee7ac07908c323e9a994"
     },
     {
       "path": "metrics/drivers/consecutive_grand_prix_led.json",
       "artifactType": "metric",
-      "byteSize": 65039,
-      "sha256": "cab50e84ff996d7ba1cfa1a205a64469df47b339c83f192ba959777e010e39b6"
+      "byteSize": 65054,
+      "sha256": "8d88dcfe4d3cbc9010a12a77f31320ef930a65e09537b2a32c71ed8d56e62bd1"
     },
     {
       "path": "metrics/drivers/consecutive_laps_led.json",
       "artifactType": "metric",
-      "byteSize": 72471,
-      "sha256": "2c639bffdddbca5ca5a0846a5510753f26174947702559238d88464db89642ec"
+      "byteSize": 72486,
+      "sha256": "84848ece17e91047e4f8af07adaa347eedf52f6c8c5d007d28c2f5035af982fc"
     },
     {
       "path": "metrics/drivers/driver_average_grid.json",
       "artifactType": "metric",
-      "byteSize": 154017,
-      "sha256": "844b21986c5b6bcb4734f25a0d92c23917f819eaf71ab379128c703628ae3607"
+      "byteSize": 154005,
+      "sha256": "2239e2d18810d6dcb86c5f668f1fa78a16d302a3d150b22074d7eb83436c149b"
     },
     {
       "path": "metrics/drivers/driver_best_grid_gain.json",
       "artifactType": "metric",
-      "byteSize": 291827,
-      "sha256": "9842d7e98fb346e65d2efe5f07d77d77a129d737f19fd08a56916e5cd5933df4"
+      "byteSize": 291835,
+      "sha256": "22809c16ba40fdc8f5b28980007e2d654d292b17ed463e8f6b8c2f4d2ee03d32"
     },
     {
       "path": "metrics/drivers/driver_championship_h2_h.json",
       "artifactType": "metric",
       "byteSize": 36811,
-      "sha256": "91b44c3d3c043605d277cc272e7c44410b10879a83d81f265aa7a756fac6e690"
+      "sha256": "3bc313017bdd9b3efdc02f7a2125a546a7ec672383b76e4f9207e8ece855fdbd"
     },
     {
       "path": "metrics/drivers/driver_did_not_start.json",
       "artifactType": "metric",
       "byteSize": 136789,
-      "sha256": "5395e50f9770c59a6cd408a8b7931ab584a63a48337c0b5ca803952b960abc9c"
+      "sha256": "286a45cc222bfc579a8fdf157c80de5fff83760a6dcb5b87280d5f143be3b9b7"
     },
     {
       "path": "metrics/drivers/driver_different_engines.json",
       "artifactType": "metric",
       "byteSize": 107343,
-      "sha256": "16e38d7092a3ed500bed5be62f5ef7c8193511d9e4897ca6d6478041233238a2"
+      "sha256": "63fe9777b8ded0c38d325909f4e181672d416448da6e210d79a3e34f2f489b8a"
     },
     {
       "path": "metrics/drivers/driver_first_across_line_without_win.json",
@@ -1996,103 +2034,103 @@
       "path": "metrics/drivers/driver_first_lap_retirements.json",
       "artifactType": "metric",
       "byteSize": 112236,
-      "sha256": "293cdde1a66cfead7b5c010bad899a064c1b93614941300c3b2c7be19ffa07dc"
+      "sha256": "ec56c66978d86b3b820a30609c9f2f49d02e9c991fa7bcd78cc82d0f5f88b16e"
     },
     {
       "path": "metrics/drivers/driver_first_race_grid.json",
       "artifactType": "metric",
       "byteSize": 306164,
-      "sha256": "ffded155a340035161eb9a73a7596e175e1f4c191e468af4632432abd2b7f709"
+      "sha256": "27d62782bf41aac6bd585be5910e4ef56dad0c70150e888dd27c3f6ffa2ab369"
     },
     {
       "path": "metrics/drivers/driver_front_row_duos.json",
       "artifactType": "metric",
-      "byteSize": 219798,
-      "sha256": "b7d5f480bd894e0635abd9b39aba0e8a60e1f16eba3255f68e0cd9d430c7b6f0"
+      "byteSize": 220240,
+      "sha256": "7cb8de2df7f7a88e0d626f1b72819b0d425fac924b63970b8bc9b039a8ebb84c"
     },
     {
       "path": "metrics/drivers/driver_front_row_starts.json",
       "artifactType": "metric",
       "byteSize": 112582,
-      "sha256": "825476bc55d0c10f442b44c69aee7ad0d8c040df25526d51cb94fd9d6d4d17ee"
+      "sha256": "65da3f488b7aaca4cc1f239bfd8e20fba846d4a23b885b62eb37085cae5b6c98"
     },
     {
       "path": "metrics/drivers/driver_front_rows_by_circuit.json",
       "artifactType": "metric",
-      "byteSize": 256041,
-      "sha256": "ba97d0d0f7998bab07825dcac75642da65bf930e3bcb7843bc05a324cfcc6e0d"
+      "byteSize": 256442,
+      "sha256": "6a681b03991ad2428934c40fcf09d3765d1e7213e92a7b251bfaace840fb2157"
     },
     {
       "path": "metrics/drivers/driver_front_rows_by_grand_prix.json",
       "artifactType": "metric",
-      "byteSize": 264441,
-      "sha256": "88b3d65819509064a9976acef36142c1a68324bdd11a46d835f145ed2987af13"
+      "byteSize": 264882,
+      "sha256": "3f8b0211e2f9b441f60d1f4493f4a37d4a38dc49d928cb8281eb17f4866cb4a1"
     },
     {
       "path": "metrics/drivers/driver_grand_prix_led.json",
       "artifactType": "metric",
-      "byteSize": 21383,
-      "sha256": "5ec13d9533fb4eb57b60da8e9fb1dc8db120b2ccd91dd1a4a90c20c72a32edc3"
+      "byteSize": 21398,
+      "sha256": "7bbb35da4640fa6e40f1a08d6cec911f2ef08c64be2e21c9a0b47eceb06e4ffc"
     },
     {
       "path": "metrics/drivers/driver_grand_slams.json",
       "artifactType": "metric",
-      "byteSize": 85724,
-      "sha256": "c45f3c14d0aa21fe3bdc4b85ba38b8e7702f8a832b13ceea4d025ab79a661aa9"
+      "byteSize": 85732,
+      "sha256": "02979db9c35b0a17e65ec1966175d6d936e222ce32d6395aff42c55f8e6e9fb9"
     },
     {
       "path": "metrics/drivers/driver_hat_tricks.json",
       "artifactType": "metric",
       "byteSize": 110611,
-      "sha256": "a2d242df38ef6464afea1637bed0d21552c6e9aae3d5fbeabb571baad1d0fee0"
+      "sha256": "05d97082e05ccc262fc8ab21ba4edc3be5d869fbbdc8dd29650f3a1dd6840bf0"
     },
     {
       "path": "metrics/drivers/driver_kilometres_led.json",
       "artifactType": "metric",
-      "byteSize": 21835,
-      "sha256": "aa04eee00aa6eda5a6c7d68c5f81f3b863158080ffc83d5906f1e306317bb4c1"
+      "byteSize": 21850,
+      "sha256": "dc8920945968dadb331dcb51c3a17fa3e167f65136f85051d1920f8227c39a3e"
     },
     {
       "path": "metrics/drivers/driver_laps_led.json",
       "artifactType": "metric",
-      "byteSize": 21451,
-      "sha256": "239c360e82af8ac357130879b273da3845ff0a8697b9fd7e966b0a407c95b636"
+      "byteSize": 21466,
+      "sha256": "cc3cce1e919bb0982e89cded7f03603dbca81d2f9dfb746e423cf096498ed5b6"
     },
     {
       "path": "metrics/drivers/driver_laps_led_without_win.json",
       "artifactType": "metric",
-      "byteSize": 10348,
-      "sha256": "83abba7cf91eae65723ceeff61bc8477d3dc8fa579ed28fb56247b0767d11fa9"
+      "byteSize": 10363,
+      "sha256": "bc6a37cb585b0956dd2b0decc376217449ed194144734024dbb2355ea8334880"
     },
     {
       "path": "metrics/drivers/driver_lead_chronology.json",
       "artifactType": "metric",
-      "byteSize": 2038755,
-      "sha256": "abcb79d876d42a1cc75bf6181fb5c689c21ee0b3c9f5ea359c86753da2a6a46e"
+      "byteSize": 2038770,
+      "sha256": "00d4212a1f9a1390c3b2df15bba4d1dff761c72c1a6e0ba2d9fd9f5f708692b7"
     },
     {
       "path": "metrics/drivers/driver_lead_seasons.json",
       "artifactType": "metric",
-      "byteSize": 29586,
-      "sha256": "88558d388e50ab98578145783a67c80355d9d5ec21d06046681116dd38f5c6a3"
+      "byteSize": 29601,
+      "sha256": "e760242c015102da9f1b7b8c0796f70fc4d11ce7ebff4e6b5ba0d9b799013a2a"
     },
     {
       "path": "metrics/drivers/driver_lights_to_flag.json",
       "artifactType": "metric",
-      "byteSize": 55238,
-      "sha256": "a66398e8b945a0d8905e3480238018f047e6b5a475a1adb2d41cd93c553be832"
+      "byteSize": 55253,
+      "sha256": "0e9dcf6ba17a320a7fda41685f0306aa34984a0c5940ee1cf4b2dadbdc600430"
     },
     {
       "path": "metrics/drivers/driver_qualifying_h2_hwins.json",
       "artifactType": "metric",
       "byteSize": 106803,
-      "sha256": "36147ea18f3a960eb5f14d56029daa9b217a6e5f7d376d46b95f3a5395efe8d0"
+      "sha256": "d0aa79a1f7028bdbe7b11ab7402d00953e81f82a3be4ba1108af24fd18acede3"
     },
     {
       "path": "metrics/drivers/driver_season_front_rows.json",
       "artifactType": "metric",
-      "byteSize": 99900,
-      "sha256": "eb7d337415224882bdade6d622983d68a1cf118dd28529d2fc26f817388fa6e6"
+      "byteSize": 100055,
+      "sha256": "21dce37599cf4e1d2ac38bced3f26959241839905809f284b9bc8127e99da1c0"
     },
     {
       "path": "metrics/drivers/driver_season_kilometres_led.json",
@@ -2110,13 +2148,13 @@
       "path": "metrics/drivers/driver_winner_lap_finishes.json",
       "artifactType": "metric",
       "byteSize": 112385,
-      "sha256": "1c4a05423ba8365b8eafcc77d2bd91ba71d3432f2b94fe31a5e1c77ca4ce35f9"
+      "sha256": "cc37f1c89050b5f85f71291536244ce33e019d6892274bff6bec7036a79939e6"
     },
     {
       "path": "metrics/drivers/gps_before_first_lead.json",
       "artifactType": "metric",
-      "byteSize": 40491,
-      "sha256": "48ae7259ce0316c95c45bdf3c86a007364c3839ffdf5836d80bd1d4d00cf2766"
+      "byteSize": 40506,
+      "sha256": "32099db60fa446d033252c24c485396f3c32ea9270e203eefc7855f88bdebedd"
     },
     {
       "path": "metrics/drivers/driver_sprint_fastest_laps.json",
@@ -2140,55 +2178,55 @@
       "path": "metrics/drivers/driver_sprint_podiums.json",
       "artifactType": "metric",
       "byteSize": 5383,
-      "sha256": "e9851e5f7de3ebfe85da8333ac4e0bd504567ff70e17da966066187e543c4a3b"
+      "sha256": "70aa3b41aec7f2bec0c27a0283690f14766e47ad277052fe7b927441b7f2de7f"
     },
     {
       "path": "metrics/drivers/driver_sprint_points.json",
       "artifactType": "metric",
       "byteSize": 5396,
-      "sha256": "3f59fd376bbee6c2e5dc9286e39660194a30294400071f8c297c55e66c2fbcb3"
+      "sha256": "51d0203ac0e4b1647c1ccdac005897eb3645db0bace5284de58ecba2d468b562"
     },
     {
       "path": "metrics/drivers/driver_sprint_poles.json",
       "artifactType": "metric",
       "byteSize": 5413,
-      "sha256": "9466b5e6b1c035b558a97df3fac8506748ea6c3cf888a339f3f45ec7ef55218f"
+      "sha256": "e884493c80ba4f6e94b067caad1393d851ee91821757628fda780a987d90ba9b"
     },
     {
       "path": "metrics/drivers/driver_sprint_wins.json",
       "artifactType": "metric",
       "byteSize": 5348,
-      "sha256": "37f57bde87c74d5819bb2781e248579d58190f36cf65e735ca63fb8df9bf6c37"
+      "sha256": "539022542f0e941761a94c8125f13c2065ad5b45671e008cd27f223290f23c7a"
     },
     {
       "path": "metrics/drivers/driver_wins_and_fastest_laps.json",
       "artifactType": "metric",
       "byteSize": 111452,
-      "sha256": "22d78cc5b3ee6d26345f55feb63489c8e626878e217d2fd4f5ccfc5323bd6d85"
+      "sha256": "06db9c3420d283b7f29d2bf1a9c2944273e249f83152bd8868f00232f29a43d7"
     },
     {
       "path": "metrics/drivers/driver_wins_by_grid.json",
       "artifactType": "metric",
       "byteSize": 70721,
-      "sha256": "d35056c273b27ecb26121c252c75191798f8963fc6f813d58388ab56482f5b34"
+      "sha256": "ea5ffee0217aad5c74f0f1f744aac7fc16909065128646f83dccc7e9783e8e63"
     },
     {
       "path": "metrics/drivers/wins_by_engine.json",
       "artifactType": "metric",
       "byteSize": 37612,
-      "sha256": "d1b40cd298d595f91b0e459cf58685143571ac8a5acd027297431eca3b9952c5"
+      "sha256": "9648831061a71d74ebc7bdc9aed0d13c4141da8c536dfa9be0d83c280226b818"
     },
     {
       "path": "metrics/drivers/wins_oldest.json",
       "artifactType": "metric",
-      "byteSize": 75851,
-      "sha256": "562540307c7af0d998a6f75f82ef290a92496a9ed704c8ff217f8d600d031fcd"
+      "byteSize": 75852,
+      "sha256": "48af2626150aa0c140581d8494536c79ffc0467c4bce03f012f38b7e1a148e6e"
     },
     {
       "path": "metrics/drivers/wins_youngest.json",
       "artifactType": "metric",
       "byteSize": 75748,
-      "sha256": "cb937b09e01193d9477b55867b8560376f5568845726e2a3228466e0fbeba583"
+      "sha256": "fb20373634e29a617311b527492e9d49bd05b255d63eebb633eeddeb5fd27008"
     }
   ]
 }

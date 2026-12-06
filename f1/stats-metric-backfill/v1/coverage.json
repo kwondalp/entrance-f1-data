@@ -1,6 +1,6 @@
 {
   "schemaVersion": "stats-metric-backfill-coverage.v1",
-  "asOfRaceDate": "2026-11-29",
+  "asOfRaceDate": "2026-12-06",
   "counts": {
     "total": 144,
     "available": 144,
@@ -38,9 +38,9 @@
     }
   },
   "sourceCoverage": {
-    "archiveRaceCount": 1171,
-    "archiveClassificationRowCount": 26385,
-    "fastestLapKnownRaceCount": 454,
+    "archiveRaceCount": 1172,
+    "archiveClassificationRowCount": 26407,
+    "fastestLapKnownRaceCount": 455,
     "unknownStartClassificationRowCount": 11,
     "unknownGridClassificationRowCount": 92,
     "ambiguousSharedDriveGridGroupCount": 63,
@@ -233,6 +233,16 @@
           "repository": "entrance-f1-data-tools",
           "relativePath": "fixtures/post-session-ledgers/2026/round-22-race.v1.json",
           "contentSha256": "381cb0055e8f8551c4c8e9927df6c33ae56f6acb917377f03126a46c03202427"
+        },
+        {
+          "repository": "entrance-f1-data-tools",
+          "relativePath": "fixtures/post-session-ledgers/2026/round-23-qualifying.v1.json",
+          "contentSha256": "207e63d40b8502ad300f760adf6944a93514a3c69ba82c2aac76a7dff0ac2c0e"
+        },
+        {
+          "repository": "entrance-f1-data-tools",
+          "relativePath": "fixtures/post-session-ledgers/2026/round-23-race.v1.json",
+          "contentSha256": "b14b18747730872ee65184e417b33eec76e3f2799475c9f7aca2e93f398af4f6"
         },
         {
           "repository": "entrance-f1-data",
@@ -932,6 +942,34 @@
           "path": "sessions/c4aa1dca81713aaed547047df57852c15c148e5f693ffacda36bea609932f691.json",
           "sha256": "c4aa1dca81713aaed547047df57852c15c148e5f693ffacda36bea609932f691",
           "byteSize": 18910,
+          "publicationState": "complete"
+        },
+        {
+          "repository": "entrance-f1-data",
+          "namespace": "f1/session-results/v1",
+          "season": 2026,
+          "round": 23,
+          "session": "qualifying",
+          "raceSlug": "abu-dhabi",
+          "scheduledStartUtc": "2026-12-05T14:00:00Z",
+          "inputFingerprint": "0c4e02e52dc365c939bc227f55da6a3f4a9722db778a4b2c3aa7a0463d4c891e",
+          "path": "sessions/454c30f74258176e462ea10e2843bcc7906c045b313f5e379c2e87e6357ef3fd.json",
+          "sha256": "454c30f74258176e462ea10e2843bcc7906c045b313f5e379c2e87e6357ef3fd",
+          "byteSize": 9175,
+          "publicationState": "complete"
+        },
+        {
+          "repository": "entrance-f1-data",
+          "namespace": "f1/session-results/v1",
+          "season": 2026,
+          "round": 23,
+          "session": "race",
+          "raceSlug": "abu-dhabi",
+          "scheduledStartUtc": "2026-12-06T13:00:00Z",
+          "inputFingerprint": "fa0880a40a16a03aafff70bf3f8588338b1fbb0c255ad8ec7a1ac0a7c52d09ce",
+          "path": "sessions/51d07199c5ad718583738601c8edbd614298e91706797ab0cec1ab4c2e9d8fd0.json",
+          "sha256": "51d07199c5ad718583738601c8edbd614298e91706797ab0cec1ab4c2e9d8fd0",
+          "byteSize": 19055,
           "publicationState": "complete"
         },
         {

@@ -4,17 +4,17 @@
   "statisticId": "consecutive_driver_starts",
   "metricId": "consecutiveDriverStarts",
   "status": "partial",
-  "cutoff": "2026-11-29",
+  "cutoff": "2026-12-06",
   "completeness": {
     "current": {
       "resultRowCount": 798,
-      "knownClassificationRowCount": 26374,
+      "knownClassificationRowCount": 26396,
       "unknownStartRowCount": 11
     },
     "target": {
       "seasonCount": 77,
-      "raceCount": 1171,
-      "classificationRowCount": 26385
+      "raceCount": 1172,
+      "classificationRowCount": 26407
     }
   },
   "rowCount": 798,
@@ -22,7 +22,7 @@
     {
       "entityId": "driver:hamilton:528ad2ac33fa",
       "entityName": "Lewis Hamilton",
-      "value": 402,
+      "value": 403,
       "firstEvent": {
         "eventId": "event:2007-1:4f36ead3868a",
         "eventIndex": 768,
@@ -33,13 +33,13 @@
         "circuitId": "albert_park"
       },
       "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
         "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
       },
       "rank": 1
     },
@@ -118,7 +118,7 @@
     {
       "entityId": "driver:max-verstappen:1f6847211200",
       "entityName": "Max Verstappen",
-      "value": 255,
+      "value": 256,
       "firstEvent": {
         "eventId": "event:2015-1:dfd85ecbeb0e",
         "eventIndex": 916,
@@ -129,13 +129,13 @@
         "circuitId": "albert_park"
       },
       "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
         "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
       },
       "rank": 5
     },
@@ -190,7 +190,7 @@
     {
       "entityId": "driver:perez:03c631191055",
       "entityName": "Sergio Pérez",
-      "value": 246,
+      "value": 247,
       "firstEvent": {
         "eventId": "event:2014-3:91530bcf408a",
         "eventIndex": 899,
@@ -201,15 +201,15 @@
         "circuitId": "bahrain"
       },
       "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
         "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
       },
-      "rank": 8
+      "rank": 7
     },
     {
       "entityId": "driver:bottas:cf1711492eee",
@@ -478,7 +478,7 @@
     {
       "entityId": "driver:russell:0de59c03b0db",
       "entityName": "George Russell",
-      "value": 174,
+      "value": 175,
       "firstEvent": {
         "eventId": "event:2019-1:cc835ec4b87c",
         "eventIndex": 997,
@@ -489,13 +489,13 @@
         "circuitId": "albert_park"
       },
       "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
         "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
       },
       "rank": 20
     },
@@ -2156,6 +2156,30 @@
       "rank": 86
     },
     {
+      "entityId": "driver:leclerc:80a0e9f8790b",
+      "entityName": "Charles Leclerc",
+      "value": 73,
+      "firstEvent": {
+        "eventId": "event:2023-21:416edd9c42d8",
+        "eventIndex": 1099,
+        "season": 2023,
+        "round": 21,
+        "date": "2023-11-19",
+        "grandPrixName": "Las Vegas Grand Prix",
+        "circuitId": "vegas"
+      },
+      "lastEvent": {
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
+        "season": 2026,
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
+      },
+      "rank": 90
+    },
+    {
       "entityId": "driver:kvyat:65939d80c4ba",
       "entityName": "Daniil Kvyat",
       "value": 73,
@@ -2225,31 +2249,7 @@
         "grandPrixName": "South African Grand Prix",
         "circuitId": "kyalami"
       },
-      "rank": 92
-    },
-    {
-      "entityId": "driver:leclerc:80a0e9f8790b",
-      "entityName": "Charles Leclerc",
-      "value": 72,
-      "firstEvent": {
-        "eventId": "event:2023-21:416edd9c42d8",
-        "eventIndex": 1099,
-        "season": 2023,
-        "round": 21,
-        "date": "2023-11-19",
-        "grandPrixName": "Las Vegas Grand Prix",
-        "circuitId": "vegas"
-      },
-      "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
-        "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
-      },
-      "rank": 92
+      "rank": 93
     },
     {
       "entityId": "driver:clark:59d84c3d9fcb",
@@ -2273,7 +2273,7 @@
         "grandPrixName": "South African Grand Prix",
         "circuitId": "kyalami"
       },
-      "rank": 92
+      "rank": 93
     },
     {
       "entityId": "driver:kobayashi:02f961512374",
@@ -2297,7 +2297,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 92
+      "rank": 93
     },
     {
       "entityId": "driver:jack-brabham:279b9464153a",
@@ -2900,6 +2900,30 @@
       "rank": 120
     },
     {
+      "entityId": "driver:lawson:a9641b5ad41f",
+      "entityName": "Liam Lawson",
+      "value": 58,
+      "firstEvent": {
+        "eventId": "event:2023-13:b6146f85fd1b",
+        "eventIndex": 1091,
+        "season": 2023,
+        "round": 13,
+        "date": "2023-08-27",
+        "grandPrixName": "Dutch Grand Prix",
+        "circuitId": "zandvoort"
+      },
+      "lastEvent": {
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
+        "season": 2026,
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
+      },
+      "rank": 120
+    },
+    {
       "entityId": "driver:pescarolo:cf6657843db1",
       "entityName": "Henri Pescarolo",
       "value": 57,
@@ -2921,31 +2945,7 @@
         "grandPrixName": "United States Grand Prix",
         "circuitId": "watkins_glen"
       },
-      "rank": 121
-    },
-    {
-      "entityId": "driver:lawson:a9641b5ad41f",
-      "entityName": "Liam Lawson",
-      "value": 57,
-      "firstEvent": {
-        "eventId": "event:2023-13:b6146f85fd1b",
-        "eventIndex": 1091,
-        "season": 2023,
-        "round": 13,
-        "date": "2023-08-27",
-        "grandPrixName": "Dutch Grand Prix",
-        "circuitId": "zandvoort"
-      },
-      "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
-        "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
-      },
-      "rank": 121
+      "rank": 122
     },
     {
       "entityId": "driver:caffi:3c8489b35a99",
@@ -3284,6 +3284,30 @@
       "rank": 135
     },
     {
+      "entityId": "driver:bearman:77f13409c49b",
+      "entityName": "Oliver Bearman",
+      "value": 50,
+      "firstEvent": {
+        "eventId": "event:2024-2:c8123e9f9a1f",
+        "eventIndex": 1102,
+        "season": 2024,
+        "round": 2,
+        "date": "2024-03-09",
+        "grandPrixName": "Saudi Arabian Grand Prix",
+        "circuitId": "jeddah"
+      },
+      "lastEvent": {
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
+        "season": 2026,
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
+      },
+      "rank": 135
+    },
+    {
       "entityId": "driver:ginther:3e915b11c50f",
       "entityName": "Richie Ginther",
       "value": 50,
@@ -3329,31 +3353,7 @@
         "grandPrixName": "Caesars Palace Grand Prix",
         "circuitId": "las_vegas"
       },
-      "rank": 138
-    },
-    {
-      "entityId": "driver:bearman:77f13409c49b",
-      "entityName": "Oliver Bearman",
-      "value": 49,
-      "firstEvent": {
-        "eventId": "event:2024-2:c8123e9f9a1f",
-        "eventIndex": 1102,
-        "season": 2024,
-        "round": 2,
-        "date": "2024-03-09",
-        "grandPrixName": "Saudi Arabian Grand Prix",
-        "circuitId": "jeddah"
-      },
-      "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
-        "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
-      },
-      "rank": 138
+      "rank": 139
     },
     {
       "entityId": "driver:ghinzani:299259c20157",
@@ -3377,7 +3377,7 @@
         "grandPrixName": "Australian Grand Prix",
         "circuitId": "adelaide"
       },
-      "rank": 138
+      "rank": 139
     },
     {
       "entityId": "driver:hailwood:4e09b7074b10",
@@ -3452,6 +3452,30 @@
       "rank": 142
     },
     {
+      "entityId": "driver:antonelli:0ab4d82d3440",
+      "entityName": "Kimi Antonelli",
+      "value": 47,
+      "firstEvent": {
+        "eventId": "event:2025-1:7c43929f48ef",
+        "eventIndex": 1125,
+        "season": 2025,
+        "round": 1,
+        "date": "2025-03-16",
+        "grandPrixName": "Australian Grand Prix",
+        "circuitId": "albert_park"
+      },
+      "lastEvent": {
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
+        "season": 2026,
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
+      },
+      "rank": 142
+    },
+    {
       "entityId": "driver:suzuki:4f9f7240fcf2",
       "entityName": "Aguri Suzuki",
       "value": 46,
@@ -3473,7 +3497,7 @@
         "grandPrixName": "Pacific Grand Prix",
         "circuitId": "okayama"
       },
-      "rank": 144
+      "rank": 145
     },
     {
       "entityId": "driver:bruno-senna:447f3b89fd4d",
@@ -3497,7 +3521,7 @@
         "grandPrixName": "Brazilian Grand Prix",
         "circuitId": "interlagos"
       },
-      "rank": 144
+      "rank": 145
     },
     {
       "entityId": "driver:albers:257d3e48b3e1",
@@ -3521,7 +3545,7 @@
         "grandPrixName": "British Grand Prix",
         "circuitId": "silverstone"
       },
-      "rank": 144
+      "rank": 145
     },
     {
       "entityId": "driver:alguersuari:6ee313a2e87e",
@@ -3545,31 +3569,7 @@
         "grandPrixName": "Brazilian Grand Prix",
         "circuitId": "interlagos"
       },
-      "rank": 144
-    },
-    {
-      "entityId": "driver:antonelli:0ab4d82d3440",
-      "entityName": "Kimi Antonelli",
-      "value": 46,
-      "firstEvent": {
-        "eventId": "event:2025-1:7c43929f48ef",
-        "eventIndex": 1125,
-        "season": 2025,
-        "round": 1,
-        "date": "2025-03-16",
-        "grandPrixName": "Australian Grand Prix",
-        "circuitId": "albert_park"
-      },
-      "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
-        "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
-      },
-      "rank": 144
+      "rank": 145
     },
     {
       "entityId": "driver:karthikeyan:916b659ab7bc",
@@ -3593,7 +3593,7 @@
         "grandPrixName": "Brazilian Grand Prix",
         "circuitId": "interlagos"
       },
-      "rank": 144
+      "rank": 145
     },
     {
       "entityId": "driver:petrov:b58240b3d861",
@@ -3617,7 +3617,7 @@
         "grandPrixName": "European Grand Prix",
         "circuitId": "valencia"
       },
-      "rank": 144
+      "rank": 145
     },
     {
       "entityId": "driver:bernard:0c1b387aa4df",
@@ -3644,6 +3644,30 @@
       "rank": 151
     },
     {
+      "entityId": "driver:hadjar:1f8ff5eef91d",
+      "entityName": "Isack Hadjar",
+      "value": 43,
+      "firstEvent": {
+        "eventId": "event:2025-2:e05a33739015",
+        "eventIndex": 1126,
+        "season": 2025,
+        "round": 2,
+        "date": "2025-03-23",
+        "grandPrixName": "Chinese Grand Prix",
+        "circuitId": "shanghai"
+      },
+      "lastEvent": {
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
+        "season": 2026,
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
+      },
+      "rank": 152
+    },
+    {
       "entityId": "driver:moreno:0f9812889ee3",
       "entityName": "Roberto Moreno",
       "value": 43,
@@ -3668,30 +3692,6 @@
       "rank": 152
     },
     {
-      "entityId": "driver:hadjar:1f8ff5eef91d",
-      "entityName": "Isack Hadjar",
-      "value": 42,
-      "firstEvent": {
-        "eventId": "event:2025-2:e05a33739015",
-        "eventIndex": 1126,
-        "season": 2025,
-        "round": 2,
-        "date": "2025-03-23",
-        "grandPrixName": "Chinese Grand Prix",
-        "circuitId": "shanghai"
-      },
-      "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
-        "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
-      },
-      "rank": 153
-    },
-    {
       "entityId": "driver:oliver:92571f0c676e",
       "entityName": "Jackie Oliver",
       "value": 42,
@@ -3713,7 +3713,7 @@
         "grandPrixName": "Swedish Grand Prix",
         "circuitId": "anderstorp"
       },
-      "rank": 153
+      "rank": 154
     },
     {
       "entityId": "driver:palmer:7e8ec9b76782",
@@ -3737,7 +3737,7 @@
         "grandPrixName": "Japanese Grand Prix",
         "circuitId": "suzuka"
       },
-      "rank": 153
+      "rank": 154
     },
     {
       "entityId": "driver:pryce:39ca1ccd66f2",
@@ -3761,7 +3761,7 @@
         "grandPrixName": "South African Grand Prix",
         "circuitId": "kyalami"
       },
-      "rank": 153
+      "rank": 154
     },
     {
       "entityId": "driver:rebaque:64ddd52a6256",
@@ -4340,6 +4340,30 @@
       "rank": 174
     },
     {
+      "entityId": "driver:colapinto:b0daf67dc8e6",
+      "entityName": "Franco Colapinto",
+      "value": 35,
+      "firstEvent": {
+        "eventId": "event:2025-13:bfd2add05949",
+        "eventIndex": 1137,
+        "season": 2025,
+        "round": 13,
+        "date": "2025-07-27",
+        "grandPrixName": "Belgian Grand Prix",
+        "circuitId": "spa"
+      },
+      "lastEvent": {
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
+        "season": 2026,
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
+      },
+      "rank": 181
+    },
+    {
       "entityId": "driver:wendlinger:e8fbb909096c",
       "entityName": "Karl Wendlinger",
       "value": 35,
@@ -4481,31 +4505,7 @@
         "grandPrixName": "United States Grand Prix",
         "circuitId": "watkins_glen"
       },
-      "rank": 186
-    },
-    {
-      "entityId": "driver:colapinto:b0daf67dc8e6",
-      "entityName": "Franco Colapinto",
-      "value": 34,
-      "firstEvent": {
-        "eventId": "event:2025-13:bfd2add05949",
-        "eventIndex": 1137,
-        "season": 2025,
-        "round": 13,
-        "date": "2025-07-27",
-        "grandPrixName": "Belgian Grand Prix",
-        "circuitId": "spa"
-      },
-      "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
-        "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
-      },
-      "rank": 186
+      "rank": 187
     },
     {
       "entityId": "driver:schell:389113d52afd",
@@ -4529,7 +4529,7 @@
         "grandPrixName": "Argentine Grand Prix",
         "circuitId": "galvez"
       },
-      "rank": 186
+      "rank": 187
     },
     {
       "entityId": "driver:jules-bianchi:7db1efb57d7e",
@@ -4553,7 +4553,7 @@
         "grandPrixName": "Japanese Grand Prix",
         "circuitId": "suzuka"
       },
-      "rank": 186
+      "rank": 187
     },
     {
       "entityId": "driver:schenken:32468343f520",
@@ -4577,7 +4577,7 @@
         "grandPrixName": "United States Grand Prix",
         "circuitId": "watkins_glen"
       },
-      "rank": 186
+      "rank": 187
     },
     {
       "entityId": "driver:farina:edc963649157",
@@ -5972,6 +5972,30 @@
       "rank": 245
     },
     {
+      "entityId": "driver:arvid-lindblad:0994b6f3b22f",
+      "entityName": "Arvid Lindblad",
+      "value": 18,
+      "firstEvent": {
+        "eventId": "event:2026-6:0b0abef937ae",
+        "eventIndex": 1154,
+        "season": 2026,
+        "round": 6,
+        "date": "2026-06-07",
+        "grandPrixName": "Monaco Grand Prix",
+        "circuitId": "monaco"
+      },
+      "lastEvent": {
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
+        "season": 2026,
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
+      },
+      "rank": 249
+    },
+    {
       "entityId": "driver:henton:d3d201de8bb8",
       "entityName": "Brian Henton",
       "value": 18,
@@ -6116,30 +6140,6 @@
       "rank": 249
     },
     {
-      "entityId": "driver:arvid-lindblad:0994b6f3b22f",
-      "entityName": "Arvid Lindblad",
-      "value": 17,
-      "firstEvent": {
-        "eventId": "event:2026-6:0b0abef937ae",
-        "eventIndex": 1154,
-        "season": 2026,
-        "round": 6,
-        "date": "2026-06-07",
-        "grandPrixName": "Monaco Grand Prix",
-        "circuitId": "monaco"
-      },
-      "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
-        "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
-      },
-      "rank": 255
-    },
-    {
       "entityId": "driver:rothengatter:982173ca4907",
       "entityName": "Huub Rothengatter",
       "value": 17,
@@ -6161,7 +6161,7 @@
         "grandPrixName": "Canadian Grand Prix",
         "circuitId": "villeneuve"
       },
-      "rank": 255
+      "rank": 256
     },
     {
       "entityId": "driver:bianchi:fc64150cbdba",
@@ -6185,7 +6185,7 @@
         "grandPrixName": "Mexican Grand Prix",
         "circuitId": "rodriguez"
       },
-      "rank": 255
+      "rank": 256
     },
     {
       "entityId": "driver:galli:135d97805dea",
@@ -6209,7 +6209,7 @@
         "grandPrixName": "Monaco Grand Prix",
         "circuitId": "monaco"
       },
-      "rank": 255
+      "rank": 256
     },
     {
       "entityId": "driver:attwood:0f240a6317e8",
@@ -6233,7 +6233,7 @@
         "grandPrixName": "German Grand Prix",
         "circuitId": "nurburgring"
       },
-      "rank": 255
+      "rank": 256
     },
     {
       "entityId": "driver:mieres:99cf1a2d3017",
@@ -6257,7 +6257,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 255
+      "rank": 256
     },
     {
       "entityId": "driver:stevens:b01c293780fd",
@@ -6281,7 +6281,7 @@
         "grandPrixName": "Abu Dhabi Grand Prix",
         "circuitId": "yas_marina"
       },
-      "rank": 255
+      "rank": 256
     },
     {
       "entityId": "driver:mcnish:a59247d69338",
@@ -11324,6 +11324,30 @@
       "rank": 450
     },
     {
+      "entityId": "driver:rafael-camara:653000fe0f84",
+      "entityName": "Rafael Câmara",
+      "value": 4,
+      "firstEvent": {
+        "eventId": "event:2026-20:83da7601870a",
+        "eventIndex": 1168,
+        "season": 2026,
+        "round": 20,
+        "date": "2026-11-08",
+        "grandPrixName": "São Paulo Grand Prix",
+        "circuitId": "interlagos"
+      },
+      "lastEvent": {
+        "eventId": "event:2026-23:574f4c5c5f9b",
+        "eventIndex": 1171,
+        "season": 2026,
+        "round": 23,
+        "date": "2026-12-06",
+        "grandPrixName": "Abu Dhabi Grand Prix",
+        "circuitId": "yas-marina"
+      },
+      "rank": 450
+    },
+    {
       "entityId": "driver:reg-parnell:2af78d34e726",
       "entityName": "Reg Parnell",
       "value": 4,
@@ -11417,7 +11441,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:chiesa:f31c49f962ac",
@@ -11441,7 +11465,7 @@
         "grandPrixName": "French Grand Prix",
         "circuitId": "magny_cours"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:foyt:8b2a44b22319",
@@ -11465,7 +11489,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:gabbiani:fe23dcd483d5",
@@ -11489,7 +11513,7 @@
         "grandPrixName": "Belgian Grand Prix",
         "circuitId": "zolder"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:brack:42845b66ce3d",
@@ -11513,7 +11537,7 @@
         "grandPrixName": "Canadian Grand Prix",
         "circuitId": "mosport"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:cheesbourg:f3300a14f80b",
@@ -11537,7 +11561,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:homeier:6241c11fe858",
@@ -11561,7 +11585,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:schindler:259eb479a84f",
@@ -11585,7 +11609,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:bob-scott:cebb680e2d78",
@@ -11609,7 +11633,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:boy-hayje:5adfda65861a",
@@ -11633,7 +11657,7 @@
         "grandPrixName": "Belgian Grand Prix",
         "circuitId": "zolder"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:niday:9a20100d1e43",
@@ -11657,7 +11681,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:griffith:1767c112135b",
@@ -11681,7 +11705,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:harrison:8564d77f5b33",
@@ -11705,7 +11729,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:nalon:35ff5963cc4d",
@@ -11729,7 +11753,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:keizan:0d56c956449c",
@@ -11753,7 +11777,7 @@
         "grandPrixName": "South African Grand Prix",
         "circuitId": "kyalami"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:cantoni:1b8505f62e58",
@@ -11777,7 +11801,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:poele:b14ff43ff751",
@@ -11801,7 +11825,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:chaboud:39050d9718a9",
@@ -11825,7 +11849,7 @@
         "grandPrixName": "French Grand Prix",
         "circuitId": "reims"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:wacker:84ea0e3e3c52",
@@ -11849,7 +11873,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:orey:fc67f02cd411",
@@ -11873,7 +11897,7 @@
         "grandPrixName": "United States Grand Prix",
         "circuitId": "sebring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:george-connor:f086721c167e",
@@ -11897,7 +11921,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:ashmore:1c6069bab6d5",
@@ -11921,7 +11945,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:cabianca:ba8c0d079103",
@@ -11945,7 +11969,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:guy-mairesse:ea32f24e2f3c",
@@ -11969,7 +11993,7 @@
         "grandPrixName": "French Grand Prix",
         "circuitId": "reims"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:hans-stuck:50e1a5eafee1",
@@ -11993,7 +12017,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:banks:3b326228b426",
@@ -12017,7 +12041,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:noda:873f754ef5cf",
@@ -12041,7 +12065,7 @@
         "grandPrixName": "Australian Grand Prix",
         "circuitId": "adelaide"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:hahne:11f3a5efeffc",
@@ -12065,7 +12089,7 @@
         "grandPrixName": "German Grand Prix",
         "circuitId": "nurburgring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:raby:5c25e193dec6",
@@ -12089,7 +12113,7 @@
         "grandPrixName": "British Grand Prix",
         "circuitId": "silverstone"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:ingo-hoffman:efc6a0351d9a",
@@ -12113,7 +12137,7 @@
         "grandPrixName": "Brazilian Grand Prix",
         "circuitId": "interlagos"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:hoffmann:a049e57f4ac0",
@@ -12137,7 +12161,7 @@
         "grandPrixName": "Brazilian Grand Prix",
         "circuitId": "interlagos"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:pretorius:22b306a43e44",
@@ -12161,7 +12185,7 @@
         "grandPrixName": "South African Grand Prix",
         "circuitId": "kyalami"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:deletraz:9346e7ab710f",
@@ -12185,7 +12209,7 @@
         "grandPrixName": "European Grand Prix",
         "circuitId": "nurburgring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:jo-schlesser:7f26878653b4",
@@ -12209,7 +12233,7 @@
         "grandPrixName": "French Grand Prix",
         "circuitId": "essarts"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:tolan:df3276472748",
@@ -12233,7 +12257,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:mcdowell:f991b99bc358",
@@ -12257,7 +12281,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:acheson:814e570005ff",
@@ -12281,7 +12305,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:sutton:012959b935f1",
@@ -12305,7 +12329,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:kessel:88d749fee35f",
@@ -12329,7 +12353,7 @@
         "grandPrixName": "Austrian Grand Prix",
         "circuitId": "red_bull_ring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:ayulo:41bf46de6b02",
@@ -12353,7 +12377,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:filippis:f4c4b4c6c903",
@@ -12377,7 +12401,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:teague:5e38398f89f2",
@@ -12401,7 +12425,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:magill:316889ab5b76",
@@ -12425,7 +12449,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:nazaruk:edfd4b8e4e79",
@@ -12449,7 +12473,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:wilds:0fb5fa25da6a",
@@ -12473,7 +12497,7 @@
         "grandPrixName": "Brazilian Grand Prix",
         "circuitId": "interlagos"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:volonterio:7f3f97c51319",
@@ -12497,7 +12521,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:goldsmith:cb970a968540",
@@ -12521,7 +12545,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:hawkins:98612e8f641b",
@@ -12545,7 +12569,7 @@
         "grandPrixName": "German Grand Prix",
         "circuitId": "nurburgring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:pietsch:b464322356e3",
@@ -12569,7 +12593,7 @@
         "grandPrixName": "German Grand Prix",
         "circuitId": "nurburgring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:carini:4239409b6c6c",
@@ -12593,31 +12617,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
-    },
-    {
-      "entityId": "driver:rafael-camara:653000fe0f84",
-      "entityName": "Rafael Câmara",
-      "value": 3,
-      "firstEvent": {
-        "eventId": "event:2026-20:83da7601870a",
-        "eventIndex": 1168,
-        "season": 2026,
-        "round": 20,
-        "date": "2026-11-08",
-        "grandPrixName": "São Paulo Grand Prix",
-        "circuitId": "interlagos"
-      },
-      "lastEvent": {
-        "eventId": "event:2026-22:f369656347c4",
-        "eventIndex": 1170,
-        "season": 2026,
-        "round": 22,
-        "date": "2026-11-29",
-        "grandPrixName": "Qatar Grand Prix",
-        "circuitId": "lusail"
-      },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:ray-crawford:720a9092f9db",
@@ -12641,7 +12641,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:ricardo-rodriguez:fc6425ccdfd4",
@@ -12665,7 +12665,7 @@
         "grandPrixName": "Italian Grand Prix",
         "circuitId": "monza"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:robarts:ce142bd72623",
@@ -12689,7 +12689,7 @@
         "grandPrixName": "South African Grand Prix",
         "circuitId": "kyalami"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:wunderink:5ff00d65f27e",
@@ -12713,7 +12713,7 @@
         "grandPrixName": "United States Grand Prix",
         "circuitId": "watkins_glen"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:templeman:56ee2d8a5772",
@@ -12737,7 +12737,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:helfrich:7310f60bde5c",
@@ -12761,7 +12761,7 @@
         "grandPrixName": "German Grand Prix",
         "circuitId": "nurburgring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:enge:e546f4f70bfb",
@@ -12785,7 +12785,7 @@
         "grandPrixName": "Japanese Grand Prix",
         "circuitId": "suzuka"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:branca:bab4f63d0999",
@@ -12809,7 +12809,7 @@
         "grandPrixName": "German Grand Prix",
         "circuitId": "nurburgring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:gaze:7506a421cf3a",
@@ -12833,7 +12833,7 @@
         "grandPrixName": "German Grand Prix",
         "circuitId": "nurburgring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:rolt:8a90d058b478",
@@ -12857,7 +12857,7 @@
         "grandPrixName": "British Grand Prix",
         "circuitId": "aintree"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:settember:e9a63ad734fe",
@@ -12881,7 +12881,7 @@
         "grandPrixName": "German Grand Prix",
         "circuitId": "nurburgring"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:ruttman:3e2eedf09bb0",
@@ -12905,7 +12905,7 @@
         "grandPrixName": "Indianapolis 500",
         "circuitId": "indianapolis"
       },
-      "rank": 475
+      "rank": 476
     },
     {
       "entityId": "driver:pease:883bea9560b8",

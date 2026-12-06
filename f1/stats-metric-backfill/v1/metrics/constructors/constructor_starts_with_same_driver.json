@@ -4,17 +4,17 @@
   "statisticId": "constructor_starts_with_same_driver",
   "metricId": "constructorStartsWithSameDriver",
   "status": "partial",
-  "cutoff": "2026-11-29",
+  "cutoff": "2026-12-06",
   "completeness": {
     "current": {
       "resultRowCount": 1866,
-      "knownClassificationRowCount": 26374,
+      "knownClassificationRowCount": 26396,
       "unknownStartRowCount": 11
     },
     "target": {
       "seasonCount": 77,
-      "raceCount": 1171,
-      "classificationRowCount": 26385
+      "raceCount": 1172,
+      "classificationRowCount": 26407
     }
   },
   "rowCount": 1866,
@@ -30,7 +30,7 @@
     {
       "entityId": "constructor:red-bull:8307f488a798",
       "entityName": "Red Bull",
-      "value": 232,
+      "value": 233,
       "groupId": "driver:max-verstappen:1f6847211200",
       "groupLabel": "Max Verstappen",
       "rank": 2
@@ -46,7 +46,7 @@
     {
       "entityId": "constructor:mclaren:f3759103103f",
       "entityName": "McLaren",
-      "value": 173,
+      "value": 174,
       "groupId": "driver:norris:5581145e4767",
       "groupLabel": "Lando Norris",
       "rank": 4
@@ -54,7 +54,7 @@
     {
       "entityId": "constructor:ferrari:d5aa0140c09c",
       "entityName": "Ferrari",
-      "value": 172,
+      "value": 173,
       "groupId": "driver:leclerc:80a0e9f8790b",
       "groupLabel": "Charles Leclerc",
       "rank": 5
@@ -110,7 +110,7 @@
     {
       "entityId": "constructor:aston-martin:ebcdcb86f97f",
       "entityName": "Aston Martin",
-      "value": 133,
+      "value": 134,
       "groupId": "driver:stroll:ab76996efc92",
       "groupLabel": "Lance Stroll",
       "rank": 12
@@ -150,7 +150,7 @@
     {
       "entityId": "constructor:mercedes:81ae28b14607",
       "entityName": "Mercedes",
-      "value": 115,
+      "value": 116,
       "groupId": "driver:russell:0de59c03b0db",
       "groupLabel": "George Russell",
       "rank": 17
@@ -164,20 +164,20 @@
       "rank": 18
     },
     {
+      "entityId": "constructor:williams:4164dc156cb6",
+      "entityName": "Williams",
+      "value": 111,
+      "groupId": "driver:albon:20ec6817f0c4",
+      "groupLabel": "Alexander Albon",
+      "rank": 19
+    },
+    {
       "entityId": "constructor:mclaren:f3759103103f",
       "entityName": "McLaren",
       "value": 110,
       "groupId": "driver:hamilton:528ad2ac33fa",
       "groupLabel": "Lewis Hamilton",
-      "rank": 19
-    },
-    {
-      "entityId": "constructor:williams:4164dc156cb6",
-      "entityName": "Williams",
-      "value": 110,
-      "groupId": "driver:albon:20ec6817f0c4",
-      "groupLabel": "Alexander Albon",
-      "rank": 19
+      "rank": 20
     },
     {
       "entityId": "constructor:mclaren:f3759103103f",
@@ -302,10 +302,18 @@
     {
       "entityId": "constructor:aston-martin:ebcdcb86f97f",
       "entityName": "Aston Martin",
-      "value": 92,
+      "value": 93,
       "groupId": "driver:alonso:04d69c1d187a",
       "groupLabel": "Fernando Alonso",
       "rank": 36
+    },
+    {
+      "entityId": "constructor:alpine:1e11dc0788a1",
+      "entityName": "Alpine F1 Team",
+      "value": 92,
+      "groupId": "driver:gasly:0fca70394caf",
+      "groupLabel": "Pierre Gasly",
+      "rank": 37
     },
     {
       "entityId": "constructor:force-india:9c386edd65d7",
@@ -313,15 +321,15 @@
       "value": 92,
       "groupId": "driver:sutil:46c5d0e2becf",
       "groupLabel": "Adrian Sutil",
-      "rank": 36
+      "rank": 37
     },
     {
-      "entityId": "constructor:alpine:1e11dc0788a1",
-      "entityName": "Alpine F1 Team",
+      "entityId": "constructor:mclaren:f3759103103f",
+      "entityName": "McLaren",
       "value": 91,
-      "groupId": "driver:gasly:0fca70394caf",
-      "groupLabel": "Pierre Gasly",
-      "rank": 38
+      "groupId": "driver:piastri:45bbf3cf700f",
+      "groupLabel": "Oscar Piastri",
+      "rank": 39
     },
     {
       "entityId": "constructor:toyota:0942282f2145",
@@ -329,7 +337,7 @@
       "value": 91,
       "groupId": "driver:trulli:26a562aa7942",
       "groupLabel": "Jarno Trulli",
-      "rank": 38
+      "rank": 39
     },
     {
       "entityId": "constructor:team-lotus:85b2937902bf",
@@ -337,15 +345,7 @@
       "value": 90,
       "groupId": "driver:angelis:e8033183b98b",
       "groupLabel": "Elio de Angelis",
-      "rank": 40
-    },
-    {
-      "entityId": "constructor:mclaren:f3759103103f",
-      "entityName": "McLaren",
-      "value": 90,
-      "groupId": "driver:piastri:45bbf3cf700f",
-      "groupLabel": "Oscar Piastri",
-      "rank": 40
+      "rank": 41
     },
     {
       "entityId": "constructor:red-bull:8307f488a798",
@@ -353,7 +353,7 @@
       "value": 90,
       "groupId": "driver:perez:03c631191055",
       "groupLabel": "Sergio Pérez",
-      "rank": 40
+      "rank": 41
     },
     {
       "entityId": "constructor:alpine:1e11dc0788a1",
@@ -972,6 +972,14 @@
       "rank": 119
     },
     {
+      "entityId": "constructor:haas:6657555dbb08",
+      "entityName": "Haas F1 Team",
+      "value": 49,
+      "groupId": "driver:bearman:77f13409c49b",
+      "groupLabel": "Oliver Bearman",
+      "rank": 119
+    },
+    {
       "entityId": "constructor:jaguar:bbdae309829c",
       "entityName": "Jaguar",
       "value": 49,
@@ -1036,20 +1044,20 @@
       "rank": 119
     },
     {
-      "entityId": "constructor:haas:6657555dbb08",
-      "entityName": "Haas F1 Team",
-      "value": 48,
-      "groupId": "driver:bearman:77f13409c49b",
-      "groupLabel": "Oliver Bearman",
-      "rank": 128
-    },
-    {
       "entityId": "constructor:mclaren:f3759103103f",
       "entityName": "McLaren",
       "value": 48,
       "groupId": "driver:berger:721f3dbb508a",
       "groupLabel": "Gerhard Berger",
-      "rank": 128
+      "rank": 129
+    },
+    {
+      "entityId": "constructor:rb:34926e4c6434",
+      "entityName": "RB F1 Team",
+      "value": 48,
+      "groupId": "driver:lawson:a9641b5ad41f",
+      "groupLabel": "Liam Lawson",
+      "rank": 129
     },
     {
       "entityId": "constructor:renault:59785f4b9a1f",
@@ -1057,7 +1065,7 @@
       "value": 48,
       "groupId": "driver:trulli:26a562aa7942",
       "groupLabel": "Jarno Trulli",
-      "rank": 128
+      "rank": 129
     },
     {
       "entityId": "constructor:arrows:ec6b79b82d1f",
@@ -1065,7 +1073,7 @@
       "value": 47,
       "groupId": "driver:warwick:6b539e5f2748",
       "groupLabel": "Derek Warwick",
-      "rank": 131
+      "rank": 132
     },
     {
       "entityId": "constructor:arrows:ec6b79b82d1f",
@@ -1073,7 +1081,15 @@
       "value": 47,
       "groupId": "driver:surer:673b65a9e0fe",
       "groupLabel": "Marc Surer",
-      "rank": 131
+      "rank": 132
+    },
+    {
+      "entityId": "constructor:ferrari:d5aa0140c09c",
+      "entityName": "Ferrari",
+      "value": 47,
+      "groupId": "driver:hamilton:528ad2ac33fa",
+      "groupLabel": "Lewis Hamilton",
+      "rank": 132
     },
     {
       "entityId": "constructor:march:373ae2f4adda",
@@ -1081,15 +1097,15 @@
       "value": 47,
       "groupId": "driver:peterson:112af39f0326",
       "groupLabel": "Ronnie Peterson",
-      "rank": 131
+      "rank": 132
     },
     {
-      "entityId": "constructor:rb:34926e4c6434",
-      "entityName": "RB F1 Team",
+      "entityId": "constructor:mercedes:81ae28b14607",
+      "entityName": "Mercedes",
       "value": 47,
-      "groupId": "driver:lawson:a9641b5ad41f",
-      "groupLabel": "Liam Lawson",
-      "rank": 131
+      "groupId": "driver:antonelli:0ab4d82d3440",
+      "groupLabel": "Kimi Antonelli",
+      "rank": 132
     },
     {
       "entityId": "constructor:arrows:ec6b79b82d1f",
@@ -1097,7 +1113,7 @@
       "value": 46,
       "groupId": "driver:cheever:a06f9c80c4f3",
       "groupLabel": "Eddie Cheever",
-      "rank": 135
+      "rank": 137
     },
     {
       "entityId": "constructor:benetton:58d42bf86808",
@@ -1105,7 +1121,7 @@
       "value": 46,
       "groupId": "driver:nannini:93cbec78c64b",
       "groupLabel": "Alessandro Nannini",
-      "rank": 135
+      "rank": 137
     },
     {
       "entityId": "constructor:benetton:58d42bf86808",
@@ -1113,15 +1129,7 @@
       "value": 46,
       "groupId": "driver:berger:721f3dbb508a",
       "groupLabel": "Gerhard Berger",
-      "rank": 135
-    },
-    {
-      "entityId": "constructor:ferrari:d5aa0140c09c",
-      "entityName": "Ferrari",
-      "value": 46,
-      "groupId": "driver:hamilton:528ad2ac33fa",
-      "groupLabel": "Lewis Hamilton",
-      "rank": 135
+      "rank": 137
     },
     {
       "entityId": "constructor:haas:6657555dbb08",
@@ -1129,7 +1137,7 @@
       "value": 46,
       "groupId": "driver:hulkenberg:2b1121e9241c",
       "groupLabel": "Nico Hülkenberg",
-      "rank": 135
+      "rank": 137
     },
     {
       "entityId": "constructor:team-lotus:85b2937902bf",
@@ -1137,7 +1145,7 @@
       "value": 46,
       "groupId": "driver:senna:97c74c7d172e",
       "groupLabel": "Ayrton Senna",
-      "rank": 135
+      "rank": 137
     },
     {
       "entityId": "constructor:march:373ae2f4adda",
@@ -1145,15 +1153,7 @@
       "value": 46,
       "groupId": "driver:capelli:89a05e194274",
       "groupLabel": "Ivan Capelli",
-      "rank": 135
-    },
-    {
-      "entityId": "constructor:mercedes:81ae28b14607",
-      "entityName": "Mercedes",
-      "value": 46,
-      "groupId": "driver:antonelli:0ab4d82d3440",
-      "groupLabel": "Kimi Antonelli",
-      "rank": 135
+      "rank": 137
     },
     {
       "entityId": "constructor:renault:59785f4b9a1f",
@@ -1161,7 +1161,7 @@
       "value": 46,
       "groupId": "driver:prost:70f24972bd43",
       "groupLabel": "Alain Prost",
-      "rank": 135
+      "rank": 137
     },
     {
       "entityId": "constructor:toro-rosso:82757d971dd3",
@@ -1169,7 +1169,7 @@
       "value": 46,
       "groupId": "driver:alguersuari:6ee313a2e87e",
       "groupLabel": "Jaime Alguersuari",
-      "rank": 135
+      "rank": 137
     },
     {
       "entityId": "constructor:tyrrell:4668e3d16dc0",
@@ -1177,7 +1177,15 @@
       "value": 46,
       "groupId": "driver:alboreto:2d39fb3c5621",
       "groupLabel": "Michele Alboreto",
-      "rank": 135
+      "rank": 137
+    },
+    {
+      "entityId": "constructor:williams:4164dc156cb6",
+      "entityName": "Williams",
+      "value": 46,
+      "groupId": "driver:sainz:f4f0414a0a12",
+      "groupLabel": "Carlos Sainz",
+      "rank": 137
     },
     {
       "entityId": "constructor:osella:22f0301e1459",
@@ -1185,7 +1193,7 @@
       "value": 45,
       "groupId": "driver:ghinzani:299259c20157",
       "groupLabel": "Piercarlo Ghinzani",
-      "rank": 146
+      "rank": 147
     },
     {
       "entityId": "constructor:renault:59785f4b9a1f",
@@ -1193,7 +1201,7 @@
       "value": 45,
       "groupId": "driver:jabouille:1481bda9b6cd",
       "groupLabel": "Jean-Pierre Jabouille",
-      "rank": 146
+      "rank": 147
     },
     {
       "entityId": "constructor:tyrrell:4668e3d16dc0",
@@ -1201,15 +1209,7 @@
       "value": 45,
       "groupId": "driver:scheckter:c14e9982ba2e",
       "groupLabel": "Jody Scheckter",
-      "rank": 146
-    },
-    {
-      "entityId": "constructor:williams:4164dc156cb6",
-      "entityName": "Williams",
-      "value": 45,
-      "groupId": "driver:sainz:f4f0414a0a12",
-      "groupLabel": "Carlos Sainz",
-      "rank": 146
+      "rank": 147
     },
     {
       "entityId": "constructor:alfa:f3891f4c8109",
@@ -1372,6 +1372,14 @@
       "rank": 164
     },
     {
+      "entityId": "constructor:alpine:1e11dc0788a1",
+      "entityName": "Alpine F1 Team",
+      "value": 40,
+      "groupId": "driver:colapinto:b0daf67dc8e6",
+      "groupLabel": "Franco Colapinto",
+      "rank": 170
+    },
+    {
       "entityId": "constructor:brm:88ba4655b32a",
       "entityName": "BRM",
       "value": 40,
@@ -1393,15 +1401,7 @@
       "value": 39,
       "groupId": "driver:manfred-winkelhock:3cbb273aea42",
       "groupLabel": "Manfred Winkelhock",
-      "rank": 172
-    },
-    {
-      "entityId": "constructor:alpine:1e11dc0788a1",
-      "entityName": "Alpine F1 Team",
-      "value": 39,
-      "groupId": "driver:colapinto:b0daf67dc8e6",
-      "groupLabel": "Franco Colapinto",
-      "rank": 172
+      "rank": 173
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -1409,7 +1409,7 @@
       "value": 39,
       "groupId": "driver:pace:f2913e9cfb72",
       "groupLabel": "Carlos Pace",
-      "rank": 172
+      "rank": 173
     },
     {
       "entityId": "constructor:prost:bfc6df314a1a",
@@ -1417,7 +1417,7 @@
       "value": 39,
       "groupId": "driver:trulli:26a562aa7942",
       "groupLabel": "Jarno Trulli",
-      "rank": 172
+      "rank": 173
     },
     {
       "entityId": "constructor:sauber:c2cbad1133cf",
@@ -1425,7 +1425,7 @@
       "value": 39,
       "groupId": "driver:nasr:1520f358d64e",
       "groupLabel": "Felipe Nasr",
-      "rank": 172
+      "rank": 173
     },
     {
       "entityId": "constructor:super-aguri:e4806191f308",
@@ -1433,7 +1433,7 @@
       "value": 39,
       "groupId": "driver:sato:1e3f20b0ae9f",
       "groupLabel": "Takuma Sato",
-      "rank": 172
+      "rank": 173
     },
     {
       "entityId": "constructor:toro-rosso:82757d971dd3",
@@ -1441,7 +1441,7 @@
       "value": 39,
       "groupId": "driver:ricciardo:677e1f07679b",
       "groupLabel": "Daniel Ricciardo",
-      "rank": 172
+      "rank": 173
     },
     {
       "entityId": "constructor:tyrrell:4668e3d16dc0",
@@ -1449,7 +1449,7 @@
       "value": 39,
       "groupId": "driver:stewart:f46f493c7dd0",
       "groupLabel": "Jackie Stewart",
-      "rank": 172
+      "rank": 173
     },
     {
       "entityId": "constructor:williams:4164dc156cb6",
@@ -1457,7 +1457,7 @@
       "value": 39,
       "groupId": "driver:laffite:36bfb487a39b",
       "groupLabel": "Jacques Laffite",
-      "rank": 172
+      "rank": 173
     },
     {
       "entityId": "constructor:renault:59785f4b9a1f",
@@ -2716,6 +2716,14 @@
       "rank": 336
     },
     {
+      "entityId": "constructor:cadillac:e6be4349c279",
+      "entityName": "Cadillac F1 Team",
+      "value": 23,
+      "groupId": "driver:perez:03c631191055",
+      "groupLabel": "Sergio Pérez",
+      "rank": 336
+    },
+    {
       "entityId": "constructor:mclaren:f3759103103f",
       "entityName": "McLaren",
       "value": 23,
@@ -2748,12 +2756,28 @@
       "rank": 336
     },
     {
+      "entityId": "constructor:audi:c53ccfbe90a3",
+      "entityName": "Audi",
+      "value": 22,
+      "groupId": "driver:bortoleto:4d5babd4495f",
+      "groupLabel": "Gabriel Bortoleto",
+      "rank": 343
+    },
+    {
+      "entityId": "constructor:audi:c53ccfbe90a3",
+      "entityName": "Audi",
+      "value": 22,
+      "groupId": "driver:hulkenberg:2b1121e9241c",
+      "groupLabel": "Nico Hülkenberg",
+      "rank": 343
+    },
+    {
       "entityId": "constructor:cadillac:e6be4349c279",
       "entityName": "Cadillac F1 Team",
       "value": 22,
-      "groupId": "driver:perez:03c631191055",
-      "groupLabel": "Sergio Pérez",
-      "rank": 342
+      "groupId": "driver:bottas:cf1711492eee",
+      "groupLabel": "Valtteri Bottas",
+      "rank": 343
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -2761,7 +2785,7 @@
       "value": 22,
       "groupId": "driver:salvadori:4d60a7acf3d2",
       "groupLabel": "Roy Salvadori",
-      "rank": 342
+      "rank": 343
     },
     {
       "entityId": "constructor:ferrari:d5aa0140c09c",
@@ -2769,7 +2793,7 @@
       "value": 22,
       "groupId": "driver:farina:edc963649157",
       "groupLabel": "Nino Farina",
-      "rank": 342
+      "rank": 343
     },
     {
       "entityId": "constructor:ligier:08b25bed58af",
@@ -2777,7 +2801,15 @@
       "value": 22,
       "groupId": "driver:alliot:23d3d78d6458",
       "groupLabel": "Philippe Alliot",
-      "rank": 342
+      "rank": 343
+    },
+    {
+      "entityId": "constructor:rb:34926e4c6434",
+      "entityName": "RB F1 Team",
+      "value": 22,
+      "groupId": "driver:arvid-lindblad:0994b6f3b22f",
+      "groupLabel": "Arvid Lindblad",
+      "rank": 343
     },
     {
       "entityId": "constructor:red-bull:8307f488a798",
@@ -2785,7 +2817,7 @@
       "value": 22,
       "groupId": "driver:tsunoda:d77287c8b9c8",
       "groupLabel": "Yuki Tsunoda",
-      "rank": 342
+      "rank": 343
     },
     {
       "entityId": "constructor:surtees:d1809eed4c34",
@@ -2793,7 +2825,7 @@
       "value": 22,
       "groupId": "driver:pace:f2913e9cfb72",
       "groupLabel": "Carlos Pace",
-      "rank": 342
+      "rank": 343
     },
     {
       "entityId": "constructor:zakspeed:e6ac5f260ff0",
@@ -2801,23 +2833,7 @@
       "value": 22,
       "groupId": "driver:palmer:7e8ec9b76782",
       "groupLabel": "Jonathan Palmer",
-      "rank": 342
-    },
-    {
-      "entityId": "constructor:audi:c53ccfbe90a3",
-      "entityName": "Audi",
-      "value": 21,
-      "groupId": "driver:bortoleto:4d5babd4495f",
-      "groupLabel": "Gabriel Bortoleto",
-      "rank": 349
-    },
-    {
-      "entityId": "constructor:audi:c53ccfbe90a3",
-      "entityName": "Audi",
-      "value": 21,
-      "groupId": "driver:hulkenberg:2b1121e9241c",
-      "groupLabel": "Nico Hülkenberg",
-      "rank": 349
+      "rank": 343
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -2825,15 +2841,7 @@
       "value": 21,
       "groupId": "driver:rebaque:64ddd52a6256",
       "groupLabel": "Hector Rebaque",
-      "rank": 349
-    },
-    {
-      "entityId": "constructor:cadillac:e6be4349c279",
-      "entityName": "Cadillac F1 Team",
-      "value": 21,
-      "groupId": "driver:bottas:cf1711492eee",
-      "groupLabel": "Valtteri Bottas",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:ferrari:d5aa0140c09c",
@@ -2841,7 +2849,7 @@
       "value": 21,
       "groupId": "driver:villoresi:f59ed3868399",
       "groupLabel": "Luigi Villoresi",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:ferrari:d5aa0140c09c",
@@ -2849,7 +2857,7 @@
       "value": 21,
       "groupId": "driver:tambay:da914d6b903c",
       "groupLabel": "Patrick Tambay",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:haas:6657555dbb08",
@@ -2857,7 +2865,7 @@
       "value": 21,
       "groupId": "driver:gutierrez:8297f3d8d107",
       "groupLabel": "Esteban Gutiérrez",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:haas:6657555dbb08",
@@ -2865,7 +2873,7 @@
       "value": 21,
       "groupId": "driver:mazepin:a352adb1af4e",
       "groupLabel": "Nikita Mazepin",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:honda:334b9dc89428",
@@ -2873,7 +2881,7 @@
       "value": 21,
       "groupId": "driver:surtees:5519e1946624",
       "groupLabel": "John Surtees",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:team-lotus:85b2937902bf",
@@ -2881,7 +2889,7 @@
       "value": 21,
       "groupId": "driver:zanardi:7cbac3f21442",
       "groupLabel": "Alessandro Zanardi",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:manor:4a5ca3cbc191",
@@ -2889,7 +2897,7 @@
       "value": 21,
       "groupId": "driver:wehrlein:9903028938e8",
       "groupLabel": "Pascal Wehrlein",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -2897,7 +2905,7 @@
       "value": 21,
       "groupId": "driver:fangio:56835a0b6237",
       "groupLabel": "Juan Manuel Fangio",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:matra:b2bca39208a5",
@@ -2905,7 +2913,7 @@
       "value": 21,
       "groupId": "driver:amon:a418aa49b3fe",
       "groupLabel": "Chris Amon",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:matra:b2bca39208a5",
@@ -2913,15 +2921,7 @@
       "value": 21,
       "groupId": "driver:stewart:f46f493c7dd0",
       "groupLabel": "Jackie Stewart",
-      "rank": 349
-    },
-    {
-      "entityId": "constructor:rb:34926e4c6434",
-      "entityName": "RB F1 Team",
-      "value": 21,
-      "groupId": "driver:arvid-lindblad:0994b6f3b22f",
-      "groupLabel": "Arvid Lindblad",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:red-bull:8307f488a798",
@@ -2929,7 +2929,7 @@
       "value": 21,
       "groupId": "driver:kvyat:65939d80c4ba",
       "groupLabel": "Daniil Kvyat",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:renault:59785f4b9a1f",
@@ -2937,7 +2937,7 @@
       "value": 21,
       "groupId": "driver:kevin-magnussen:10cdaad4587a",
       "groupLabel": "Kevin Magnussen",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:sauber:c2cbad1133cf",
@@ -2945,7 +2945,7 @@
       "value": 21,
       "groupId": "driver:leclerc:80a0e9f8790b",
       "groupLabel": "Charles Leclerc",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:super-aguri:e4806191f308",
@@ -2953,7 +2953,7 @@
       "value": 21,
       "groupId": "driver:davidson:979fc289dccf",
       "groupLabel": "Anthony Davidson",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:williams:4164dc156cb6",
@@ -2961,7 +2961,7 @@
       "value": 21,
       "groupId": "driver:kubica:54803f2070f9",
       "groupLabel": "Robert Kubica",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:williams:4164dc156cb6",
@@ -2969,7 +2969,7 @@
       "value": 21,
       "groupId": "driver:sirotkin:6ca825086f8c",
       "groupLabel": "Sergey Sirotkin",
-      "rank": 349
+      "rank": 353
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -3044,6 +3044,14 @@
       "rank": 370
     },
     {
+      "entityId": "constructor:red-bull:8307f488a798",
+      "entityName": "Red Bull",
+      "value": 20,
+      "groupId": "driver:hadjar:1f8ff5eef91d",
+      "groupLabel": "Isack Hadjar",
+      "rank": 370
+    },
+    {
       "entityId": "constructor:toleman:05f1f04db16b",
       "entityName": "Toleman",
       "value": 20,
@@ -3073,7 +3081,7 @@
       "value": 19,
       "groupId": "driver:ganley:f5a142541732",
       "groupLabel": "Howden Ganley",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:caterham:2886462cd6c9",
@@ -3081,7 +3089,7 @@
       "value": 19,
       "groupId": "driver:pic:e901d296737a",
       "groupLabel": "Charles Pic",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:caterham:2886462cd6c9",
@@ -3089,7 +3097,7 @@
       "value": 19,
       "groupId": "driver:garde:1e1913e2feb9",
       "groupLabel": "Giedo van der Garde",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:caterham:2886462cd6c9",
@@ -3097,7 +3105,7 @@
       "value": 19,
       "groupId": "driver:petrov:b58240b3d861",
       "groupLabel": "Vitaly Petrov",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -3105,7 +3113,7 @@
       "value": 19,
       "groupId": "driver:maggs:7e92bbb70e97",
       "groupLabel": "Tony Maggs",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:ensign:f4700db0d092",
@@ -3113,7 +3121,7 @@
       "value": 19,
       "groupId": "driver:regazzoni:8dabb0375829",
       "groupLabel": "Clay Regazzoni",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:ferrari:d5aa0140c09c",
@@ -3121,7 +3129,7 @@
       "value": 19,
       "groupId": "driver:trintignant:aaf24838e239",
       "groupLabel": "Maurice Trintignant",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:hrt:8f7328498587",
@@ -3129,7 +3137,7 @@
       "value": 19,
       "groupId": "driver:rosa:5c5a373dd0bb",
       "groupLabel": "Pedro de la Rosa",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:jordan:ef58acfe8635",
@@ -3137,7 +3145,7 @@
       "value": 19,
       "groupId": "driver:karthikeyan:916b659ab7bc",
       "groupLabel": "Narain Karthikeyan",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:jordan:ef58acfe8635",
@@ -3145,7 +3153,7 @@
       "value": 19,
       "groupId": "driver:monteiro:30bc8ae61e96",
       "groupLabel": "Tiago Monteiro",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:team-lotus:85b2937902bf",
@@ -3153,7 +3161,7 @@
       "value": 19,
       "groupId": "driver:rindt:46dabdd8ff6b",
       "groupLabel": "Jochen Rindt",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:march:373ae2f4adda",
@@ -3161,7 +3169,7 @@
       "value": 19,
       "groupId": "driver:pescarolo:cf6657843db1",
       "groupLabel": "Henri Pescarolo",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:marussia:f4190831348c",
@@ -3169,7 +3177,7 @@
       "value": 19,
       "groupId": "driver:glock:55cf369e2b70",
       "groupLabel": "Timo Glock",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -3177,7 +3185,7 @@
       "value": 19,
       "groupId": "driver:graffenried:926a31f36e87",
       "groupLabel": "Toulo de Graffenried",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:mclaren:f3759103103f",
@@ -3185,7 +3193,7 @@
       "value": 19,
       "groupId": "driver:kevin-magnussen:10cdaad4587a",
       "groupLabel": "Kevin Magnussen",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:mclaren:f3759103103f",
@@ -3193,7 +3201,7 @@
       "value": 19,
       "groupId": "driver:perez:03c631191055",
       "groupLabel": "Sergio Pérez",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:minardi:9db1254527e2",
@@ -3201,7 +3209,7 @@
       "value": 19,
       "groupId": "driver:albers:257d3e48b3e1",
       "groupLabel": "Christijan Albers",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:osella:22f0301e1459",
@@ -3209,15 +3217,7 @@
       "value": 19,
       "groupId": "driver:larini:215a8f59acc6",
       "groupLabel": "Nicola Larini",
-      "rank": 382
-    },
-    {
-      "entityId": "constructor:red-bull:8307f488a798",
-      "entityName": "Red Bull",
-      "value": 19,
-      "groupId": "driver:hadjar:1f8ff5eef91d",
-      "groupLabel": "Isack Hadjar",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:renault:59785f4b9a1f",
@@ -3225,7 +3225,7 @@
       "value": 19,
       "groupId": "driver:kubica:54803f2070f9",
       "groupLabel": "Robert Kubica",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:sauber:c2cbad1133cf",
@@ -3233,7 +3233,7 @@
       "value": 19,
       "groupId": "driver:sutil:46c5d0e2becf",
       "groupLabel": "Adrian Sutil",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:sauber:c2cbad1133cf",
@@ -3241,7 +3241,7 @@
       "value": 19,
       "groupId": "driver:villeneuve:5349509be1a5",
       "groupLabel": "Jacques Villeneuve",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:surtees:d1809eed4c34",
@@ -3249,7 +3249,7 @@
       "value": 19,
       "groupId": "driver:surtees:5519e1946624",
       "groupLabel": "John Surtees",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:virgin:52d372e9edf4",
@@ -3257,7 +3257,7 @@
       "value": 19,
       "groupId": "driver:ambrosio:f4bfa2843766",
       "groupLabel": "Jérôme d'Ambrosio",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:williams:4164dc156cb6",
@@ -3265,7 +3265,7 @@
       "value": 19,
       "groupId": "driver:hulkenberg:2b1121e9241c",
       "groupLabel": "Nico Hülkenberg",
-      "rank": 382
+      "rank": 383
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -7580,6 +7580,14 @@
       "rank": 919
     },
     {
+      "entityId": "constructor:haas:6657555dbb08",
+      "entityName": "Haas F1 Team",
+      "value": 4,
+      "groupId": "driver:rafael-camara:653000fe0f84",
+      "groupLabel": "Rafael Câmara",
+      "rank": 919
+    },
+    {
       "entityId": "constructor:hesketh:b24c2bcc04de",
       "entityName": "Hesketh",
       "value": 4,
@@ -7993,7 +8001,7 @@
       "value": 3,
       "groupId": "driver:hans-stuck:50e1a5eafee1",
       "groupLabel": "Hans von Stuck",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ats:448bdb7ac78c",
@@ -8001,7 +8009,7 @@
       "value": 3,
       "groupId": "driver:jarier:fbd7f044b94b",
       "groupLabel": "Jean-Pierre Jarier",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:alfa:f3891f4c8109",
@@ -8009,7 +8017,7 @@
       "value": 3,
       "groupId": "driver:graffenried:926a31f36e87",
       "groupLabel": "Toulo de Graffenried",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:bar:55515af883f6",
@@ -8017,7 +8025,7 @@
       "value": 3,
       "groupId": "driver:salo:781a02b584f4",
       "groupLabel": "Mika Salo",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:brm:88ba4655b32a",
@@ -8025,7 +8033,7 @@
       "value": 3,
       "groupId": "driver:bandini:7f67fa49cbac",
       "groupLabel": "Lorenzo Bandini",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:brm:88ba4655b32a",
@@ -8033,7 +8041,7 @@
       "value": 3,
       "groupId": "driver:maggs:7e92bbb70e97",
       "groupLabel": "Tony Maggs",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -8041,7 +8049,7 @@
       "value": 3,
       "groupId": "driver:corrado-fabi:2b5c49007966",
       "groupLabel": "Corrado Fabi",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -8049,7 +8057,7 @@
       "value": 3,
       "groupId": "driver:charlton:b320c204c3c5",
       "groupLabel": "Dave Charlton",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -8057,7 +8065,7 @@
       "value": 3,
       "groupId": "driver:hesnault:c7b7e5bb8a27",
       "groupLabel": "François Hesnault",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -8065,7 +8073,7 @@
       "value": 3,
       "groupId": "driver:ahrens:9352a39503ef",
       "groupLabel": "Kurt Ahrens",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -8073,7 +8081,7 @@
       "value": 3,
       "groupId": "driver:perkins:6fe01e5de9f2",
       "groupLabel": "Larry Perkins",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -8081,7 +8089,7 @@
       "value": 3,
       "groupId": "driver:kessel:88d749fee35f",
       "groupLabel": "Loris Kessel",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:brabham:0f52aed0736c",
@@ -8089,7 +8097,7 @@
       "value": 3,
       "groupId": "driver:robarts:ce142bd72623",
       "groupLabel": "Richard Robarts",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:connaught:c79f99183be6",
@@ -8097,7 +8105,7 @@
       "value": 3,
       "groupId": "driver:bira:a4f3f13ea879",
       "groupLabel": "Prince Bira",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -8105,7 +8113,7 @@
       "value": 3,
       "groupId": "driver:collomb:d60914592421",
       "groupLabel": "Bernard Collomb",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -8113,7 +8121,7 @@
       "value": 3,
       "groupId": "driver:naylor:b8f85fe0b227",
       "groupLabel": "Brian Naylor",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -8121,7 +8129,7 @@
       "value": 3,
       "groupId": "driver:redman:f4ca36aef59b",
       "groupLabel": "Brian Redman",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -8129,7 +8137,7 @@
       "value": 3,
       "groupId": "driver:munaron:529dbd1154ab",
       "groupLabel": "Gino Munaron",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -8137,7 +8145,7 @@
       "value": 3,
       "groupId": "driver:schell:389113d52afd",
       "groupLabel": "Harry Schell",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -8145,7 +8153,7 @@
       "value": 3,
       "groupId": "driver:scarfiotti:62e48ae1a222",
       "groupLabel": "Ludovico Scarfiotti",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -8153,7 +8161,7 @@
       "value": 3,
       "groupId": "driver:cabral:c1e0cfc0ef6f",
       "groupLabel": "Mário de Araújo Cabral",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:cooper:9771c8f26d98",
@@ -8161,7 +8169,7 @@
       "value": 3,
       "groupId": "driver:seidel:fb891518bae0",
       "groupLabel": "Wolfgang Seidel",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:deidt:696f32f6b418",
@@ -8169,7 +8177,7 @@
       "value": 3,
       "groupId": "driver:bettenhausen:63acf7dcd43a",
       "groupLabel": "Tony Bettenhausen",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:era:82b7cd459835",
@@ -8177,7 +8185,7 @@
       "value": 3,
       "groupId": "driver:gerard:b9cb8d27207b",
       "groupLabel": "Bob Gerard",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:era:82b7cd459835",
@@ -8185,7 +8193,7 @@
       "value": 3,
       "groupId": "driver:harrison:8564d77f5b33",
       "groupLabel": "Cuth Harrison",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:era:82b7cd459835",
@@ -8193,7 +8201,7 @@
       "value": 3,
       "groupId": "driver:moss:74efba0d63c1",
       "groupLabel": "Stirling Moss",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:eagle:9bebadf8653f",
@@ -8201,7 +8209,7 @@
       "value": 3,
       "groupId": "driver:mclaren:fad4f75a1c8e",
       "groupLabel": "Bruce McLaren",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:hill:2803491dece6",
@@ -8209,7 +8217,7 @@
       "value": 3,
       "groupId": "driver:stommelen:36b33d9fd289",
       "groupLabel": "Rolf Stommelen",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ensign:f4700db0d092",
@@ -8217,7 +8225,7 @@
       "value": 3,
       "groupId": "driver:lennep:b02a32017104",
       "groupLabel": "Gijs van Lennep",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ensign:f4700db0d092",
@@ -8225,7 +8233,7 @@
       "value": 3,
       "groupId": "driver:lammers:91452ecad93c",
       "groupLabel": "Jan Lammers",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ensign:f4700db0d092",
@@ -8233,7 +8241,7 @@
       "value": 3,
       "groupId": "driver:wunderink:5ff00d65f27e",
       "groupLabel": "Roelof Wunderink",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:epperly:aafa0ffb5fed",
@@ -8241,7 +8249,7 @@
       "value": 3,
       "groupId": "driver:rathmann:5dd609a66a0d",
       "groupLabel": "Jim Rathmann",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:epperly:aafa0ffb5fed",
@@ -8249,7 +8257,7 @@
       "value": 3,
       "groupId": "driver:bryan:4eb09601387b",
       "groupLabel": "Jimmy Bryan",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:eurobrun:352ec89bdb28",
@@ -8257,7 +8265,7 @@
       "value": 3,
       "groupId": "driver:moreno:0f9812889ee3",
       "groupLabel": "Roberto Moreno",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ferrari:d5aa0140c09c",
@@ -8265,7 +8273,7 @@
       "value": 3,
       "groupId": "driver:behra:ad2c71791765",
       "groupLabel": "Jean Behra",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ferrari:d5aa0140c09c",
@@ -8273,7 +8281,7 @@
       "value": 3,
       "groupId": "driver:frere:a752b5aad887",
       "groupLabel": "Paul Frère",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ferrari:d5aa0140c09c",
@@ -8281,7 +8289,7 @@
       "value": 3,
       "groupId": "driver:carini:4239409b6c6c",
       "groupLabel": "Piero Carini",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:fittipaldi:c2af5fcecf98",
@@ -8289,7 +8297,7 @@
       "value": 3,
       "groupId": "driver:ingo-hoffman:efc6a0351d9a",
       "groupLabel": "Ingo Hoffman",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:fittipaldi:c2af5fcecf98",
@@ -8297,7 +8305,7 @@
       "value": 3,
       "groupId": "driver:hoffmann:a049e57f4ac0",
       "groupLabel": "Ingo Hoffmann",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:fondmetal:5e3f7fb154d6",
@@ -8305,7 +8313,7 @@
       "value": 3,
       "groupId": "driver:chiesa:f31c49f962ac",
       "groupLabel": "Andrea Chiesa",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:fondmetal:5e3f7fb154d6",
@@ -8313,7 +8321,7 @@
       "value": 3,
       "groupId": "driver:poele:b14ff43ff751",
       "groupLabel": "Eric van de Poele",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:frazer-nash:b77a8b5fa438",
@@ -8321,7 +8329,7 @@
       "value": 3,
       "groupId": "driver:wharton:3bde480856c8",
       "groupLabel": "Ken Wharton",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:gordini:fdcbc8e4367d",
@@ -8329,7 +8337,7 @@
       "value": 3,
       "groupId": "driver:wacker:84ea0e3e3c52",
       "groupLabel": "Fred Wacker",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:gordini:fdcbc8e4367d",
@@ -8337,7 +8345,7 @@
       "value": 3,
       "groupId": "driver:frere:a752b5aad887",
       "groupLabel": "Paul Frère",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:gordini:fdcbc8e4367d",
@@ -8345,7 +8353,7 @@
       "value": 3,
       "groupId": "driver:mieres:99cf1a2d3017",
       "groupLabel": "Roberto Mieres",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:hrt:8f7328498587",
@@ -8353,7 +8361,7 @@
       "value": 3,
       "groupId": "driver:klien:431a0a4f125a",
       "groupLabel": "Christian Klien",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:hwm:1ecbc0979a65",
@@ -8361,7 +8369,7 @@
       "value": 3,
       "groupId": "driver:duncan-hamilton:456278d5e01d",
       "groupLabel": "Duncan Hamilton",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:hwm:1ecbc0979a65",
@@ -8369,7 +8377,7 @@
       "value": 3,
       "groupId": "driver:gaze:7506a421cf3a",
       "groupLabel": "Tony Gaze",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:hwm:1ecbc0979a65",
@@ -8377,15 +8385,7 @@
       "value": 3,
       "groupId": "driver:cabantous:1a7ae103507a",
       "groupLabel": "Yves Cabantous",
-      "rank": 997
-    },
-    {
-      "entityId": "constructor:haas:6657555dbb08",
-      "entityName": "Haas F1 Team",
-      "value": 3,
-      "groupId": "driver:rafael-camara:653000fe0f84",
-      "groupLabel": "Rafael Câmara",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:hesketh:b24c2bcc04de",
@@ -8393,7 +8393,7 @@
       "value": 3,
       "groupId": "driver:lunger:0cd39a92aa25",
       "groupLabel": "Brett Lunger",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:jordan:ef58acfe8635",
@@ -8401,7 +8401,7 @@
       "value": 3,
       "groupId": "driver:zanardi:7cbac3f21442",
       "groupLabel": "Alessandro Zanardi",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kurtis-kraft:2c00f500b995",
@@ -8409,7 +8409,7 @@
       "value": 3,
       "groupId": "driver:sweikert:bb85eca755bd",
       "groupLabel": "Bob Sweikert",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kurtis-kraft:2c00f500b995",
@@ -8417,7 +8417,7 @@
       "value": 3,
       "groupId": "driver:freeland:1efb7cdac85d",
       "groupLabel": "Don Freeland",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kurtis-kraft:2c00f500b995",
@@ -8425,7 +8425,7 @@
       "value": 3,
       "groupId": "driver:dinsmore:5d6d84d9fc67",
       "groupLabel": "Duke Dinsmore",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kurtis-kraft:2c00f500b995",
@@ -8433,7 +8433,7 @@
       "value": 3,
       "groupId": "driver:nalon:35ff5963cc4d",
       "groupLabel": "Duke Nalon",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kurtis-kraft:2c00f500b995",
@@ -8441,7 +8441,7 @@
       "value": 3,
       "groupId": "driver:elisian:8c0a17d73d5a",
       "groupLabel": "Ed Elisian",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kurtis-kraft:2c00f500b995",
@@ -8449,7 +8449,7 @@
       "value": 3,
       "groupId": "driver:russo:d6b311157678",
       "groupLabel": "Eddie Russo",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kurtis-kraft:2c00f500b995",
@@ -8457,7 +8457,7 @@
       "value": 3,
       "groupId": "driver:flaherty:788ffe6330c5",
       "groupLabel": "Pat Flaherty",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kurtis-kraft:2c00f500b995",
@@ -8465,7 +8465,7 @@
       "value": 3,
       "groupId": "driver:ruttman:3e2eedf09bb0",
       "groupLabel": "Troy Ruttman",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kurtis-kraft:2c00f500b995",
@@ -8473,7 +8473,7 @@
       "value": 3,
       "groupId": "driver:faulkner:8908310cfca3",
       "groupLabel": "Walt Faulkner",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kuzma:753d7f1cb109",
@@ -8481,7 +8481,7 @@
       "value": 3,
       "groupId": "driver:stevenson:88281a28a51a",
       "groupLabel": "Chuck Stevenson",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kuzma:753d7f1cb109",
@@ -8489,7 +8489,7 @@
       "value": 3,
       "groupId": "driver:sachs:79e7e4b605c6",
       "groupLabel": "Eddie Sachs",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kuzma:753d7f1cb109",
@@ -8497,7 +8497,7 @@
       "value": 3,
       "groupId": "driver:hartley:48f844bd8664",
       "groupLabel": "Gene Hartley",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:kuzma:753d7f1cb109",
@@ -8505,7 +8505,7 @@
       "value": 3,
       "groupId": "driver:thomson:c53e1f767be3",
       "groupLabel": "Johnny Thomson",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:lec:e0e0dcd0de64",
@@ -8513,7 +8513,7 @@
       "value": 3,
       "groupId": "driver:purley:f2d96c01fb77",
       "groupLabel": "David Purley",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:lancia:c2cb33649936",
@@ -8521,7 +8521,7 @@
       "value": 3,
       "groupId": "driver:ascari:ad5589a1c97f",
       "groupLabel": "Alberto Ascari",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:lancia:c2cb33649936",
@@ -8529,7 +8529,7 @@
       "value": 3,
       "groupId": "driver:castellotti:29de409c0984",
       "groupLabel": "Eugenio Castellotti",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:larrousse:47fb68d71e4a",
@@ -8537,7 +8537,7 @@
       "value": 3,
       "groupId": "driver:noda:873f754ef5cf",
       "groupLabel": "Hideki Noda",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ligier:08b25bed58af",
@@ -8545,7 +8545,7 @@
       "value": 3,
       "groupId": "driver:jabouille:1481bda9b6cd",
       "groupLabel": "Jean-Pierre Jabouille",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:team-lotus:85b2937902bf",
@@ -8553,7 +8553,7 @@
       "value": 3,
       "groupId": "driver:ashmore:1c6069bab6d5",
       "groupLabel": "Gerry Ashmore",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:team-lotus:85b2937902bf",
@@ -8561,7 +8561,7 @@
       "value": 3,
       "groupId": "driver:henry-taylor:dad209454f8f",
       "groupLabel": "Henry Taylor",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:team-lotus:85b2937902bf",
@@ -8569,7 +8569,7 @@
       "value": 3,
       "groupId": "driver:maggs:7e92bbb70e97",
       "groupLabel": "Tony Maggs",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:march:373ae2f4adda",
@@ -8577,7 +8577,7 @@
       "value": 3,
       "groupId": "driver:lunger:0cd39a92aa25",
       "groupLabel": "Brett Lunger",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:march:373ae2f4adda",
@@ -8585,7 +8585,7 @@
       "value": 3,
       "groupId": "driver:keegan:9cc7f62911a5",
       "groupLabel": "Rupert Keegan",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -8593,7 +8593,7 @@
       "value": 3,
       "groupId": "driver:ascari:ad5589a1c97f",
       "groupLabel": "Alberto Ascari",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -8601,7 +8601,7 @@
       "value": 3,
       "groupId": "driver:simon:89c28199d8d4",
       "groupLabel": "André Simon",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -8609,7 +8609,7 @@
       "value": 3,
       "groupId": "driver:murray:02fceb2feb72",
       "groupLabel": "David Murray",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -8617,7 +8617,7 @@
       "value": 3,
       "groupId": "driver:cantoni:1b8505f62e58",
       "groupLabel": "Eitel Cantoni",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -8625,7 +8625,7 @@
       "value": 3,
       "groupId": "driver:filippis:f4c4b4c6c903",
       "groupLabel": "Maria de Filippis",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -8633,7 +8633,7 @@
       "value": 3,
       "groupId": "driver:volonterio:7f3f97c51319",
       "groupLabel": "Ottorino Volonterio",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -8641,7 +8641,7 @@
       "value": 3,
       "groupId": "driver:branca:bab4f63d0999",
       "groupLabel": "Toni Branca",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:maserati:e07d701c3181",
@@ -8649,7 +8649,7 @@
       "value": 3,
       "groupId": "driver:maglioli:eccaeffcc7b8",
       "groupLabel": "Umberto Maglioli",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:mclaren:f3759103103f",
@@ -8657,7 +8657,7 @@
       "value": 3,
       "groupId": "driver:redman:f4ca36aef59b",
       "groupLabel": "Brian Redman",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:mclaren:f3759103103f",
@@ -8665,7 +8665,7 @@
       "value": 3,
       "groupId": "driver:hobbs:6e9d8cb979b2",
       "groupLabel": "David Hobbs",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:mclaren:f3759103103f",
@@ -8673,7 +8673,7 @@
       "value": 3,
       "groupId": "driver:oliver:92571f0c676e",
       "groupLabel": "Jackie Oliver",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:mclaren:f3759103103f",
@@ -8681,7 +8681,7 @@
       "value": 3,
       "groupId": "driver:beltoise:a412ddeec9b0",
       "groupLabel": "Jean-Pierre Beltoise",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:mclaren:f3759103103f",
@@ -8689,7 +8689,7 @@
       "value": 3,
       "groupId": "driver:piquet:009ec3fd7514",
       "groupLabel": "Nelson Piquet",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:minardi:9db1254527e2",
@@ -8697,7 +8697,7 @@
       "value": 3,
       "groupId": "driver:lavaggi:8b33afbf28e0",
       "groupLabel": "Giovanni Lavaggi",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:osca:f51c8ecb7d8e",
@@ -8705,7 +8705,7 @@
       "value": 3,
       "groupId": "driver:bayol:29906f5897d6",
       "groupLabel": "Élie Bayol",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:osella:22f0301e1459",
@@ -8713,7 +8713,7 @@
       "value": 3,
       "groupId": "driver:gabbiani:fe23dcd483d5",
       "groupLabel": "Beppe Gabbiani",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:porsche:9c7706838cc2",
@@ -8721,7 +8721,7 @@
       "value": 3,
       "groupId": "driver:barth:ff3fbe92a0a5",
       "groupLabel": "Edgar Barth",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:prost:bfc6df314a1a",
@@ -8729,7 +8729,7 @@
       "value": 3,
       "groupId": "driver:enge:e546f4f70bfb",
       "groupLabel": "Tomáš Enge",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ram:0da5ddfb7a7b",
@@ -8737,7 +8737,7 @@
       "value": 3,
       "groupId": "driver:acheson:814e570005ff",
       "groupLabel": "Kenny Acheson",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:red-bull:8307f488a798",
@@ -8745,7 +8745,7 @@
       "value": 3,
       "groupId": "driver:doornbos:f5a9f7ea3071",
       "groupLabel": "Robert Doornbos",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:renault:59785f4b9a1f",
@@ -8753,7 +8753,7 @@
       "value": 3,
       "groupId": "driver:villeneuve:5349509be1a5",
       "groupLabel": "Jacques Villeneuve",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:surtees:d1809eed4c34",
@@ -8761,7 +8761,7 @@
       "value": 3,
       "groupId": "driver:bell:11b9be85b5d4",
       "groupLabel": "Derek Bell",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:surtees:d1809eed4c34",
@@ -8769,7 +8769,7 @@
       "value": 3,
       "groupId": "driver:schuppan:c4d41e845dc0",
       "groupLabel": "Vern Schuppan",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:lago:cdcfefd9f9e7",
@@ -8777,7 +8777,7 @@
       "value": 3,
       "groupId": "driver:chaboud:39050d9718a9",
       "groupLabel": "Eugène Chaboud",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:lago:cdcfefd9f9e7",
@@ -8785,7 +8785,7 @@
       "value": 3,
       "groupId": "driver:guy-mairesse:ea32f24e2f3c",
       "groupLabel": "Guy Mairesse",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:lago:cdcfefd9f9e7",
@@ -8793,7 +8793,7 @@
       "value": 3,
       "groupId": "driver:sommer:c16ee2e5b125",
       "groupLabel": "Raymond Sommer",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:theodore:00f1ccbd3bae",
@@ -8801,7 +8801,7 @@
       "value": 3,
       "groupId": "driver:daly:ecc9e7fe70b0",
       "groupLabel": "Derek Daly",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:toleman:05f1f04db16b",
@@ -8809,7 +8809,7 @@
       "value": 3,
       "groupId": "driver:johansson:036b6578adb4",
       "groupLabel": "Stefan Johansson",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:trevis:13ff0e179ef1",
@@ -8817,7 +8817,7 @@
       "value": 3,
       "groupId": "driver:johnson:6c58307f8bd1",
       "groupLabel": "Eddie Johnson",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:tyrrell:4668e3d16dc0",
@@ -8825,7 +8825,7 @@
       "value": 3,
       "groupId": "driver:pesenti-rossi:1a44e3a4253e",
       "groupLabel": "Alessandro Pesenti-Rossi",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:tyrrell:4668e3d16dc0",
@@ -8833,7 +8833,7 @@
       "value": 3,
       "groupId": "driver:borgudd:90c9c531042f",
       "groupLabel": "Slim Borgudd",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:vanwall:4ca6f75bd647",
@@ -8841,7 +8841,7 @@
       "value": 3,
       "groupId": "driver:hawthorn:1ddfcaf579cc",
       "groupLabel": "Mike Hawthorn",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:williams:4164dc156cb6",
@@ -8849,7 +8849,7 @@
       "value": 3,
       "groupId": "driver:senna:97c74c7d172e",
       "groupLabel": "Ayrton Senna",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:williams:4164dc156cb6",
@@ -8857,7 +8857,7 @@
       "value": 3,
       "groupId": "driver:gene:9dec761fc561",
       "groupLabel": "Marc Gené",
-      "rank": 997
+      "rank": 998
     },
     {
       "entityId": "constructor:ags:831aaa72f8f5",
