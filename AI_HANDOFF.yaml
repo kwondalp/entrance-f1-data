@@ -41,6 +41,10 @@ implemented:
     summary: "Driver and team profiles with their statistics, the 23-circuit facts package, and the Paddock social feed."
     paths: "f1/profiles/, f1/profile-statistics/v1/, f1/circuits/v1/, f1/social/v1/"
     docs: "docs/maintenance.md"
+  - id: area-history-tables
+    summary: "Our own copy of the historical record (1950 to 2026 round 11): all 47 tables of the pinned F1DB release v2026.11.0 in a columnar layout, with the CC BY 4.0 attribution and licence. Tools rebuilds each table into the release's exact bytes (hash-checked) and Stats are calculated from it; nothing is downloaded. Changed only by a reviewed correction with a new manifest."
+    paths: "f1/history/v1/"
+    docs: "docs/handoff/log/2026-12.md"
   - id: area-historical-records
     summary: "Only the published-historical-records.v1 schema and its contract documentation; no dataset exists until the producer has an eligible, approved record."
     paths: "schemas/published-historical-records.v1.schema.json, docs/PUBLISHED_HISTORICAL_RECORDS_CONTRACT.md"

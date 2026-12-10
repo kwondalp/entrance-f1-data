@@ -1,0 +1,593 @@
+{
+  "schemaVersion": "entrance-history-manifest.v1",
+  "dataStatus": "verified",
+  "coverage": {
+    "firstSeason": 1950,
+    "lastSeason": 2026,
+    "racesWithResults": 1160,
+    "through": {
+      "season": 2026,
+      "round": 11,
+      "date": "2026-07-26"
+    }
+  },
+  "attribution": {
+    "text": "Historical records from F1DB by Marcel Overdijk and contributors, licensed under CC BY 4.0.",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "licenseFile": "LICENSE-F1DB.txt",
+    "changes": "Each table is stored with its column names once and its rows as lists; values are unchanged."
+  },
+  "origin": {
+    "publisher": "F1DB",
+    "release": "v2026.11.0",
+    "archiveSha256": "7da222e8c2cafe223e4be2c1fb22fd67fb529779075f224c00eebac0acdecdeb",
+    "licenseSha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+  },
+  "tables": [
+    {
+      "table": "chassis",
+      "path": "tables/chassis.json",
+      "sha256": "79dbf1230af2c682ddcfecc86c44937573bccb322e8d5433584721e1b7c0059c",
+      "byteSize": 56546,
+      "rowCount": 1153,
+      "rebuilds": {
+        "file": "f1db-chassis.json",
+        "sha256": "749c6b8f35db423e8febb7a2ea87520b8bb0d2fdd4c850f10046cc62535eec78",
+        "byteSize": 101390
+      }
+    },
+    {
+      "table": "circuits-layouts",
+      "path": "tables/circuits-layouts.json",
+      "sha256": "e469521d386c175422e4c14ff0aabd6829e98083ee304312dea1b5fd80de340f",
+      "byteSize": 6817,
+      "rowCount": 160,
+      "rebuilds": {
+        "file": "f1db-circuits-layouts.json",
+        "sha256": "9aad825e0d552c985e33ea07b419c994d5c9370836808ef630e91224fd6fc90d",
+        "byteSize": 14038
+      }
+    },
+    {
+      "table": "circuits",
+      "path": "tables/circuits.json",
+      "sha256": "b443eff5fcc49434890d53743533eb305618696cb90656caa91b6920dedd60af",
+      "byteSize": 11019,
+      "rowCount": 78,
+      "rebuilds": {
+        "file": "f1db-circuits.json",
+        "sha256": "7a92b094dc3ccd854339aa164682f4f16c9f086fc5021c6d759669b22cde6ca8",
+        "byteSize": 21637
+      }
+    },
+    {
+      "table": "constructors-chronology",
+      "path": "tables/constructors-chronology.json",
+      "sha256": "c944e0b3f1231660e3060db7a50586b08092346c9d3f74a75f7d457dcae67a7f",
+      "byteSize": 8071,
+      "rowCount": 217,
+      "rebuilds": {
+        "file": "f1db-constructors-chronology.json",
+        "sha256": "0defdff33d1168da63474cbb7e16d9b6edcadc5204a5ada6b43b3f36e260b7fe",
+        "byteSize": 25467
+      }
+    },
+    {
+      "table": "constructors",
+      "path": "tables/constructors.json",
+      "sha256": "6cfd5f7358143efec40b3a9f39fd931e7db997ef69641b93c0dc12c797339c79",
+      "byteSize": 19603,
+      "rowCount": 187,
+      "rebuilds": {
+        "file": "f1db-constructors.json",
+        "sha256": "16f5d37b644614814e1ae07ba01e7ffe65ad2fce22d744b35df7aa6d54fcdc1d",
+        "byteSize": 94472
+      }
+    },
+    {
+      "table": "continents",
+      "path": "tables/continents.json",
+      "sha256": "05e421b1160aa2abaacde536ec2ba9f46adaad42a52dabdee70ff4300489f258",
+      "byteSize": 420,
+      "rowCount": 7,
+      "rebuilds": {
+        "file": "f1db-continents.json",
+        "sha256": "9c6406b0435a83f6566a565fffa7f317bc7a4ecc7f558626a50a90776d74e415",
+        "byteSize": 507
+      }
+    },
+    {
+      "table": "countries",
+      "path": "tables/countries.json",
+      "sha256": "ea71578543efcf705c1e2403a3d029001fbe7e88036ad6400daa718eb3a1dd28",
+      "byteSize": 17013,
+      "rowCount": 249,
+      "rebuilds": {
+        "file": "f1db-countries.json",
+        "sha256": "821a1672c4e9b5ccd81341c22b9deb376f2757cd0c4aed9d351c7a6cbb819300",
+        "byteSize": 34783
+      }
+    },
+    {
+      "table": "drivers-family-relationships",
+      "path": "tables/drivers-family-relationships.json",
+      "sha256": "fbba5f3c5b6e381c8d2dceaf3900bbc5f1c168173a92e6ecd182dba08323ca90",
+      "byteSize": 4638,
+      "rowCount": 86,
+      "rebuilds": {
+        "file": "f1db-drivers-family-relationships.json",
+        "sha256": "52e1d3afd1fa4531c63dbac67855d9d61d6e423cd3ba4a890ee38e4d20567c79",
+        "byteSize": 9463
+      }
+    },
+    {
+      "table": "drivers",
+      "path": "tables/drivers.json",
+      "sha256": "cda8f645f1f5f785c8e45efc2f7dbd0167d3fbfff7317523f89c441c0d2bd71c",
+      "byteSize": 192009,
+      "rowCount": 917,
+      "rebuilds": {
+        "file": "f1db-drivers.json",
+        "sha256": "748bb2c205e04d78f25b0b6e5239b78dddaa34ba23902d85c73e0f22ae819dca",
+        "byteSize": 720457
+      }
+    },
+    {
+      "table": "engine-manufacturers",
+      "path": "tables/engine-manufacturers.json",
+      "sha256": "9331912311895d8cfbb6cab27d342d944746703ce5a7802585c6df4fd0010778",
+      "byteSize": 6839,
+      "rowCount": 78,
+      "rebuilds": {
+        "file": "f1db-engine-manufacturers.json",
+        "sha256": "9dad1524b6ae17895769276ab3e412109ea6ae5674aeab1efe5a65dd90a23168",
+        "byteSize": 35309
+      }
+    },
+    {
+      "table": "engines",
+      "path": "tables/engines.json",
+      "sha256": "43f1aeab6835885890226ce1a2d6ef522fc24ed5e0fe7c870eb8d1d82f315fc7",
+      "byteSize": 41007,
+      "rowCount": 424,
+      "rebuilds": {
+        "file": "f1db-engines.json",
+        "sha256": "fa634783294b89568db4b5e0460f4dda37786e23550069c03513ab667c237491",
+        "byteSize": 77301
+      }
+    },
+    {
+      "table": "entrants",
+      "path": "tables/entrants.json",
+      "sha256": "45e784e26c95a1394d6c6efa946a711c040c107bf09f1a44ec65ddfa0a760dd4",
+      "byteSize": 36509,
+      "rowCount": 830,
+      "rebuilds": {
+        "file": "f1db-entrants.json",
+        "sha256": "ee881644c9c16c5e44140c46d7b10e47dc71e6ab17c75ee7f15fbbaecacdc48f",
+        "byteSize": 46372
+      }
+    },
+    {
+      "table": "grands-prix",
+      "path": "tables/grands-prix.json",
+      "sha256": "b990ba87f192c5d668aefa3478a9b201f3de8cee55e09d78a7ea2013bf933591",
+      "byteSize": 4665,
+      "rowCount": 54,
+      "rebuilds": {
+        "file": "f1db-grands-prix.json",
+        "sha256": "ed71163adc60027053cc5075f779e0c1d9048fed3762785640263806b35174fd",
+        "byteSize": 8764
+      }
+    },
+    {
+      "table": "races-constructor-standings",
+      "path": "tables/races-constructor-standings.json",
+      "sha256": "1d429916b1ba9d307bc3d107cfbc2268e3ae0e723061ce988c19de2bb7c83557",
+      "byteSize": 555921,
+      "rowCount": 10610,
+      "rebuilds": {
+        "file": "f1db-races-constructor-standings.json",
+        "sha256": "6cc720451ef4887fe718503ac751df205ed7e11c304e1ef425fb0661da61df9d",
+        "byteSize": 2285084
+      }
+    },
+    {
+      "table": "races-driver-of-the-day-results",
+      "path": "tables/races-driver-of-the-day-results.json",
+      "sha256": "fe18eb601c92b364d41f8f463dd43e1c00a743ebb00ac317597cd66ac094384d",
+      "byteSize": 71035,
+      "rowCount": 874,
+      "rebuilds": {
+        "file": "f1db-races-driver-of-the-day-results.json",
+        "sha256": "f35d7961082c235197cb40a495e0f2bed0817f5e4c8748dd83540d2748ec08bf",
+        "byteSize": 226321
+      }
+    },
+    {
+      "table": "races-driver-standings",
+      "path": "tables/races-driver-standings.json",
+      "sha256": "b24a403b047b0d4fcb46fb7a941b564574bbbe025c995db604c38497abe27939",
+      "byteSize": 1093118,
+      "rowCount": 21449,
+      "rebuilds": {
+        "file": "f1db-races-driver-standings.json",
+        "sha256": "e220e3ac7d3dedeacb74c8fd0b07aaa266bdb3a005b96e8fb5eb82713c452251",
+        "byteSize": 3988499
+      }
+    },
+    {
+      "table": "races-fastest-laps",
+      "path": "tables/races-fastest-laps.json",
+      "sha256": "23f82678c8b8659313c424b5c9cafa12db7988eeed7d8965a305006cb2dd855b",
+      "byteSize": 2091866,
+      "rowCount": 17085,
+      "rebuilds": {
+        "file": "f1db-races-fastest-laps.json",
+        "sha256": "e491427d0de73213e75f07bd7a810f61b12f4ec356aef7d6291431db7b93703a",
+        "byteSize": 6140679
+      }
+    },
+    {
+      "table": "races-free-practice-1-results",
+      "path": "tables/races-free-practice-1-results.json",
+      "sha256": "fd8c4d5c20919de6ef5fa0264c921bdcc73d8403073af22e4ab80ac494472f0b",
+      "byteSize": 1976900,
+      "rowCount": 16076,
+      "rebuilds": {
+        "file": "f1db-races-free-practice-1-results.json",
+        "sha256": "20b35f19d03522a533ce9d9390745d73c6a287dc6b8e1dd9b5afd3cce966cc84",
+        "byteSize": 5802644
+      }
+    },
+    {
+      "table": "races-free-practice-2-results",
+      "path": "tables/races-free-practice-2-results.json",
+      "sha256": "ffb411e4729085f921eb01289ffaefd79c42e71bdb4ecc1bd66ceb92f8651707",
+      "byteSize": 1908986,
+      "rowCount": 15509,
+      "rebuilds": {
+        "file": "f1db-races-free-practice-2-results.json",
+        "sha256": "8e630d386e7971e51fb6d6018414c76d359eadad4572d12ca2871bb679f0bb27",
+        "byteSize": 5599784
+      }
+    },
+    {
+      "table": "races-free-practice-3-results",
+      "path": "tables/races-free-practice-3-results.json",
+      "sha256": "69f675b4e2d38dc7628aefa42148e7dadcceecf63a1aafac1ceedbc30ec44549",
+      "byteSize": 1084543,
+      "rowCount": 8823,
+      "rebuilds": {
+        "file": "f1db-races-free-practice-3-results.json",
+        "sha256": "f77b7df159022cb0f5f56e9d6f9490b960f9aef4b70df5874ed155fef4f78214",
+        "byteSize": 3184073
+      }
+    },
+    {
+      "table": "races-free-practice-4-results",
+      "path": "tables/races-free-practice-4-results.json",
+      "sha256": "c34449f8b4e2fcbd6bc427228340ce834ae3427634ed0d546686885cf4fff36d",
+      "byteSize": 86763,
+      "rowCount": 706,
+      "rebuilds": {
+        "file": "f1db-races-free-practice-4-results.json",
+        "sha256": "fdb92146bae8fbefbf42f84f50ba7bdae1fb30f5e8e0fae834d78d61c0e612d7",
+        "byteSize": 254447
+      }
+    },
+    {
+      "table": "races-pit-stops",
+      "path": "tables/races-pit-stops.json",
+      "sha256": "336b95973b39078c10135dba08784f33db3fbfea927ebd5602e9290ed0018f0f",
+      "byteSize": 2190003,
+      "rowCount": 22430,
+      "rebuilds": {
+        "file": "f1db-races-pit-stops.json",
+        "sha256": "24083b98a501d0b2bcd031d643965a4f323a1bf23944316c34d74992d48649cc",
+        "byteSize": 6630853
+      }
+    },
+    {
+      "table": "races-pre-qualifying-results",
+      "path": "tables/races-pre-qualifying-results.json",
+      "sha256": "b7047fc4e09375b27d5368db750593eeb043ec9c46756824279de50ed07b78c8",
+      "byteSize": 97497,
+      "rowCount": 647,
+      "rebuilds": {
+        "file": "f1db-races-pre-qualifying-results.json",
+        "sha256": "660a0d6d4217e5086168e3e39c16f6516fab6a463af2ac0ab61875b8c1ae8a87",
+        "byteSize": 282148
+      }
+    },
+    {
+      "table": "races-qualifying-1-results",
+      "path": "tables/races-qualifying-1-results.json",
+      "sha256": "7c87371b8ea2c23fe98dc549a82a1432cb974bcbd8e70811a13b15efd93fb769",
+      "byteSize": 1175670,
+      "rowCount": 7707,
+      "rebuilds": {
+        "file": "f1db-races-qualifying-1-results.json",
+        "sha256": "142d05897d27cb2aea539e0224f8beb975806a5105746c6dea38c1f7fdc039c8",
+        "byteSize": 3379483
+      }
+    },
+    {
+      "table": "races-qualifying-2-results",
+      "path": "tables/races-qualifying-2-results.json",
+      "sha256": "4bdf67128c6677ee3db0112cea21db8365a605d3fa006f5f083f7c7f12be3653",
+      "byteSize": 1149260,
+      "rowCount": 7541,
+      "rebuilds": {
+        "file": "f1db-races-qualifying-2-results.json",
+        "sha256": "3c5e07e2f0d83805cac513c2f29b13510f6417203470db7817e20170d3a70702",
+        "byteSize": 3305597
+      }
+    },
+    {
+      "table": "races-qualifying-results",
+      "path": "tables/races-qualifying-results.json",
+      "sha256": "3a3b034648114855275e5c6f1a5e1e56ccf3bb39ad388efe6801a63ad7072e40",
+      "byteSize": 4154779,
+      "rowCount": 26954,
+      "rebuilds": {
+        "file": "f1db-races-qualifying-results.json",
+        "sha256": "738db945292851ad949c4d1e44960460f67ed1d8cb4dd4e410fbc1a21d971c2b",
+        "byteSize": 11863236
+      }
+    },
+    {
+      "table": "races-race-results",
+      "path": "tables/races-race-results.json",
+      "sha256": "06f0b03dfd9a343c8376721e67c4f4bc0284a60fb4d221938591d5728a4b8dc2",
+      "byteSize": 5326385,
+      "rowCount": 27533,
+      "rebuilds": {
+        "file": "f1db-races-race-results.json",
+        "sha256": "29973f5475669c9be95a0cdc8ae1813b32056d6611b2815a9023ea3546616236",
+        "byteSize": 19174886
+      }
+    },
+    {
+      "table": "races-sprint-qualifying-results",
+      "path": "tables/races-sprint-qualifying-results.json",
+      "sha256": "1ed3c856b3e3a87adae9c380d06bbb3c32f46e0e1db151a1f658f7cf50679196",
+      "byteSize": 70650,
+      "rowCount": 444,
+      "rebuilds": {
+        "file": "f1db-races-sprint-qualifying-results.json",
+        "sha256": "e02bfccd4ffa31924855697632c67fff8822fd2cb6725808a0d9d6d50d1878fe",
+        "byteSize": 197240
+      }
+    },
+    {
+      "table": "races-sprint-race-results",
+      "path": "tables/races-sprint-race-results.json",
+      "sha256": "2fa946f31ed2362b6f05f9e11b3b5de2cee4ec7789397332bc5ead59cf2a623e",
+      "byteSize": 116778,
+      "rowCount": 568,
+      "rebuilds": {
+        "file": "f1db-races-sprint-race-results.json",
+        "sha256": "329a5600f56c6bd98f005b57d1b80a8c7107b7079b52030b408dd9a4aa4b6879",
+        "byteSize": 401877
+      }
+    },
+    {
+      "table": "races-sprint-starting-grid-positions",
+      "path": "tables/races-sprint-starting-grid-positions.json",
+      "sha256": "97fd3b82ab4a94739287040f9bd6fb05f06fabded22e1d6826fe893d0d496928",
+      "byteSize": 63523,
+      "rowCount": 567,
+      "rebuilds": {
+        "file": "f1db-races-sprint-starting-grid-positions.json",
+        "sha256": "38ac5a59d3a59b41284ae9d537515461311875a26840607b6363b097ccecc14a",
+        "byteSize": 221890
+      }
+    },
+    {
+      "table": "races-starting-grid-positions",
+      "path": "tables/races-starting-grid-positions.json",
+      "sha256": "f51ef296d4213738d184ff348c5bc143c2ace4885dbf4bca2c4c83815baad1ff",
+      "byteSize": 2820225,
+      "rowCount": 25770,
+      "rebuilds": {
+        "file": "f1db-races-starting-grid-positions.json",
+        "sha256": "586685e86fdcf090d3a643e0c26458f9c6f5eebb64de89a556043d783e1d52bb",
+        "byteSize": 10035439
+      }
+    },
+    {
+      "table": "races-warming-up-results",
+      "path": "tables/races-warming-up-results.json",
+      "sha256": "9e5723a8b0d70266cc1f0d0261da28309f1616a2a066074976d328692fdb9198",
+      "byteSize": 945011,
+      "rowCount": 7683,
+      "rebuilds": {
+        "file": "f1db-races-warming-up-results.json",
+        "sha256": "b6115069d8a1b925df7013c2591092754ae4e598277d159cc2095610a272f7c6",
+        "byteSize": 2773226
+      }
+    },
+    {
+      "table": "races",
+      "path": "tables/races.json",
+      "sha256": "db96a249bf069f221a28eab29895e21fe57da778b86fe0dafb117135ae7ae01d",
+      "byteSize": 374715,
+      "rowCount": 1171,
+      "rebuilds": {
+        "file": "f1db-races.json",
+        "sha256": "6ce9a26326a35960e71906d50d0f2d22098b16aaa94bc53b09704a003a8d724e",
+        "byteSize": 1328183
+      }
+    },
+    {
+      "table": "seasons-constructor-standings",
+      "path": "tables/seasons-constructor-standings.json",
+      "sha256": "f461647360ebfb31f56e8182fe4a1108bdcbb77a0a5bbb11fc606b3c834f61b8",
+      "byteSize": 31458,
+      "rowCount": 721,
+      "rebuilds": {
+        "file": "f1db-seasons-constructor-standings.json",
+        "sha256": "1b56bd3b4f8063e94cd1b617aa72c9d72f9b973f00e367352f65d4ea08aa3762",
+        "byteSize": 123512
+      }
+    },
+    {
+      "table": "seasons-constructors",
+      "path": "tables/seasons-constructors.json",
+      "sha256": "eea1b9085380a13958292b41521828d1187577a0878745192603287434f7e080",
+      "byteSize": 68290,
+      "rowCount": 1079,
+      "rebuilds": {
+        "file": "f1db-seasons-constructors.json",
+        "sha256": "416a10878860d5699bc02d5639dad35f466617498dcca7c3b8d369a969dac9ac",
+        "byteSize": 441181
+      }
+    },
+    {
+      "table": "seasons-driver-standings",
+      "path": "tables/seasons-driver-standings.json",
+      "sha256": "992c088487487d721a910210e270296ad724a1bd5afcced8f628beba14c4a603",
+      "byteSize": 71004,
+      "rowCount": 1680,
+      "rebuilds": {
+        "file": "f1db-seasons-driver-standings.json",
+        "sha256": "63db2fdcafd1f742a71e577e26898a6909f828e7a8e064e8a284c6119ac2b5a9",
+        "byteSize": 238803
+      }
+    },
+    {
+      "table": "seasons-drivers",
+      "path": "tables/seasons-drivers.json",
+      "sha256": "f8bcdb7ec71cb238471f388232bd860b9f75cdc3c3d7f3144a6eae4792b28f8e",
+      "byteSize": 237175,
+      "rowCount": 3415,
+      "rebuilds": {
+        "file": "f1db-seasons-drivers.json",
+        "sha256": "0a040e12659202d0c4f61c9cd1b38afa0fa20adc59b0a3e77c1eccac9855d873",
+        "byteSize": 1401257
+      }
+    },
+    {
+      "table": "seasons-engine-manufacturers",
+      "path": "tables/seasons-engine-manufacturers.json",
+      "sha256": "901996ea91d496c691609ae433b7277547bf8de0d61a8414d23ca6c8c8ab55f1",
+      "byteSize": 34518,
+      "rowCount": 560,
+      "rebuilds": {
+        "file": "f1db-seasons-engine-manufacturers.json",
+        "sha256": "2b205c905dc314d37bcb5c94c4f8f9e0e8e6948d5617c2e46b8c1fe6faa12f5d",
+        "byteSize": 220001
+      }
+    },
+    {
+      "table": "seasons-entrants-chassis",
+      "path": "tables/seasons-entrants-chassis.json",
+      "sha256": "4f419e9104cb96135f6b4a259a98432c1d0a291fe76a7dee4010bcbfd16f065c",
+      "byteSize": 144697,
+      "rowCount": 2292,
+      "rebuilds": {
+        "file": "f1db-seasons-entrants-chassis.json",
+        "sha256": "2c8c414f6ead1d9a59124d9db6a5b27cbe682fcd1bae84142dcd5ed28be3f00b",
+        "byteSize": 304966
+      }
+    },
+    {
+      "table": "seasons-entrants-constructors",
+      "path": "tables/seasons-entrants-constructors.json",
+      "sha256": "5da36904569a9dfbccc6702f7aabb17744370830019457001d604e38cb449702",
+      "byteSize": 92220,
+      "rowCount": 1925,
+      "rebuilds": {
+        "file": "f1db-seasons-entrants-constructors.json",
+        "sha256": "f4a0ed8ef891ec878ac3d5dd6312bab1520a9a7ddffb181ddbeacaa0632adc45",
+        "byteSize": 203706
+      }
+    },
+    {
+      "table": "seasons-entrants-drivers",
+      "path": "tables/seasons-entrants-drivers.json",
+      "sha256": "02ff82fd503e6425946a7101e35498f7d91a98b30c8fe672756e4591202ea723",
+      "byteSize": 372942,
+      "rowCount": 3880,
+      "rebuilds": {
+        "file": "f1db-seasons-entrants-drivers.json",
+        "sha256": "b56bd031b2ff45fc63ce1532641ccd432fe508a64a5e61a61f41f97b019ed9d5",
+        "byteSize": 776257
+      }
+    },
+    {
+      "table": "seasons-entrants-engines",
+      "path": "tables/seasons-entrants-engines.json",
+      "sha256": "6ff462189ee70e41f921f7822ef997c1b34897b80b06143ef155811f1a2931b3",
+      "byteSize": 142036,
+      "rowCount": 2027,
+      "rebuilds": {
+        "file": "f1db-seasons-entrants-engines.json",
+        "sha256": "b0c41cf9c1cc51b1c79979501f593b74f06cd2e22bbf95cb9625c72c0b35fe3c",
+        "byteSize": 281729
+      }
+    },
+    {
+      "table": "seasons-entrants-tyre-manufacturers",
+      "path": "tables/seasons-entrants-tyre-manufacturers.json",
+      "sha256": "6d14433947921f54caaa56017461cb1736175f59c971d9889d067267d9ba8428",
+      "byteSize": 114668,
+      "rowCount": 1955,
+      "rebuilds": {
+        "file": "f1db-seasons-entrants-tyre-manufacturers.json",
+        "sha256": "e30e013b215b6d76c99db7b38cb0f6fe8a2e6fcdc183751620a42527a116c8aa",
+        "byteSize": 268922
+      }
+    },
+    {
+      "table": "seasons-entrants",
+      "path": "tables/seasons-entrants.json",
+      "sha256": "b9b83955e6f34f6a209618a3d1e152b1cd64e4cd870512402baddf0a99a6bc31",
+      "byteSize": 79269,
+      "rowCount": 1799,
+      "rebuilds": {
+        "file": "f1db-seasons-entrants.json",
+        "sha256": "978aa5645e13584f2a5ba42b8f657cc0acaa795c4af21ca983e312285c3ad325",
+        "byteSize": 134914
+      }
+    },
+    {
+      "table": "seasons-tyre-manufacturers",
+      "path": "tables/seasons-tyre-manufacturers.json",
+      "sha256": "2bc596a097a9fe4901027fd8d6499c812b687765976d516a3b8eeeccb403a456",
+      "byteSize": 8945,
+      "rowCount": 160,
+      "rebuilds": {
+        "file": "f1db-seasons-tyre-manufacturers.json",
+        "sha256": "bc4f462684ab51f9d50e4c396aee282bfa60b8a3f51151213eff5f593edf26cb",
+        "byteSize": 53998
+      }
+    },
+    {
+      "table": "seasons",
+      "path": "tables/seasons.json",
+      "sha256": "aba863e6f9315e4db116ebd970a366ee4e8f34176ee482c0315a26b230b23fca",
+      "byteSize": 631,
+      "rowCount": 77,
+      "rebuilds": {
+        "file": "f1db-seasons.json",
+        "sha256": "d3411cc134cb4049a49c9100873ec5be951a042b6bb2491b4a1b918b89f00cd9",
+        "byteSize": 1079
+      }
+    },
+    {
+      "table": "tyre-manufacturers",
+      "path": "tables/tyre-manufacturers.json",
+      "sha256": "b0a58c0bb874b7a2ed6f2c876108a2718b1cf68f98a7d3ba9e98bfc435b963e8",
+      "byteSize": 1116,
+      "rowCount": 9,
+      "rebuilds": {
+        "file": "f1db-tyre-manufacturers.json",
+        "sha256": "54f79191e326e6b29bd2f9e501c84793712b9a29c85b17ebd1422aee9c5937ef",
+        "byteSize": 3261
+      }
+    }
+  ]
+}

@@ -52,6 +52,7 @@ affected handoff entries, then check the sizes (`docs/handoff/README.md`).
 | Session inputs | `f1/session-results/v1/`, `f1/session-statistics/v1/`, `f1/statistics-inputs/v1/` | Each manifest |
 | Rankings | `f1/rankings/` | Each versioned manifest |
 | Profiles, circuits, social | `f1/profiles/`, `f1/profile-statistics/v1/`, `f1/circuits/v1/`, `f1/social/v1/` | Each manifest |
+| History tables (Stats source) | `f1/history/v1/` | `f1/history/v1/manifest.json` |
 | Historical Records | `schemas/published-historical-records.v1.schema.json` | Schema only; no dataset |
 
 A package's cutoff, coverage and checksums come from its manifest, never from a
