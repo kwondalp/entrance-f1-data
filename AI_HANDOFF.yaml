@@ -30,7 +30,7 @@ implemented:
     paths: "f1/stats-lab/v1/, f1/stats-core/v1/, f1/stats-metric-backfill/v1/, f1/stats-catalogue-completion/v1/"
     docs: "docs/maintenance.md"
   - id: area-session-inputs
-    summary: "Independent session results, session timing statistics and secondary statistics inputs; each changed push requests Tools' bounded Stats refresh."
+    summary: "Independent session results, session timing statistics and secondary statistics inputs; each changed push requests Tools' bounded Stats refresh. Since 2026-12-10 the secondary statistics inputs are built from our own records (session results, lap-leader timing, Formula 1 practice pages, Tools' reviewed season reference, f1/history/v1 for circuit layouts); crosscheck.json beside them records the comparison with F1DB's latest release and never blocks."
     paths: "f1/session-results/v1/, f1/session-statistics/v1/, f1/statistics-inputs/v1/"
     docs: "docs/maintenance.md"
   - id: area-rankings
